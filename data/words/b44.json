@@ -1327,7 +1327,7 @@
     "pettegolo",
     "gossipy",
     "klatschsüchtig",
-    "سخن‌چین، خاله‌زنک"
+    "سخن‌چین، اهل غیبت"
    ],
    [
     "spettegolare",
@@ -1828,10 +1828,10 @@
    },
    {
     "lv": "B1",
-    "it": "Mio marito ha la doppia [nazionalità], perché è nato a Zurigo.",
-    "en": "My husband has dual nationality because he was born in Zurich.",
-    "de": "Mein Mann hat die doppelte Staatsangehörigkeit, weil er in Zürich geboren ist.",
-    "fa": "شوهرم دوملیتی است، چون در زوریخ به دنیا آمده."
+    "it": "Mio marito ha la doppia [nazionalità], perché sua madre è svizzera.",
+    "en": "My husband has dual nationality because his mother is Swiss.",
+    "de": "Mein Mann hat die doppelte Staatsangehörigkeit, weil seine Mutter Schweizerin ist.",
+    "fa": "شوهرم دوملیتی است، چون مادرش سوئیسی است."
    }
   ],
   "fam": [
@@ -2061,7 +2061,7 @@
     "it": "Qui manca la Sua [firma], signora.",
     "en": "Your signature is missing here, madam.",
     "de": "Hier fehlt Ihre Unterschrift.",
-    "fa": "خانم، اینجا امضای شما کم است."
+    "fa": "خانم، جای امضای شما اینجا خالی است."
    },
    {
     "lv": "A2",

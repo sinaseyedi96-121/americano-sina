@@ -887,7 +887,7 @@
     "it": "[Pensavo] di partire sabato, ma sono malato.",
     "en": "I was thinking of leaving on Saturday, but I'm ill.",
     "de": "Ich wollte eigentlich am Samstag fahren, aber ich bin krank.",
-    "fa": "فکر داشتم شنبه بروم، ولی مریضم."
+    "fa": "قصد داشتم شنبه بروم، ولی مریضم."
    },
    {
     "lv": "B1",
@@ -1666,7 +1666,7 @@
     "it": "I miei non mi [lascerebbero] mai viaggiare da solo.",
     "en": "My parents would never let me travel alone.",
     "de": "Meine Eltern würden mich nie allein reisen lassen.",
-    "fa": "پدر و مادرم هرگز نمی‌گذاشتند تنها سفر کنم."
+    "fa": "پدر و مادرم هرگز نمی‌گذارند تنها سفر کنم."
    }
   ],
   "fam": [
@@ -3658,7 +3658,7 @@
   "say": "svuo·tà·re",
   "pos": "verb",
   "en": "to empty",
-  "de": "leeren, ausleeren",
+  "de": "leeren, ausräumen",
   "fa": "خالی کردن",
   "v": {
    "base": "svuotare",

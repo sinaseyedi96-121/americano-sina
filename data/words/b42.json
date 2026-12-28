@@ -737,7 +737,7 @@
    {
     "lv": "B1",
     "v": "m",
-    "it": "Se ne è andata senza [ringraziare] nessuno, e questo mi ha stupito.",
+    "it": "Se n'è andata senza [ringraziare] nessuno, e questo mi ha stupito.",
     "en": "She left without thanking anyone, and that surprised me.",
     "de": "Sie ist gegangen, ohne sich bei jemandem zu bedanken, und das hat mich gewundert.",
     "fa": "بدون اینکه از کسی تشکر کند رفت و این مرا متعجب کرد."
@@ -2395,7 +2395,7 @@
     "it": "L'orario è sul [sito] della scuola.",
     "en": "The timetable is on the school's website.",
     "de": "Der Stundenplan steht auf der Website der Schule.",
-    "fa": "برنامه‌ی ساعت‌ها روی سایت مدرسه هست."
+    "fa": "برنامه‌ی کلاس‌ها در سایت مدرسه هست."
    },
    {
     "lv": "A2",
@@ -3422,9 +3422,9 @@
    {
     "lv": "B1",
     "v": "m",
-    "it": "Nel caso non avesse ricevuto l'e-mail, gliela [invierei] di nuovo.",
-    "en": "In case you haven't received the email, I would send it to you again.",
-    "de": "Falls Sie die E-Mail nicht bekommen haben, würde ich sie Ihnen noch einmal schicken.",
+    "it": "Nel caso non avesse ricevuto l'e-mail, gliela [invio] di nuovo.",
+    "en": "If you haven't received the email, I'll send it to you again.",
+    "de": "Falls Sie die E-Mail nicht bekommen haben, schicke ich sie Ihnen noch einmal.",
     "fa": "اگر ایمیل به دستتان نرسیده، دوباره برایتان ارسال می‌کنم."
    }
   ],

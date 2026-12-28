@@ -3607,7 +3607,7 @@
     "angehen",
     "es geht an",
     "es ging an",
-    "es ist angegangen",
+    "es hat angegangen",
     "das geht dich nichts an"
    ]
   ],
@@ -4330,8 +4330,8 @@
     "pres": "es handelt sich um",
     "past": "es handelte sich um",
     "perf": "es hat sich gehandelt um",
-    "inf": "sich handeln um",
-    "sub": "dass es sich handelt um",
+    "inf": "sich um etwas handeln",
+    "sub": "dass es sich um etwas handelt",
     "imp": ""
    },
    "fa": {

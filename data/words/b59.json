@@ -1011,7 +1011,7 @@
     "it": "La sposa porta un [velo] lungo.",
     "en": "The bride is wearing a long veil.",
     "de": "Die Braut trägt einen langen Schleier.",
-    "fa": "عروس تور بلندی پوشیده است."
+    "fa": "عروس تور بلندی به سر دارد."
    },
    {
     "lv": "A2",
@@ -2528,7 +2528,7 @@
     "v": "m",
     "it": "Te l'avrò già detto almeno [tre] volte!",
     "en": "I must have told you at least three times already!",
-    "de": "Das habe ich dir bestimmt schon dreimal gesagt!",
+    "de": "Das habe ich dir bestimmt schon mindestens dreimal gesagt!",
     "fa": "حتماً دست‌کم سه بار این را به تو گفته‌ام!"
    }
   ],

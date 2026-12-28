@@ -1053,7 +1053,7 @@
     "v": "m",
     "it": "[Ho avvisato] il capo che ero malato.",
     "en": "I let my boss know I was ill.",
-    "de": "Ich habe dem Chef Bescheid gesagt, dass ich krank war.",
+    "de": "Ich habe dem Chef Bescheid gesagt, dass ich krank bin.",
     "fa": "به رئیسم خبر دادم که مریض هستم."
    },
    {
@@ -1169,7 +1169,7 @@
    [
     "salvo avviso contrario",
     "unless otherwise notified",
-    "bis auf Widerruf",
+    "sofern nichts anderes mitgeteilt wird",
     "مگر خلاف آن اعلام شود"
    ]
   ]
@@ -3090,7 +3090,7 @@
   ],
   "tip": {
    "en": "At school the rough version is la brutta (copia) and the clean one la bella (copia).",
-   "de": "In der Schule heißt die Vorschrift la brutta (copia) und die Reinschrift la bella (copia)."
+   "de": "In der Schule heißt der erste Entwurf la brutta (copia) und die Reinschrift la bella (copia)."
   },
   "ex": [
    {
@@ -3110,10 +3110,10 @@
    },
    {
     "lv": "B1",
-    "it": "Prima di consegnare la tesi, ne ho scritte almeno cinque [bozze].",
-    "en": "Before handing in my thesis, I wrote at least five drafts of it.",
+    "it": "Prima di consegnare la tesi, ho scritto almeno cinque [bozze].",
+    "en": "Before handing in my thesis, I wrote at least five drafts.",
     "de": "Bevor ich die Arbeit abgegeben habe, habe ich mindestens fünf Entwürfe geschrieben.",
-    "fa": "قبل از تحویل پایان‌نامه، دست‌کم پنج پیش‌نویس از آن نوشتم."
+    "fa": "قبل از تحویل پایان‌نامه، دست‌کم پنج پیش‌نویس نوشتم."
    }
   ],
   "fam": [
@@ -3372,7 +3372,7 @@
     "v": "m",
     "it": "Ti [aggiornerò] stasera su come è andata.",
     "en": "I'll update you tonight on how it went.",
-    "de": "Ich halte dich heute Abend auf dem Laufenden, wie es gelaufen ist.",
+    "de": "Ich sage dir heute Abend Bescheid, wie es gelaufen ist.",
     "fa": "امشب به تو خبر می‌دهم که چطور پیش رفت."
    },
    {

@@ -3327,10 +3327,10 @@
    {
     "lv": "B1",
     "v": "m",
-    "it": "Dubito che [otterremmo] uno sconto migliore altrove.",
-    "en": "I doubt we'd get a better discount elsewhere.",
-    "de": "Ich bezweifle, dass wir anderswo einen besseren Rabatt bekommen würden.",
-    "fa": "بعید می‌دانم جای دیگری تخفیف بهتری بگیریم."
+    "it": "Dubito che si [ottenga] uno sconto migliore altrove.",
+    "en": "I doubt you'd get a better discount elsewhere.",
+    "de": "Ich bezweifle, dass man anderswo einen besseren Rabatt bekommt.",
+    "fa": "بعید می‌دانم جای دیگری تخفیف بهتری بدهند."
    }
   ],
   "fam": [

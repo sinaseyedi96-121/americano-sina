@@ -567,7 +567,7 @@
   "pos": "noun",
   "en": "do-it-yourself, DIY",
   "de": "das Heimwerken",
-  "fa": "کارهای دستی خانه، خودت انجام بده",
+  "fa": "کارهای تعمیراتی خانه به دست خود",
   "it": [
    [
     "m",
@@ -602,7 +602,7 @@
     "it": "Ho comprato le mensole in un negozio di [fai da te].",
     "en": "I bought the shelves at a DIY store.",
     "de": "Ich habe die Regalbretter im Baumarkt gekauft.",
-    "fa": "قفسه‌ها را از یک فروشگاه ابزار و لوازم خانگی خریدم."
+    "fa": "قفسه‌ها را از یک فروشگاه ابزار و یراق خریدم."
    },
    {
     "lv": "B1",
@@ -1302,7 +1302,7 @@
   "say": "pro·ta·go·nì·sta",
   "pos": "noun",
   "en": "main character, lead",
-  "de": "der Hauptdarsteller, die Hauptdarstellerin",
+  "de": "die Hauptfigur, der Hauptdarsteller, die Hauptdarstellerin",
   "fa": "شخصیت اصلی، نقش اول",
   "it": [
    [
@@ -1319,6 +1319,12 @@
    ]
   ],
   "de_f": [
+   [
+    "f",
+    "die Hauptfigur",
+    "die Hauptfiguren",
+    "eine Hauptfigur"
+   ],
    [
     "m",
     "der Hauptdarsteller",
@@ -2176,7 +2182,7 @@
     "it": "Ieri [ho parlato] con la professoressa per mezz'ora.",
     "en": "Yesterday I talked with the teacher for half an hour.",
     "de": "Gestern habe ich eine halbe Stunde mit der Lehrerin gesprochen.",
-    "fa": "دیروز نیم ساعت با استادم حرف زدم."
+    "fa": "دیروز نیم ساعت با معلمم حرف زدم."
    },
    {
     "lv": "B1",

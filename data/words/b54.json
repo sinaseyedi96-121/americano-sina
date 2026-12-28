@@ -1009,7 +1009,7 @@
    ]
   ],
   "tip": {
-   "en": "Doubled, it becomes playful: “Quasi quasi prendo un gelato” = I'm tempted to have an ice cream. The s is usually voiced, like z in “rose”.",
+   "en": "Doubled, it becomes playful: “Quasi quasi prendo un gelato” = I'm tempted to have an ice cream. The s is usually voiced, like the s in “rose”.",
    "de": "Verdoppelt klingt es spielerisch: „Quasi quasi prendo un gelato“ = Ich hätte fast Lust auf ein Eis. Das s wird meist stimmhaft gesprochen."
   }
  },
@@ -1460,7 +1460,7 @@
     "v": "m",
     "it": "Non lo farei [neanche] se mi pagassero il doppio.",
     "en": "I wouldn't do it even if they paid me double.",
-    "de": "Das würde ich nicht einmal machen, wenn man mir das Doppelte zahlen würde.",
+    "de": "Das würde ich nicht einmal dann machen, wenn man mir das Doppelte zahlen würde.",
     "fa": "حتی اگر دو برابر هم به من پول بدهند این کار را نمی‌کنم."
    }
   ],
@@ -1615,7 +1615,7 @@
   "w": "infatti",
   "say": "in·fàt·ti",
   "pos": "adverb",
-  "en": "in fact, indeed, that's why",
+  "en": "in fact, indeed",
   "de": "tatsächlich, nämlich",
   "fa": "در واقع، همین‌طور است",
   "ex": [
@@ -1623,7 +1623,7 @@
     "lv": "A1",
     "it": "Fa freddo, [infatti] porto due maglioni.",
     "en": "It's cold, in fact I'm wearing two jumpers.",
-    "de": "Es ist kalt, ich trage nämlich zwei Pullover.",
+    "de": "Es ist kalt, ich trage ja auch zwei Pullover.",
     "fa": "هوا سرد است، برای همین دو تا پلیور پوشیده‌ام."
    },
    {
@@ -1983,7 +1983,7 @@
     "it": "[Sebbene] sia piccola, la casa è molto bella.",
     "en": "Although it is small, the house is very nice.",
     "de": "Obwohl es klein ist, ist das Haus sehr schön.",
-    "fa": "خانه، اگرچه کوچک، خیلی قشنگ است."
+    "fa": "خانه با اینکه کوچک است، خیلی قشنگ است."
    },
    {
     "lv": "A2",

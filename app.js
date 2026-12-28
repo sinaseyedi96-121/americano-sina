@@ -5,6 +5,10 @@ const STEPS = [1, 3, 7, 14];                           // smart review: days unt
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const endings = s => esc(s).replace(/(^|[\s(\/])(-\p{L}[\p{L}-]*)/gu, '$1<span class="nw">$2</span>');   // keep “-iate” in one piece
+const stress = d => {                                  // one-syllable words need no stress mark (dì and dà are other words)
+  const bare = d.say.normalize('NFD').replace(/\u0300|\u0301/g, ''), word = d.w.replace(/^(il|lo|la|i|gli|le) |^l'/, '');
+  return !/[· ]/.test(d.say) && bare === word ? '' : `<p class="say">Stress: ${esc(d.say)}</p>`;
+};
 const plain = s => s.replace(/[\[\]]/g, '');
 const marked = s => esc(s).replace('[', '<mark>').replace(']', '</mark>');
 const icon = p => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
@@ -119,7 +123,7 @@ function card(r, d) {
   return `<article class="card${S.test || S.mode === 'review' && !only ? ' test' : ''}" id="card" data-id="${d.id}">
   <div class="stamp r">${S.mode === 'review' ? 'I remembered' : 'I know it'}</div><div class="stamp l">${S.mode === 'review' ? 'Again' : 'Important'}</div>
   <section class="top"><div class="meta"><span>${d.lv}, ${d.pos}, ${esc(d.topic.toLowerCase())}</span><button type="button" class="save" data-act="mark" data-v="${d.id}" aria-pressed="${isImp(d.id)}">${isImp(d.id) ? 'Important' : 'Mark'}</button></div>
-    <button type="button" class="word" lang="it" ${audio(d.w)}>${esc(d.w)}</button><p class="say">Stress: ${esc(d.say)}</p>
+    <button type="button" class="word" lang="it" ${audio(d.w)}>${esc(d.w)}</button>${stress(d)}
     <div class="listen"><button type="button" ${audio(d.w)}>${SPK}Listen</button>${d.w2 ? `<button type="button" lang="it" ${audio(d.w2)}>${SPK}${esc(d.w2)}</button>` : ''}<button type="button" data-act="slow" aria-pressed="${S.slow}">Slow</button></div></section>
   <section><dl class="mean">${LANGS.filter(l => S[l[0]]).map(l => `<dt>${l[1]}</dt><dd class="tr" lang="${l[0]}">${esc(d[l[0]])}</dd>`).join('')}</dl></section>
   <section><h2>In a sentence</h2>${d.ex.map(e => example(e)).join('')}</section>

@@ -13,7 +13,7 @@
    {
     "lv": "A1",
     "v": "m",
-    "it": "La [larghezza] del letto è un metro e sessanta.",
+    "it": "La [larghezza] del letto è di un metro e sessanta.",
     "en": "The width of the bed is one metre sixty.",
     "de": "Die Breite des Bettes beträgt einen Meter sechzig.",
     "fa": "عرض تخت یک متر و شصت سانت است."
@@ -445,8 +445,8 @@
    ]
   ],
   "tip": {
-   "en": "After “se” never use the conditional: “se avessi tempo, verrei”, not “se avrei”. “Sé” with an accent means “oneself”.",
-   "de": "Nach „se“ steht nie das Condizionale: „se avessi tempo, verrei“, nicht „se avrei“. „Sé“ mit Akzent heißt „sich“."
+   "en": "After “se” meaning “if” never use the conditional: “se avessi tempo, verrei”, not “se avrei”. “Sé” with an accent means “oneself”.",
+   "de": "Nach „se“ im Sinn von „wenn“ steht nie das Condizionale: „se avessi tempo, verrei“, nicht „se avrei“. „Sé“ mit Akzent heißt „sich“."
   }
  },
  {
@@ -582,7 +582,7 @@
   "ex": [
    {
     "lv": "A1",
-    "it": "Scusi, [dove] è il bagno?",
+    "it": "Scusi, [dov'è] il bagno?",
     "en": "Excuse me, where is the bathroom?",
     "de": "Entschuldigung, wo ist die Toilette?",
     "fa": "ببخشید، دستشویی کجاست؟"

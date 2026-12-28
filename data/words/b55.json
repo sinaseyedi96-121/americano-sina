@@ -450,7 +450,7 @@
     "it": "[Visto che] nessuno lo sapeva, avresti potuto dirmelo prima.",
     "en": "Seeing that nobody knew, you could have told me earlier.",
     "de": "Da es ja niemand wusste, hättest du es mir früher sagen können.",
-    "fa": "حالا که هیچ‌کس نمی‌دانست، می‌توانستی زودتر به من بگویی."
+    "fa": "از آنجا که هیچ‌کس نمی‌دانست، می‌توانستی زودتر به من بگویی."
    }
   ],
   "fam": [
@@ -792,7 +792,7 @@
    {
     "lv": "A1",
     "v": "m",
-    "it": "Qui è caldo [perfino] di notte.",
+    "it": "Qui fa caldo [perfino] di notte.",
     "en": "It's hot here even at night.",
     "de": "Hier ist es sogar nachts heiß.",
     "fa": "اینجا حتی شب‌ها هم گرم است."
@@ -1371,7 +1371,7 @@
    ]
   ],
   "tip": {
-   "en": "No article or preposition follows necessarily: “tramite e-mail”, “tramite un'agenzia”. The stress is on the first syllable: TRA-mi-te.",
+   "en": "No other preposition follows it: “tramite e-mail”, “tramite un'agenzia”. The stress is on the first syllable: TRA-mi-te.",
    "de": "Danach steht keine weitere Präposition: „tramite e-mail“, „tramite un'agenzia“. Betont wird die erste Silbe: TRA-mi-te."
   }
  },
