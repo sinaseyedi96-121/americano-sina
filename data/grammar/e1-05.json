@@ -37,7 +37,7 @@
 "de":"Venire ist unregelmäßig. Man benutzt es, wenn man zum Sprecher kommt oder jemanden begleitet: Vieni con me? Vengo da heißt „ich komme aus“.",
 "tb":[["io","vengo"],["tu","vieni"],["lui / lei / Lei","viene"],["noi","veniamo"],["voi","venite"],["loro","vengono"]],
 "ex":[{"it":"[Vieni] al mare con noi?","en":"Are you coming to the seaside with us?","de":"Kommst du mit uns ans Meer?","fa":"با ما به ساحل می‌آیی؟"},
-{"it":"I signori Klein [vengono] da Amburgo.","v":"m","en":"Mr and Mrs Klein come from Hamburg.","de":"Herr und Frau Klein kommen aus Hamburg.","fa":"آقا و خانم کلاین از هامبورگ می‌آیند."}]}],
+{"it":"I signori Klein [vengono] da Amburgo.","v":"m","en":"Mr and Mrs Klein come from Hamburg.","de":"Herr und Frau Klein kommen aus Hamburg.","fa":"آقا و خانم کلاین اهل هامبورگ هستند."}]}],
 "quiz":[
 {"q":"Scusi, ___ aprire la finestra?","o":["può","puoi","possono"],"a":0,"why":{"en":"Scusi is formal, so we use the Lei form: può.","it":"Scusi è formale, quindi serve la forma con Lei: può.","de":"Scusi ist förmlich, also die Lei-Form: può."}},
 {"q":"Loro ___ domani con il treno.","o":["venono","venite","vengono"],"a":2,"why":{"en":"Io vengo, loro vengono: both have the g.","it":"Io vengo, loro vengono: tutte e due le forme hanno la g.","de":"Io vengo, loro vengono: Beide Formen haben das g."}},
@@ -82,7 +82,7 @@
 "de":"Ordnungszahlen sind Adjektive: Sie stehen vor dem Nomen und richten sich nach ihm. Ab 11 fällt der letzte Vokal weg und -esimo kommt dazu: undicesimo, ventesimo.",
 "tb":[["1° primo","2° secondo","3° terzo","4° quarto"],["5° quinto","6° sesto","7° settimo","8° ottavo"],["9° nono","10° decimo","11° undicesimo","20° ventesimo"]],
 "ex":[{"it":"La camera è al [terzo] piano.","v":"m","en":"The room is on the third floor.","de":"Das Zimmer ist im dritten Stock.","fa":"اتاق در طبقه‌ی سوم است."},
-{"it":"Prenda la [seconda] strada a destra.","en":"Take the second street on the right.","de":"Nehmen Sie die zweite Straße rechts.","fa":"خیابان دوم را به راست بروید."}]}],
+{"it":"Prenda la [seconda] strada a destra.","en":"Take the second street on the right.","de":"Nehmen Sie die zweite Straße rechts.","fa":"وارد خیابان دوم سمت راست شوید."}]}],
 "quiz":[
 {"q":"Il mio compleanno è ___ ottobre.","o":["il tre","il terzo","tre il"],"a":0,"why":{"en":"Dates take a normal number: il tre ottobre.","it":"Per la data usiamo un numero normale: il tre ottobre.","de":"Beim Datum steht die Grundzahl: il tre ottobre."}},
 {"q":"Anna abita al ___ piano.","o":["due","seconda","secondo"],"a":2,"why":{"en":"Piano is masculine, so secondo.","it":"Piano è maschile, quindi secondo.","de":"Piano ist männlich, also secondo."}},

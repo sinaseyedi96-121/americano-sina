@@ -56,7 +56,7 @@
     "it": "Ieri la [sindaca] ha inaugurato la nuova scuola.",
     "en": "Yesterday the mayor opened the new school.",
     "de": "Gestern hat die Bürgermeisterin die neue Schule eröffnet.",
-    "fa": "دیروز خانم شهردار مدرسهٔ جدید را افتتاح کرد."
+    "fa": "دیروز خانم شهردار مدرسه‌ی جدید را افتتاح کرد."
    },
    {
     "lv": "B1",
@@ -364,7 +364,7 @@
     "it": "Nel mio quartiere vivevano persone di [religioni] diverse.",
     "en": "People of different religions used to live in my neighbourhood.",
     "de": "In meinem Viertel lebten Menschen verschiedener Religionen.",
-    "fa": "در محلهٔ من آدم‌هایی با دین‌های مختلف زندگی می‌کردند."
+    "fa": "در محله‌ی من آدم‌هایی با دین‌های مختلف زندگی می‌کردند."
    },
    {
     "lv": "B1",
@@ -392,7 +392,7 @@
     "la fede",
     "faith, wedding ring",
     "der Glaube, der Ehering",
-    "ایمان، حلقهٔ ازدواج"
+    "ایمان، حلقه‌ی ازدواج"
    ]
   ]
  },
@@ -694,7 +694,7 @@
     "la denuncia dei redditi",
     "tax return",
     "die Steuererklärung",
-    "اظهارنامهٔ مالیاتی"
+    "اظهارنامه‌ی مالیاتی"
    ]
   ]
  },
@@ -982,7 +982,7 @@
     "it": "Ogni due anni [rinnovavamo] il permesso di soggiorno.",
     "en": "Every two years we used to renew our residence permit.",
     "de": "Alle zwei Jahre haben wir die Aufenthaltserlaubnis verlängert.",
-    "fa": "هر دو سال یک بار اجازهٔ اقامتمان را تمدید می‌کردیم."
+    "fa": "هر دو سال یک بار اجازه‌ی اقامتمان را تمدید می‌کردیم."
    },
    {
     "lv": "B1",
@@ -1057,7 +1057,7 @@
     "it": "Ecco la mia [tessera] della biblioteca.",
     "en": "Here is my library card.",
     "de": "Hier ist mein Bibliotheksausweis.",
-    "fa": "این هم کارت کتابخانهٔ من."
+    "fa": "این هم کارت کتابخانه‌ی من."
    },
    {
     "lv": "A2",
@@ -1470,7 +1470,7 @@
     "it": "Hai il [permesso] dei tuoi genitori?",
     "en": "Do you have your parents' permission?",
     "de": "Hast du die Erlaubnis deiner Eltern?",
-    "fa": "اجازهٔ پدر و مادرت را داری؟"
+    "fa": "اجازه‌ی پدر و مادرت را داری؟"
    },
    {
     "lv": "A2",
@@ -1499,7 +1499,7 @@
     "il permesso di soggiorno",
     "residence permit",
     "die Aufenthaltserlaubnis",
-    "اجازهٔ اقامت"
+    "اجازه‌ی اقامت"
    ],
    [
     "chiedere il permesso",
@@ -1551,7 +1551,7 @@
     "it": "Tutti i bambini hanno [diritto] alla scuola.",
     "en": "All children have the right to go to school.",
     "de": "Alle Kinder haben ein Recht auf Schule.",
-    "fa": "همهٔ بچه‌ها حق دارند به مدرسه بروند."
+    "fa": "همه‌ی بچه‌ها حق دارند به مدرسه بروند."
    },
    {
     "lv": "A2",
@@ -1634,7 +1634,7 @@
     "it": "Cento anni fa la [società] italiana era molto diversa.",
     "en": "A hundred years ago Italian society was very different.",
     "de": "Vor hundert Jahren war die italienische Gesellschaft ganz anders.",
-    "fa": "صد سال پیش جامعهٔ ایتالیا خیلی فرق داشت."
+    "fa": "صد سال پیش جامعه‌ی ایتالیا خیلی فرق داشت."
    },
    {
     "lv": "B1",
@@ -1710,7 +1710,7 @@
     "it": "A scuola abbiamo parlato della nascita della [democrazia] ad Atene.",
     "en": "At school we talked about the birth of democracy in Athens.",
     "de": "In der Schule haben wir über die Entstehung der Demokratie in Athen gesprochen.",
-    "fa": "در مدرسه دربارهٔ پیدایش دموکراسی در آتن حرف زدیم."
+    "fa": "در مدرسه درباره‌ی پیدایش دموکراسی در آتن حرف زدیم."
    },
    {
     "lv": "B1",
@@ -1793,7 +1793,7 @@
     "it": "La [Costituzione] stabilisce che tutti i cittadini siano uguali davanti alla legge.",
     "en": "The constitution establishes that all citizens are equal before the law.",
     "de": "Die Verfassung legt fest, dass alle Bürger vor dem Gesetz gleich sind.",
-    "fa": "قانون اساسی مقرر می‌کند که همهٔ شهروندان در برابر قانون برابرند."
+    "fa": "قانون اساسی مقرر می‌کند که همه‌ی شهروندان در برابر قانون برابرند."
    }
   ],
   "fam": [
@@ -1876,7 +1876,7 @@
     "il parlamentare",
     "member of parliament",
     "der Abgeordnete",
-    "نمایندهٔ مجلس"
+    "نماینده‌ی مجلس"
    ],
    [
     "la Camera dei deputati",
@@ -2223,7 +2223,7 @@
     "it": "Negli anni Settanta i miei genitori [manifestavano] spesso.",
     "en": "In the seventies my parents often went on demonstrations.",
     "de": "In den Siebzigern haben meine Eltern oft demonstriert.",
-    "fa": "در دههٔ هفتاد پدر و مادرم زیاد به تظاهرات می‌رفتند."
+    "fa": "در دهه‌ی هفتاد پدر و مادرم زیاد به تظاهرات می‌رفتند."
    },
    {
     "lv": "B1",
@@ -2306,7 +2306,7 @@
     "it": "In segno di [protesta], i lavoratori sono rimasti fuori dai cancelli.",
     "en": "As a sign of protest, the workers stayed outside the gates.",
     "de": "Aus Protest sind die Arbeiter vor den Toren geblieben.",
-    "fa": "کارگران به نشانهٔ اعتراض بیرون دروازه‌ها ماندند."
+    "fa": "کارگران به نشانه‌ی اعتراض بیرون دروازه‌ها ماندند."
    }
   ],
   "fam": [
@@ -2477,14 +2477,14 @@
     "it": "Leggo un libro sull'[immigrazione] in Italia.",
     "en": "I'm reading a book about immigration to Italy.",
     "de": "Ich lese ein Buch über die Einwanderung nach Italien.",
-    "fa": "کتابی دربارهٔ مهاجرت به ایتالیا می‌خوانم."
+    "fa": "کتابی درباره‌ی مهاجرت به ایتالیا می‌خوانم."
    },
    {
     "lv": "A2",
     "it": "L'[immigrazione] è cresciuta molto negli anni Novanta.",
     "en": "Immigration grew a lot in the nineties.",
     "de": "Die Einwanderung hat in den Neunzigern stark zugenommen.",
-    "fa": "مهاجرت در دههٔ نود خیلی زیاد شد."
+    "fa": "مهاجرت در دهه‌ی نود خیلی زیاد شد."
    },
    {
     "lv": "B1",
@@ -2750,7 +2750,7 @@
     "it": "A Genova c'è un museo dell'[emigrazione].",
     "en": "In Genoa there is an emigration museum.",
     "de": "In Genua gibt es ein Auswanderungsmuseum.",
-    "fa": "در جنوا موزهٔ مهاجرت هست."
+    "fa": "در جنوا موزه‌ی مهاجرت هست."
    },
    {
     "lv": "A2",
@@ -3012,7 +3012,7 @@
     "it": "A scuola parliamo di [razzismo].",
     "en": "At school we talk about racism.",
     "de": "In der Schule sprechen wir über Rassismus.",
-    "fa": "در مدرسه دربارهٔ نژادپرستی حرف می‌زنیم."
+    "fa": "در مدرسه درباره‌ی نژادپرستی حرف می‌زنیم."
    },
    {
     "lv": "A2",
@@ -3095,7 +3095,7 @@
     "it": "Prima di conoscerla avevo dei [pregiudizi] su di lei.",
     "en": "Before I got to know her, I was prejudiced against her.",
     "de": "Bevor ich sie kannte, hatte ich Vorurteile gegen sie.",
-    "fa": "قبل از اینکه بشناسمش، دربارهٔ او پیش‌داوری داشتم."
+    "fa": "قبل از اینکه بشناسمش، درباره‌ی او پیش‌داوری داشتم."
    },
    {
     "lv": "B1",
@@ -3254,7 +3254,7 @@
     "it": "Una scuola gratuita e di qualità ridurrebbe le [disuguaglianze] sociali.",
     "en": "Free, high-quality schools would reduce social inequality.",
     "de": "Eine kostenlose und gute Schule würde soziale Ungleichheiten verringern.",
-    "fa": "مدرسهٔ رایگان و باکیفیت نابرابری‌های اجتماعی را کم می‌کند."
+    "fa": "مدرسه‌ی رایگان و باکیفیت نابرابری‌های اجتماعی را کم می‌کند."
    }
   ],
   "fam": [

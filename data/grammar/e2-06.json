@@ -19,7 +19,7 @@
 {"it":"[Sii] gentile con tua sorella.","v":"m","en":"Be nice to your sister.","de":"Sei nett zu deiner Schwester.","fa":"با خواهرت مهربان باش."}]}],
 "quiz":[
 {"q":"Dai, Marta, ___ qualcosa!","o":["dici","di'","dice"],"a":1,"why":{"en":"The tu command of dire is di'.","it":"L'imperativo di dire con tu è di'.","de":"Der Imperativ von dire mit tu ist di'."}},
-{"q":"Paolo, ___ buono!","o":["sei","è","sii"],"a":2,"why":{"en":"The command of essere is sii, not the present sei.","it":"L'imperativo di essere è sii, non il presente sei.","de":"Der Imperativ von essere ist sii, nicht das Präsens sei."}},
+{"q":"Per favore, Paolo, ___ gentile con i nonni!","o":["sei","è","sii"],"a":2,"why":{"en":"The command of essere is sii, not the present sei.","it":"L'imperativo di essere è sii, non il presente sei.","de":"Der Imperativ von essere ist sii, nicht das Präsens sei."}},
 {"q":"Non preoccuparti, ___ tranquilla!","o":["sta'","stia","state"],"a":0,"why":{"en":"We speak to one friend with tu: sta'.","it":"Parliamo a una persona con tu: sta'.","de":"Man spricht eine Person mit tu an: sta'."}}],
 "words":["dire","fare","dare","stare","andare"]},
 {"id":"e2-06-imperativo-negativo","title":{"it":"Non fumare! L'imperativo negativo","en":"Don't! The negative command with tu","de":"Tu das nicht! Der verneinte Imperativ"},
@@ -65,7 +65,7 @@
 "ex":[{"it":"Quel fungo [non lo toccare]!","v":"m","en":"Don't touch that mushroom!","de":"Fass den Pilz da nicht an!","fa":"به آن قارچ دست نزن!"},
 {"it":"[Non preoccuparti]!","en":"Don't worry!","de":"Mach dir keine Sorgen!","fa":"نگران نباش!"}]}],
 "quiz":[
-{"q":"Il latte è in frigo: ___!","o":["lo prendi","prendilo","prendelo"],"a":1,"why":{"en":"The pronoun joins the tu form prendi: prendilo.","it":"Il pronome si unisce a prendi: prendilo.","de":"Das Pronomen hängt an prendi: prendilo."}},
+{"q":"Il latte è in frigo: ___!","o":["lo prendere","prendilo","prendelo"],"a":1,"why":{"en":"The pronoun joins the tu form prendi: prendilo.","it":"Il pronome si unisce a prendi: prendilo.","de":"Das Pronomen hängt an prendi: prendilo."}},
 {"q":"Hai i compiti: ___ subito!","o":["falli","fali","li fa'"],"a":0,"why":{"en":"Fa' + li doubles the consonant: falli.","it":"Fa' + li ha la doppia consonante: falli.","de":"Fa' + li verdoppelt den Konsonanten: falli."}},
 {"q":"Leo è triste: ___ una cosa bella.","o":["diglli","gli di'","digli"],"a":2,"why":{"en":"Gli is the only pronoun that is not doubled: digli.","it":"Gli è l'unico pronome senza doppia: digli.","de":"Gli wird als einziges Pronomen nicht verdoppelt: digli."}},
 {"q":"È un segreto: ___ a nessuno!","o":["non dillo","non dirlo","dirlo non"],"a":1,"why":{"en":"Negative with tu: non + infinitive + pronoun.","it":"Negativo con tu: non + infinito + pronome.","de":"Verneint bei tu: non + Infinitiv + Pronomen."}}],

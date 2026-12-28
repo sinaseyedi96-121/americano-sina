@@ -67,7 +67,7 @@
 "quiz":[
 {"q":"Lucia ___ partire prima.","o":["è dovuta","è dovuto","ha dovuta"],"a":0,"why":{"en":"Partire takes essere, so è dovuta, with -a for Lucia.","it":"Partire vuole essere, quindi è dovuta, con la -a per Lucia.","de":"Partire steht mit essere, also è dovuta, mit -a für Lucia."}},
 {"q":"Noi ___ mangiare una pizza.","o":["siamo voluti","abbiamo voluti","abbiamo voluto"],"a":2,"why":{"en":"Mangiare takes avere, and the participle ends in -o.","it":"Mangiare vuole avere e il participio finisce in -o.","de":"Mangiare steht mit avere, und das Partizip endet auf -o."}},
-{"q":"___ chiamarti, ma ho dimenticato: scusa!","o":["Ho dovuto","Dovevo","Devo"],"a":1,"why":{"en":"It was a duty that was not done: imperfect.","it":"Era un dovere, ma non è successo: imperfetto.","de":"Es war eine Pflicht, die nicht erfüllt wurde: Imperfekt."}}],
+{"q":"___ chiamarti, ma mi sono dimenticata: scusa!","o":["Ho dovuto","Dovevo","Devo"],"a":1,"why":{"en":"It was a duty that was not done: imperfect.","it":"Era un dovere, ma non è successo: imperfetto.","de":"Es war eine Pflicht, die nicht erfüllt wurde: Imperfekt."}}],
 "words":["dovere","potere","volere","uscire","rispondere"]},
 {"id":"e2-09-connettivi","title":{"it":"Però, quindi, perché, mentre, quando","en":"Linking words","de":"Bindewörter"},
 "parts":[

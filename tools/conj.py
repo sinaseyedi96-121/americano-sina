@@ -130,7 +130,6 @@ def conj(base, isc=None):
 AUX = {'essere':P('sono sei è siamo siete sono'),'avere':P('ho hai ha abbiamo avete hanno')}
 STO = P('sto stai sta stiamo state stanno'); STAVO = P('stavo stavi stava stavamo stavate stavano')
 MI = P('mi ti si ci vi si'); ME = P('me te se ce ve se')
-WEATHER = {'piovere', 'nevicare', 'grandinare', 'gelare', 'tuonare'}      # no subject, so no feminine
 NOCONT = set('essere avere stare potere dovere volere sapere piacere dispiacere valere appartenere contenere sembrare bastare esistere parere'.split())
 NOIMP = set('potere dovere volere piacere dispiacere sembrare bastare parere'.split())
 MONO = {"va' / vai":'va',"da' / dai":'da',"sta' / stai":'sta',"fa' / fai":'fa',"di'":'di'}
@@ -143,7 +142,7 @@ def table(v):
     else: pr = [''] * 6
     pp = v['pp']; la = cl in ('la', 'ce la')
     if la or v.get('tail') == 'la pena': part = [pp[:-1] + 'a'] * 6
-    elif b in WEATHER and v.get('persons') == '3s': part = [pp] * 6
+    elif v.get('persons') == '3s': part = [pp] * 6      # impersonal: è piovuto, si è trattato di
     elif v['aux'] == 'essere': part = [pp + '/' + 'a'] * 3 + [pp[:-1] + 'i/e'] * 3
     else: part = [pp] * 6
     s['pp'] = [f'{a} {p}' for a, p in zip(AUX[v['aux']], part)]

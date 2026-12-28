@@ -34,7 +34,7 @@
     "it": "[Prego], si accomodi pure, il dottore arriva fra qualche minuto.",
     "en": "Please, do have a seat, the doctor will be here in a few minutes.",
     "de": "Bitte, nehmen Sie doch Platz, der Arzt kommt in ein paar Minuten.",
-    "fa": "بفرمایید بنشینید، دکتر چند دقیقهٔ دیگر می‌آید."
+    "fa": "بفرمایید بنشینید، دکتر چند دقیقه‌ی دیگر می‌آید."
    }
   ],
   "fam": [
@@ -306,7 +306,7 @@
     "it": "Mi [ha raccontato] tutto del suo viaggio in India.",
     "en": "She told me all about her trip to India.",
     "de": "Sie hat mir alles von ihrer Indienreise erzählt.",
-    "fa": "همه‌چیز را دربارهٔ سفرش به هند برایم تعریف کرد."
+    "fa": "همه‌چیز را درباره‌ی سفرش به هند برایم تعریف کرد."
    },
    {
     "lv": "A2",
@@ -415,7 +415,7 @@
     "it": "I miei fratelli [discutono] sempre di calcio.",
     "en": "My brothers are always arguing about football.",
     "de": "Meine Brüder diskutieren immer über Fußball.",
-    "fa": "برادرهایم همیشه دربارهٔ فوتبال بحث می‌کنند."
+    "fa": "برادرهایم همیشه درباره‌ی فوتبال بحث می‌کنند."
    },
    {
     "lv": "A2",
@@ -423,7 +423,7 @@
     "it": "[Abbiamo discusso] del problema con tutta la classe.",
     "en": "We discussed the problem with the whole class.",
     "de": "Wir haben das Problem mit der ganzen Klasse besprochen.",
-    "fa": "دربارهٔ این مشکل با همهٔ کلاس بحث کردیم."
+    "fa": "درباره‌ی این مشکل با همه‌ی کلاس بحث کردیم."
    },
    {
     "lv": "A2",
@@ -438,7 +438,7 @@
     "it": "Se ne [discutessimo] con calma, troveremmo una soluzione.",
     "en": "If we discussed it calmly, we'd find a solution.",
     "de": "Wenn wir in Ruhe darüber reden würden, würden wir eine Lösung finden.",
-    "fa": "اگر با آرامش دربارهٔ آن صحبت کنیم، راه‌حلی پیدا می‌کنیم."
+    "fa": "اگر با آرامش درباره‌ی آن صحبت کنیم، راه‌حلی پیدا می‌کنیم."
    }
   ],
   "fam": [
@@ -954,7 +954,7 @@
     "it": "Per il mio compleanno [inviterò] tutta la classe.",
     "en": "I'll invite the whole class to my birthday.",
     "de": "Zu meinem Geburtstag werde ich die ganze Klasse einladen.",
-    "fa": "برای تولدم همهٔ کلاس را دعوت خواهم کرد."
+    "fa": "برای تولدم همه‌ی کلاس را دعوت خواهم کرد."
    },
    {
     "lv": "B1",
@@ -1139,7 +1139,7 @@
     "it": "[Hai spedito] la lettera all'assicurazione?",
     "en": "Did you post the letter to the insurance company?",
     "de": "Hast du den Brief an die Versicherung abgeschickt?",
-    "fa": "نامهٔ بیمه را پست کردی؟"
+    "fa": "نامه‌ی بیمه را پست کردی؟"
    },
    {
     "lv": "A2",
@@ -1174,7 +1174,7 @@
     "le spese di spedizione",
     "shipping costs",
     "die Versandkosten",
-    "هزینهٔ ارسال"
+    "هزینه‌ی ارسال"
    ]
   ]
  },
@@ -1373,7 +1373,7 @@
     "it": "Per il compleanno [ha ricevuto] una bicicletta nuova.",
     "en": "For her birthday she got a new bicycle.",
     "de": "Zum Geburtstag hat sie ein neues Fahrrad bekommen.",
-    "fa": "برای تولدش یک دوچرخهٔ نو هدیه گرفت."
+    "fa": "برای تولدش یک دوچرخه‌ی نو هدیه گرفت."
    },
    {
     "lv": "B1",
@@ -1471,7 +1471,7 @@
     "la bustina",
     "sachet, small bag",
     "der Beutel, das Tütchen",
-    "ساشه، کیسهٔ کوچک"
+    "ساشه، کیسه‌ی کوچک"
    ],
    [
     "la busta paga",
@@ -1626,7 +1626,7 @@
     "it": "Se il [postino] non trova nessuno, lascia un avviso nella cassetta.",
     "en": "If the postman finds nobody in, he leaves a notice in the letterbox.",
     "de": "Wenn der Briefträger niemanden antrifft, lässt er eine Benachrichtigung im Briefkasten.",
-    "fa": "اگر پستچی کسی را پیدا نکند، یک برگهٔ اطلاع در صندوق پست می‌گذارد."
+    "fa": "اگر پستچی کسی را پیدا نکند، یک برگه‌ی اطلاع در صندوق پست می‌گذارد."
    }
   ],
   "fam": [
@@ -1659,7 +1659,7 @@
   "pos": "noun",
   "en": "post, mail, post office",
   "de": "die Post",
-  "fa": "پست، نامه‌ها، ادارهٔ پست",
+  "fa": "پست، نامه‌ها، اداره‌ی پست",
   "it": [
    [
     "f",
@@ -1687,7 +1687,7 @@
     "it": "Vado alla [posta] a pagare una bolletta.",
     "en": "I'm going to the post office to pay a bill.",
     "de": "Ich gehe zur Post, um eine Rechnung zu bezahlen.",
-    "fa": "می‌روم ادارهٔ پست تا قبض بپردازم."
+    "fa": "می‌روم اداره‌ی پست تا قبض بپردازم."
    },
    {
     "lv": "A2",
@@ -1710,7 +1710,7 @@
     "l'ufficio postale",
     "post office",
     "das Postamt",
-    "ادارهٔ پست"
+    "اداره‌ی پست"
    ],
    [
     "il postino",
@@ -1768,7 +1768,7 @@
     "it": "Leggo una [rivista] di moda.",
     "en": "I'm reading a fashion magazine.",
     "de": "Ich lese eine Modezeitschrift.",
-    "fa": "یک مجلهٔ مد می‌خوانم."
+    "fa": "یک مجله‌ی مد می‌خوانم."
    },
    {
     "lv": "A2",
@@ -1797,7 +1797,7 @@
     "l'edicola",
     "newsstand",
     "der Zeitungskiosk",
-    "دکهٔ روزنامه‌فروشی"
+    "دکه‌ی روزنامه‌فروشی"
    ],
    [
     "la copertina",
@@ -1844,14 +1844,14 @@
     "it": "Leggo un [articolo] sul clima.",
     "en": "I'm reading an article about the climate.",
     "de": "Ich lese einen Artikel über das Klima.",
-    "fa": "مقاله‌ای دربارهٔ آب‌وهوا می‌خوانم."
+    "fa": "مقاله‌ای درباره‌ی آب‌وهوا می‌خوانم."
    },
    {
     "lv": "A2",
     "it": "Mia sorella ha scritto un [articolo] per il giornale della scuola.",
     "en": "My sister wrote an article for the school paper.",
     "de": "Meine Schwester hat einen Artikel für die Schülerzeitung geschrieben.",
-    "fa": "خواهرم مقاله‌ای برای روزنامهٔ مدرسه نوشت."
+    "fa": "خواهرم مقاله‌ای برای روزنامه‌ی مدرسه نوشت."
    },
    {
     "lv": "B1",
@@ -1933,7 +1933,7 @@
     "it": "Ieri ho visto un bel [programma] sugli animali.",
     "en": "Yesterday I watched a nice programme about animals.",
     "de": "Gestern habe ich eine schöne Sendung über Tiere gesehen.",
-    "fa": "دیروز برنامهٔ خوبی دربارهٔ حیوانات دیدم."
+    "fa": "دیروز برنامه‌ی خوبی درباره‌ی حیوانات دیدم."
    },
    {
     "lv": "B1",
@@ -2096,7 +2096,7 @@
     "it": "In casa nostra si litiga sempre per chi debba tenere il [telecomando].",
     "en": "In our house there's always a fight over who gets to hold the remote.",
     "de": "Bei uns zu Hause gibt es immer Streit, wer die Fernbedienung haben darf.",
-    "fa": "در خانهٔ ما همیشه سر اینکه کنترل دست چه کسی باشد دعواست."
+    "fa": "در خانه‌ی ما همیشه سر اینکه کنترل دست چه کسی باشد دعواست."
    }
   ],
   "fam": [
@@ -2192,13 +2192,13 @@
     "il grande schermo",
     "the big screen, cinema",
     "die große Leinwand, das Kino",
-    "پردهٔ سینما"
+    "پرده‌ی سینما"
    ],
    [
     "lo schermo tattile",
     "touchscreen",
     "der Touchscreen",
-    "صفحهٔ لمسی"
+    "صفحه‌ی لمسی"
    ]
   ]
  },
@@ -2273,7 +2273,7 @@
     "il tastierista",
     "keyboard player",
     "der Keyboarder",
-    "نوازندهٔ کیبورد"
+    "نوازنده‌ی کیبورد"
    ]
   ]
  },
@@ -2395,7 +2395,7 @@
     "it": "L'orario è sul [sito] della scuola.",
     "en": "The timetable is on the school's website.",
     "de": "Der Stundenplan steht auf der Website der Schule.",
-    "fa": "برنامهٔ ساعت‌ها روی سایت مدرسه هست."
+    "fa": "برنامه‌ی ساعت‌ها روی سایت مدرسه هست."
    },
    {
     "lv": "A2",
@@ -2430,7 +2430,7 @@
     "il sito archeologico",
     "archaeological site",
     "die archäologische Stätte",
-    "محوطهٔ باستانی"
+    "محوطه‌ی باستانی"
    ]
   ]
  },
@@ -2813,7 +2813,7 @@
     "it": "Sarebbe comodo se tutti i telefoni usassero lo stesso [caricabatterie].",
     "en": "It would be handy if all phones used the same charger.",
     "de": "Es wäre praktisch, wenn alle Handys dasselbe Ladegerät hätten.",
-    "fa": "چه خوب می‌شد اگر همهٔ گوشی‌ها از یک شارژر استفاده می‌کردند."
+    "fa": "چه خوب می‌شد اگر همه‌ی گوشی‌ها از یک شارژر استفاده می‌کردند."
    }
   ],
   "fam": [
@@ -2972,7 +2972,7 @@
     "l'applicazione",
     "application",
     "die Anwendung",
-    "برنامهٔ کاربردی"
+    "برنامه‌ی کاربردی"
    ],
    [
     "scaricare un'app",

@@ -81,7 +81,7 @@
 "ex":[{"it":"Vado al concerto [con] mia sorella.","en":"I'm going to the concert with my sister.","de":"Ich gehe mit meiner Schwester ins Konzert.","fa":"با خواهرم به کنسرت می‌روم."},
 {"it":"Andiamo a Roma [in] treno.","v":"m","en":"We are going to Rome by train.","de":"Wir fahren mit dem Zug nach Rom.","fa":"با قطار به رم می‌رویم."}]}],
 "quiz":[
-{"q":"La sera vado spesso ___ teatro.","o":["a","in","con"],"a":0,"why":{"en":"The fixed phrase is a teatro.","it":"L'espressione è a teatro.","de":"Der feste Ausdruck ist a teatro."}},
+{"q":"La sera vado spesso ___ teatro.","o":["a","di","con"],"a":0,"why":{"en":"The fixed phrase is a teatro.","it":"L'espressione è a teatro.","de":"Der feste Ausdruck ist a teatro."}},
 {"q":"I miei amici vanno ___ montagna.","o":["a","con","in"],"a":2,"why":{"en":"We say in montagna, but al mare.","it":"Diciamo in montagna, ma al mare.","de":"Man sagt in montagna, aber al mare."}},
 {"q":"Esci ___ Giulia?","o":["in","con","a"],"a":1,"why":{"en":"Con means together with a person.","it":"Con indica la persona che è insieme a te.","de":"Con heißt „mit“ einer Person."}}],
 "words":["in","a","con","casa","palestra"]},

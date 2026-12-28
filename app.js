@@ -91,8 +91,8 @@ function nounForms(d) {
   ${S.de && d.de_f?.length ? `<p class="lab">German</p><div class="forms">${d.de_f.map(([g, s, p, u]) => `<div class="f g-${g}">${chip(g)}<b lang="de">${esc(s)}</b><b lang="de">${esc(p)}</b>${note(g, u)}</div>`).join('')}</div>` : ''}<p class="key">Singular on the left, plural on the right.</p></section>`;
 }
 function adjForms(d) {
-  return `<section><h2>Masculine and feminine</h2><p class="lab">Italian</p><div class="forms">${d.adj.map(([g, s, p]) => `<div class="f g-${g}">${chip(g)}${say(s)}${say(p)}</div>`).join('')}</div><p class="key">Singular on the left, plural on the right.</p>
-  ${S.de && d.de_adj?.length ? `<p class="lab">German</p><div class="forms">${d.de_adj.map(([g, s]) => `<div class="f two g-${g}">${chip(g)}<b lang="de">${esc(s)}</b></div>`).join('')}</div>${d.de_comp ? `<p class="key" lang="de">${esc(d.de_comp)}</p>` : ''}` : ''}</section>`;
+  return `<section><h2>Masculine and feminine</h2><p class="lab">Italian</p><div class="forms">${d.adj.filter(x => x[1] || x[2]).map(([g, s, p]) => `<div class="f g-${g}">${chip(g)}${say(s)}${say(p)}</div>`).join('')}</div><p class="key">Singular on the left, plural on the right.</p>
+  ${S.de && d.de_adj?.length ? `<p class="lab">German</p><div class="forms">${d.de_adj.filter(x => x[1]).map(([g, s]) => `<div class="f two g-${g}">${chip(g)}<b lang="de">${esc(s)}</b></div>`).join('')}</div>${d.de_comp ? `<p class="key" lang="de">${esc(d.de_comp)}</p>` : ''}` : ''}</section>`;
 }
 function meaning(d, t) {                               // meaning of each tense from the principal parts
   const {en: e, de: g, fa: f} = d.m, was = 'was', q = '؟';

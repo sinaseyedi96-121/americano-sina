@@ -59,9 +59,9 @@
 {"id":"e2-04-accordo-participio","title":{"it":"L'ho comprato, l'ho comprata","en":"Participle agreement with lo, la, li, le","de":"Das Partizip mit lo, la, li, le"},
 "parts":[
 {"h":{"en":"The participle follows the pronoun","it":"Il participio concorda con il pronome","de":"Das Partizip richtet sich nach dem Pronomen"},
-"en":"With avere the participle normally ends in -o. But when lo, la, li, le or ne stands before it, the participle takes the ending of the pronoun.",
-"it":"Con avere il participio finisce normalmente in -o. Ma se prima c'è lo, la, li, le o ne, il participio prende la desinenza del pronome.",
-"de":"Mit avere endet das Partizip normalerweise auf -o. Steht aber lo, la, li, le oder ne davor, übernimmt das Partizip dessen Endung.",
+"en":"With avere the participle normally ends in -o. But when lo, la, li, le or ne stands before it, the participle agrees with the noun that the pronoun replaces.",
+"it":"Con avere il participio finisce normalmente in -o. Ma se prima c'è lo, la, li, le o ne, il participio concorda con il nome che il pronome sostituisce.",
+"de":"Mit avere endet das Partizip normalerweise auf -o. Steht aber lo, la, li, le oder ne davor, richtet sich das Partizip nach dem Nomen, für das das Pronomen steht.",
 "tb":[["il pane","l'ho comprato"],["la torta","l'ho comprata"],["i piatti","li ho comprati"],["le mele","le ho comprate"],["due mele","ne ho comprate due"]],
 "ex":[{"it":"Hai lavato la frutta? - Sì, [l'ho lavata].","v":"m","en":"Did you wash the fruit? - Yes, I did.","de":"Hast du das Obst gewaschen? - Ja, habe ich.","fa":"میوه را شستی؟ - بله، شستم."},
 {"it":"I piatti [li ho messi] sul tavolo.","en":"I put the plates on the table.","de":"Die Teller habe ich auf den Tisch gestellt.","fa":"بشقاب‌ها را روی میز گذاشتم."}]},

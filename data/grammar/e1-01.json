@@ -15,7 +15,7 @@
 "it":"La h di ho, hai, ha non si pronuncia: serve solo quando scriviamo. Per l'età usiamo avere, non essere.",
 "de":"Das h in ho, hai, ha spricht man nicht, man schreibt es nur. Beim Alter benutzt man avere, nicht essere: Man „hat“ Jahre.",
 "tb":[["io","ho","I have"],["tu","hai","you have"],["lui / lei","ha","he / she has"],["Lei","ha","you have (formal)"]],
-"ex":[{"it":"[Ho] venti anni.","v":"m","en":"I am twenty years old.","de":"Ich bin zwanzig Jahre alt.","fa":"من بیست سال دارم."},
+"ex":[{"it":"[Ho] vent'anni.","v":"m","en":"I am twenty years old.","de":"Ich bin zwanzig Jahre alt.","fa":"من بیست سال دارم."},
 {"it":"Anna [ha] un cane.","en":"Anna has a dog.","de":"Anna hat einen Hund.","fa":"آنا یک سگ دارد."},
 {"it":"[Hai] una penna?","en":"Do you have a pen?","de":"Hast du einen Stift?","fa":"یک خودکار داری؟"}]},
 {"h":{"en":"Chiamarsi: to be called","it":"Il verbo chiamarsi","de":"Chiamarsi: heißen"},
@@ -72,7 +72,7 @@
 {"it":"[Hai] un gatto?","en":"Do you have a cat?","de":"Hast du eine Katze?","fa":"گربه داری؟"}]}],
 "quiz":[
 {"q":"___ ti chiami? - Mi chiamo Sara.","o":["Come","Quanti","Di dove"],"a":0,"why":{"en":"Italian asks “how” you are called: Come ti chiami?","it":"Per il nome si chiede: Come ti chiami?","de":"Wie im Deutschen fragt man „wie“: Come ti chiami?"}},
-{"q":"___ anni ha Marco? - Ha trenta anni.","o":["Come","Qual","Quanti"],"a":2,"why":{"en":"Anni is plural and we ask for a number: quanti.","it":"Anni è plurale e chiediamo un numero: quanti.","de":"Anni ist Plural und man fragt nach einer Zahl: quanti."}},
+{"q":"___ anni ha Marco? - Ha trent'anni.","o":["Come","Qual","Quanti"],"a":2,"why":{"en":"Anni is plural and we ask for a number: quanti.","it":"Anni è plurale e chiediamo un numero: quanti.","de":"Anni ist Plural und man fragt nach einer Zahl: quanti."}},
 {"q":"___ sei? - Sono di Firenze.","o":["Quanti","Di dove","Qual"],"a":1,"why":{"en":"The answer gives a home town with di, so the question is Di dove sei?","it":"La risposta dice la città con di, quindi la domanda è: Di dove sei?","de":"Die Antwort nennt mit di die Herkunft, also fragt man: Di dove sei?"}}],
 "words":["come","dove","quanto","quale"]},
 {"id":"e1-01-il-la","title":{"it":"Il, la e i titoli","en":"Il, la and titles","de":"Il, la und Anreden"},

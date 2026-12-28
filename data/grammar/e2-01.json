@@ -88,7 +88,7 @@
 "de":"Troppo funktioniert wie molto. Vor einem Adjektiv oder nach einem Verb bleibt es gleich, vor einem Nomen passt es sich an: troppi vestiti.",
 "tb":[["troppo larga","adjective","too wide"],["costa troppo","verb","costs too much"],["troppa gente","noun","too many people"],["troppe scarpe","noun","too many shoes"]],
 "ex":[{"it":"Questi jeans sono [troppo] stretti.","v":"m","en":"These jeans are too tight.","de":"Diese Jeans ist zu eng.","fa":"این شلوار جین خیلی تنگ است."},
-{"it":"Hai [troppe] borse!","en":"You have too many bags!","de":"Du hast zu viele Taschen!","fa":"کیف‌هایت زیادی زیاد است!"}]}],
+{"it":"Hai [troppe] borse!","en":"You have too many bags!","de":"Du hast zu viele Taschen!","fa":"زیادی کیف داری!"}]}],
 "quiz":[
 {"q":"Il cotone è più leggero ___ lana.","o":["che la","della","come la"],"a":1,"why":{"en":"Two nouns are compared with di: di + la = della.","it":"Per confrontare due nomi usiamo di: di + la = della.","de":"Zwei Nomen vergleicht man mit di: di + la = della."}},
 {"q":"La maglia è ___ grande.","o":["troppo","troppa","troppe"],"a":0,"why":{"en":"Before an adjective troppo does not change.","it":"Prima di un aggettivo troppo non cambia.","de":"Vor einem Adjektiv bleibt troppo gleich."}},

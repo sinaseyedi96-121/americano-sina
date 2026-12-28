@@ -36,7 +36,7 @@
 "de":"Ci steht nicht nur für Orte. Es ersetzt auch eine Sache bei Verben mit a, in oder su: pensare a, credere a, contare su, riuscire a. Das entspricht oft „daran, darauf“.",
 "tb":[["pensare a","Ci penso io.","I'll see to it."],["credere a","Non ci credo.","I don't believe it."],["contare su","Ci conto!","I'm counting on it!"],["riuscire a","Non ci riesco.","I can't manage it."]],
 "ex":[{"it":"Il colloquio? [Ci] penso sempre.","v":"m","en":"The interview? I think about it all the time.","de":"Das Vorstellungsgespräch? Ich denke ständig daran.","fa":"مصاحبه؟ مدام به آن فکر می‌کنم."},
-{"it":"È una storia strana: non [ci] credo.","en":"It's a strange story: I don't believe it.","de":"Das ist eine seltsame Geschichte: Ich glaube nicht daran.","fa":"داستان عجیبی است: باورش نمی‌کنم."}]},
+{"it":"È una storia strana: non [ci] credo.","en":"It's a strange story: I don't believe it.","de":"Das ist eine seltsame Geschichte: Ich glaube sie nicht.","fa":"داستان عجیبی است: باورش نمی‌کنم."}]},
 {"h":{"en":"Ne replaces di + thing","it":"Ne sostituisce di + cosa","de":"Ne ersetzt di + Sache"},
 "en":"Ne replaces a thing or a person after verbs and phrases with di: parlare di, avere bisogno di, essere sicuro di, avere voglia di.",
 "it":"Ne sostituisce una cosa o una persona con i verbi e le espressioni che vogliono di: parlare di, avere bisogno di, essere sicuro di, avere voglia di.",
@@ -47,7 +47,7 @@
 "quiz":[
 {"q":"Il computer? Non posso prestartelo, ___ ho bisogno io.","o":["ci","lo","ne"],"a":2,"why":{"en":"Avere bisogno takes di, so ne.","it":"Avere bisogno vuole di, quindi ne.","de":"Avere bisogno steht mit di, also ne."}},
 {"q":"È difficile, ma ___ riuscirò!","o":["ci","ne","la"],"a":0,"why":{"en":"Riuscire takes a, so ci.","it":"Riuscire vuole a, quindi ci.","de":"Riuscire steht mit a, also ci."}},
-{"q":"Hai parlato con il capo delle ferie? - Sì, ___ abbiamo parlato ieri.","o":["le","ne","ci"],"a":1,"why":{"en":"Parlare di qualcosa: di + thing becomes ne.","it":"Parlare di qualcosa: di + cosa diventa ne.","de":"Parlare di qualcosa: di + Sache wird zu ne."}}],
+{"q":"Avete già parlato delle ferie? - Sì, ___ abbiamo parlato ieri.","o":["le","ne","ci"],"a":1,"why":{"en":"Parlare di qualcosa: di + thing becomes ne.","it":"Parlare di qualcosa: di + cosa diventa ne.","de":"Parlare di qualcosa: di + Sache wird zu ne."}}],
 "words":["pensare","credere","riuscire","parlare","avere-bisogno-di"]},
 {"id":"e3-02-verbi-pronominali","title":{"it":"I verbi pronominali","en":"Verbs with built-in pronouns","de":"Verben mit festen Pronomen"},
 "parts":[
@@ -84,7 +84,7 @@
 "en":"The pronoun has the article even for one family member: mia madre, but la mia. After essere, to say who owns something, the article is often left out: È tuo?",
 "it":"Il pronome ha l'articolo anche con una persona della famiglia: mia madre, ma la mia. Dopo essere, per dire di chi è una cosa, spesso l'articolo non c'è: È tuo?",
 "de":"Das Pronomen steht auch bei einem Familienmitglied mit Artikel: mia madre, aber la mia. Nach essere fällt der Artikel oft weg, wenn es um den Besitz geht: È tuo?",
-"ex":[{"it":"Mia madre lavora ancora, [la tua] è in pensione?","v":"m","en":"My mother still works, is yours retired?","de":"Meine Mutter arbeitet noch, ist deine in Rente?","fa":"مادر من هنوز کار می‌کند، مال تو بازنشسته است؟"},
+"ex":[{"it":"Mia madre lavora ancora, [la tua] è in pensione?","v":"m","en":"My mother still works, is yours retired?","de":"Meine Mutter arbeitet noch, ist deine in Rente?","fa":"مادر من هنوز کار می‌کند، مادر تو بازنشسته است؟"},
 {"it":"Di chi è questa penna? È [tua]?","en":"Whose pen is this? Is it yours?","de":"Wem gehört der Stift? Ist das deiner?","fa":"این خودکار مال کیست؟ مال توست؟"}]}],
 "quiz":[
 {"q":"Il mio contratto scade a maggio. ___?","o":["E tuo","E il tuo","E la tua"],"a":1,"why":{"en":"Contratto is masculine singular: il tuo.","it":"Contratto è maschile singolare: il tuo.","de":"Contratto ist männlich und Singular: il tuo."}},

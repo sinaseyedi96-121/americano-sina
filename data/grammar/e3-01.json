@@ -88,7 +88,7 @@
 "quiz":[
 {"q":"Carlo non ha la penna: ___ presto io.","o":["gliela","la gli","glielo"],"a":0,"why":{"en":"To him + la penna = gliela.","it":"«A lui» + la penna = gliela.","de":"„Ihm“ + la penna = gliela."}},
 {"q":"Mi compri i biglietti? - Sì, ___ compro oggi.","o":["ti li","me li","te li"],"a":2,"why":{"en":"The answer is to you, so ti becomes te: te li.","it":"Nella risposta la persona è «a te»: ti diventa te, te li.","de":"In der Antwort geht es um „dir“: ti wird zu te, also te li."}},
-{"q":"Hai detto la notizia ai tuoi? - Sì, ___ ieri.","o":["gliel'ho detto","gliel'ho detta","le ho detta"],"a":1,"why":{"en":"The participle agrees with la notizia, and gli + la gives gliel'.","it":"Il participio concorda con la notizia, e gli + la diventa gliel'.","de":"Das Partizip richtet sich nach la notizia, und gli + la ergibt gliel'."}},
+{"q":"Hai dato la notizia ai tuoi? - Sì, ___ ieri.","o":["gliel'ho dato","gliel'ho data","le ho data"],"a":1,"why":{"en":"The participle agrees with la notizia, and gli + la gives gliel'.","it":"Il participio concorda con la notizia, e gli + la diventa gliel'.","de":"Das Partizip richtet sich nach la notizia, und gli + la ergibt gliel'."}},
 {"q":"È una bella storia: devi ___!","o":["raccontarmela","mi la raccontare","raccontarlami"],"a":0,"why":{"en":"Person first, then thing, both attached: raccontarmela.","it":"Prima la persona, poi la cosa, uniti all'infinito: raccontarmela.","de":"Erst Person, dann Sache, beide angehängt: raccontarmela."}}],
 "words":["portare","mandare","prestare","raccontare","mettersi"]},
 {"id":"e3-01-prefisso-in","title":{"it":"Il contrario con in-","en":"Opposites with in-","de":"Gegenteile mit in-"},

@@ -24,7 +24,7 @@
 {"id":"e3-09-discorso-indiretto-passato","title":{"it":"Il discorso indiretto al passato: ha detto che...","en":"Reported speech in the past: he said that...","de":"Die indirekte Rede in der Vergangenheit: er sagte, dass..."},
 "parts":[
 {"h":{"en":"The tenses move back","it":"I tempi cambiano","de":"Die Zeiten verschieben sich"},
-"en":"After ha detto, disse or diceva the tense usually moves one step back. Imperfect, past perfect and conditional past stay as they are.",
+"en":"After ha detto, disse or diceva the tense usually moves one step back. The imperfect, past perfect and past conditional stay as they are.",
 "it":"Dopo ha detto, disse o diceva il tempo del verbo di solito cambia. L'imperfetto, il trapassato e il condizionale passato restano uguali.",
 "de":"Nach ha detto, disse oder diceva verschiebt sich die Zeit meist um eine Stufe in die Vergangenheit. Imperfekt, Plusquamperfekt und Konditional der Vergangenheit bleiben gleich.",
 "tb":[["direct","indirect"],["presente: «Sono stanco.»","imperfetto: era stanco"],["passato prossimo: «Ho capito.»","trapassato: aveva capito"],["futuro: «Partirò.»","condizionale passato: sarebbe partito"],["imperfetto: «Dormivo.»","imperfetto: dormiva"]],

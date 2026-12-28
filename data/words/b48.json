@@ -488,7 +488,7 @@
     "it": "Mia madre non mi [permette] di uscire.",
     "en": "My mother doesn't allow me to go out.",
     "de": "Meine Mutter erlaubt mir nicht auszugehen.",
-    "fa": "مادرم به من اجازهٔ بیرون رفتن نمی‌دهد."
+    "fa": "مادرم به من اجازه‌ی بیرون رفتن نمی‌دهد."
    },
    {
     "lv": "A2",
@@ -524,7 +524,7 @@
     "permettersi",
     "to afford",
     "sich leisten",
-    "از عهدهٔ خرج چیزی برآمدن"
+    "از عهده‌ی خرج چیزی برآمدن"
    ],
    [
     "vietare",
@@ -1056,10 +1056,10 @@
   "ex": [
    {
     "lv": "A1",
-    "it": "Grazie, [basta] così!",
-    "en": "Thanks, that's enough!",
-    "de": "Danke, das reicht!",
-    "fa": "ممنون، همین کافی است!"
+    "it": "Grazie, per me [basta] così!",
+    "en": "Thanks, that's enough for me!",
+    "de": "Danke, das reicht mir!",
+    "fa": "ممنون، برای من همین کافی است!"
    },
    {
     "lv": "A2",
@@ -1090,7 +1090,7 @@
     "abbastanza",
     "enough, quite",
     "genug, ziemlich",
-    "به‌اندازهٔ کافی، نسبتاً"
+    "به‌اندازه‌ی کافی، نسبتاً"
    ],
    [
     "Basta!",
@@ -1166,10 +1166,10 @@
   "ex": [
    {
     "lv": "A1",
-    "it": "Mi [manchi] tanto!",
-    "en": "I miss you so much!",
-    "de": "Du fehlst mir so sehr!",
-    "fa": "دلم خیلی برایت تنگ شده!"
+    "it": "Ciao nonna, mi [manchi] tanto!",
+    "en": "Hi Grandma, I miss you so much!",
+    "de": "Hallo Oma, du fehlst mir so sehr!",
+    "fa": "سلام مادربزرگ، دلم خیلی برایت تنگ شده!"
    },
    {
     "lv": "A1",
@@ -1192,7 +1192,7 @@
     "it": "Se tu partissi, [mancheresti] a tutti noi.",
     "en": "If you left, we would all miss you.",
     "de": "Wenn du weggehen würdest, würdest du uns allen fehlen.",
-    "fa": "اگر بروی، دل همهٔ ما برایت تنگ می‌شود."
+    "fa": "اگر بروی، دل همه‌ی ما برایت تنگ می‌شود."
    }
   ],
   "fam": [
@@ -1296,7 +1296,7 @@
     "it": "Per il viaggio [avrai bisogno di] un nuovo passaporto.",
     "en": "For the trip you'll need a new passport.",
     "de": "Für die Reise wirst du einen neuen Pass brauchen.",
-    "fa": "برای سفر به گذرنامهٔ جدید نیاز خواهی داشت."
+    "fa": "برای سفر به گذرنامه‌ی جدید نیاز خواهی داشت."
    },
    {
     "lv": "B1",
@@ -1627,7 +1627,7 @@
     "it": "Il gatto [si è abituato] subito alla nuova casa.",
     "en": "The cat got used to the new house right away.",
     "de": "Die Katze hat sich sofort an die neue Wohnung gewöhnt.",
-    "fa": "گربه زود به خانهٔ جدید عادت کرد."
+    "fa": "گربه زود به خانه‌ی جدید عادت کرد."
    },
    {
     "lv": "A2",
@@ -2195,10 +2195,10 @@
    },
    {
     "lv": "A2",
-    "it": "La mia famiglia mi [ha] sempre [appoggiata].",
-    "en": "My family has always supported me.",
-    "de": "Meine Familie hat mich immer unterstützt.",
-    "fa": "خانواده‌ام همیشه از من حمایت کرده‌اند."
+    "it": "I miei genitori mi [hanno appoggiata] in questa scelta.",
+    "en": "My parents supported me in this choice.",
+    "de": "Meine Eltern haben mich bei dieser Entscheidung unterstützt.",
+    "fa": "پدر و مادرم در این انتخاب از من حمایت کردند."
    },
    {
     "lv": "B1",
@@ -3440,7 +3440,7 @@
     "it": "Gli studenti [hanno realizzato] un video sulla loro città.",
     "en": "The students made a video about their town.",
     "de": "Die Schüler haben ein Video über ihre Stadt gedreht.",
-    "fa": "دانش‌آموزان ویدئویی دربارهٔ شهرشان ساختند."
+    "fa": "دانش‌آموزان ویدئویی درباره‌ی شهرشان ساختند."
    },
    {
     "lv": "B1",
@@ -3549,7 +3549,7 @@
     "it": "La nuova fabbrica [ha creato] duecento posti di lavoro.",
     "en": "The new factory has created two hundred jobs.",
     "de": "Die neue Fabrik hat zweihundert Arbeitsplätze geschaffen.",
-    "fa": "کارخانهٔ جدید دویست شغل ایجاد کرده است."
+    "fa": "کارخانه‌ی جدید دویست شغل ایجاد کرده است."
    },
    {
     "lv": "A2",
@@ -3768,7 +3768,7 @@
     "it": "Le onde [distruggono] il castello di sabbia.",
     "en": "The waves destroy the sandcastle.",
     "de": "Die Wellen zerstören die Sandburg.",
-    "fa": "موج‌ها قلعهٔ شنی را خراب می‌کنند."
+    "fa": "موج‌ها قلعه‌ی شنی را خراب می‌کنند."
    },
    {
     "lv": "A2",
@@ -4136,7 +4136,7 @@
     "it": "Con le nuove finestre [ridurremo] le spese di riscaldamento.",
     "en": "With the new windows we'll reduce our heating costs.",
     "de": "Mit den neuen Fenstern werden wir die Heizkosten senken.",
-    "fa": "با پنجره‌های جدید هزینهٔ گرمایش را کاهش خواهیم داد."
+    "fa": "با پنجره‌های جدید هزینه‌ی گرمایش را کاهش خواهیم داد."
    },
    {
     "lv": "B1",
@@ -4353,10 +4353,10 @@
    {
     "lv": "A1",
     "v": "m",
-    "it": "L'uomo [nega] tutto.",
-    "en": "The man denies everything.",
-    "de": "Der Mann leugnet alles.",
-    "fa": "مرد همه‌چیز را انکار می‌کند."
+    "it": "L'uomo [nega] sempre tutto.",
+    "en": "The man always denies everything.",
+    "de": "Der Mann leugnet immer alles.",
+    "fa": "مرد همیشه همه‌چیز را انکار می‌کند."
    },
    {
     "lv": "A2",

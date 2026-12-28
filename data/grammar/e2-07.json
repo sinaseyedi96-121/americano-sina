@@ -25,7 +25,7 @@
 "ex":[{"it":"[Non beva] alcolici.","v":"m","en":"Don't drink alcohol.","de":"Trinken Sie keinen Alkohol.","fa":"مشروبات الکلی نخورید."},
 {"it":"[Non lavori] troppo, signor Conti.","en":"Don't work too much, Mr Conti.","de":"Arbeiten Sie nicht zu viel, Herr Conti.","fa":"آقای کنتی، زیاد کار نکنید."}]}],
 "quiz":[
-{"q":"Signora, ___ questa medicina la sera.","o":["prendi","prenda","prende"],"a":1,"why":{"en":"With Lei, -ere verbs end in -a: prenda.","it":"Con Lei i verbi in -ere finiscono in -a: prenda.","de":"Bei Lei enden Verben auf -ere auf -a: prenda."}},
+{"q":"Signora, per favore ___ questa medicina la sera!","o":["prendi","prenda","prende"],"a":1,"why":{"en":"With Lei, -ere verbs end in -a: prenda.","it":"Con Lei i verbi in -ere finiscono in -a: prenda.","de":"Bei Lei enden Verben auf -ere auf -a: prenda."}},
 {"q":"Dottore, mi ___ la verità!","o":["dica","dice","di'"],"a":0,"why":{"en":"Dire has the Lei form dica.","it":"Dire con Lei è dica.","de":"Die Lei-Form von dire ist dica."}},
 {"q":"Signor Bassi, non ___!","o":["fumare","fuma","fumi"],"a":2,"why":{"en":"The infinitive is only for tu; with Lei say non fumi.","it":"L'infinito è solo per tu; con Lei diciamo non fumi.","de":"Der Infinitiv gilt nur für tu, bei Lei heißt es non fumi."}},
 {"q":"Bambini, ___ i denti!","o":["lavati","lavatevi","si lavi"],"a":1,"why":{"en":"Several children: voi form plus vi.","it":"I bambini sono più di uno: forma con voi più vi.","de":"Mehrere Kinder: voi-Form plus vi."}}],

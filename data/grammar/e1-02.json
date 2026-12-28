@@ -55,7 +55,7 @@
 "quiz":[
 {"q":"Come ___, signora?","o":["è","fa","sta"],"a":2,"why":{"en":"To ask how someone feels, use stare; the Lei form is sta.","it":"Per chiedere come va usiamo stare; con Lei la forma è sta.","de":"Nach dem Befinden fragt man mit stare; die Lei-Form ist sta."}},
 {"q":"Loro ___ due bambini.","o":["avete","hanno","anno"],"a":1,"why":{"en":"The loro form of avere is hanno, with h. Anno means year.","it":"La forma di avere con loro è hanno, con la h. Anno è un'altra parola: 12 mesi.","de":"Die loro-Form von avere ist hanno mit h. Anno heißt „Jahr“."}},
-{"q":"Pietro ___ il meccanico.","o":["fa","è","sta"],"a":0,"why":{"en":"With the article (il meccanico) the verb is fare.","it":"Con l'articolo (il meccanico) il verbo è fare.","de":"Mit Artikel (il meccanico) steht das Verb fare."}}],
+{"q":"Pietro ___ il meccanico.","o":["fa","ha","sta"],"a":0,"why":{"en":"With the article (il meccanico) the verb is fare.","it":"Con l'articolo (il meccanico) il verbo è fare.","de":"Mit Artikel (il meccanico) steht das Verb fare."}}],
 "words":["essere","avere","fare","stare"]},
 {"id":"e1-02-articoli","title":{"it":"Il nome singolare e l'articolo determinativo","en":"Singular nouns and the word “the”","de":"Nomen im Singular und der bestimmte Artikel"},
 "parts":[
@@ -88,7 +88,7 @@
 "de":"Un ist die normale männliche Form, auch vor Vokal. Uno steht vor denselben Buchstaben wie lo. Weiblich heißt es una, vor Vokal un': Nur weibliche Wörter haben den Apostroph.",
 "tb":[["un","un libro, un amico","masculine"],["uno","uno studente, uno zaino","m., s + consonant, z"],["una","una casa, una scuola","feminine"],["un'","un'amica, un'idea","f., vowel"]],
 "ex":[{"it":"Marco è [un] amico di Sara.","en":"Marco is a friend of Sara's.","de":"Marco ist ein Freund von Sara.","fa":"مارکو یکی از دوستان سارا است."},
-{"it":"Ho [un'] idea!","v":"m","en":"I have an idea!","de":"Ich habe eine Idee!","fa":"یک فکری دارم!"},
+{"it":"Ho [un']idea!","v":"m","en":"I have an idea!","de":"Ich habe eine Idee!","fa":"یک فکری دارم!"},
 {"it":"Cerco [uno] zaino.","v":"m","en":"I'm looking for a backpack.","de":"Ich suche einen Rucksack.","fa":"دنبال یک کوله‌پشتی می‌گردم."}]},
 {"h":{"en":"Questo and questa","it":"Questo e questa","de":"Questo und questa"},
 "en":"Questo means this and agrees with the person or thing: questo for masculine, questa for feminine. Use it to introduce people too.",
@@ -138,7 +138,7 @@
 "it":"Impara prima le decine. Da quaranta in poi finiscono tutte in -anta.",
 "de":"Lerne zuerst die Zehner. Ab quaranta enden alle auf -anta.",
 "tb":[["20 venti","30 trenta","40 quaranta"],["50 cinquanta","60 sessanta","70 settanta"],["80 ottanta","90 novanta","100 cento"]],
-"ex":[{"it":"Mio nonno ha [ottanta] anni.","en":"My grandfather is eighty.","de":"Mein Großvater ist achtzig.","fa":"پدربزرگم هشتاد سال دارد."},
+"ex":[{"it":"Mio nonno ha [ottant'anni].","en":"My grandfather is eighty.","de":"Mein Großvater ist achtzig.","fa":"پدربزرگم هشتاد سال دارد."},
 {"it":"Il biglietto costa [cinquanta] euro.","v":"m","en":"The ticket costs fifty euros.","de":"Die Fahrkarte kostet fünfzig Euro.","fa":"بلیت پنجاه یورو است."}]},
 {"h":{"en":"Putting tens and units together","it":"Decine e unità insieme","de":"Zehner und Einer zusammen"},
 "en":"Say the ten first, then the unit, in one word: trentadue. Before uno and otto the ten loses its last vowel: ventuno, ventotto. Tre at the end takes an accent: ventitré.",

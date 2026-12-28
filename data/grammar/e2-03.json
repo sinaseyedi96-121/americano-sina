@@ -26,7 +26,7 @@
 {"it":"[Potremmo] vedere una mostra.","en":"We could see an exhibition.","de":"Wir könnten eine Ausstellung besuchen.","fa":"می‌توانیم یک نمایشگاه ببینیم."}]}],
 "quiz":[
 {"q":"Io ___ volentieri a Lisbona.","o":["andrei","anderei","andrebbe"],"a":0,"why":{"en":"Andare has the short stem andr-: andrei.","it":"Andare ha la radice corta andr-: andrei.","de":"Andare hat den kurzen Stamm andr-: andrei."}},
-{"q":"Scusi, ___ chiudere la porta?","o":["potresti","potrei","potrebbe"],"a":2,"why":{"en":"Scusi is formal, so the Lei form potrebbe.","it":"Scusi è formale, quindi la forma con Lei: potrebbe.","de":"Scusi ist förmlich, also die Lei-Form potrebbe."}},
+{"q":"Scusi, ___ chiudere la porta?","o":["potresti","potrebbero","potrebbe"],"a":2,"why":{"en":"Scusi is formal, so the Lei form potrebbe.","it":"Scusi è formale, quindi la forma con Lei: potrebbe.","de":"Scusi ist förmlich, also die Lei-Form potrebbe."}},
 {"q":"Al posto vostro noi ___ una casa al mare.","o":["compreremo","compreremmo","comprerebbero"],"a":1,"why":{"en":"The conditional of noi has -emmo with double m. Compreremo is not this tense: it is the future.","it":"Il condizionale con noi ha -emmo, con due m. Compreremo invece è un altro tempo: il futuro.","de":"Der Konditional hat bei noi -emmo mit Doppel-m. Compreremo ist dagegen das Futur."}},
 {"q":"Sei stanco: ___ andare a letto.","o":["dovresti","doveresti","dovrebbe"],"a":0,"why":{"en":"Dovere has the stem dovr-; the tu form is dovresti.","it":"Dovere ha la radice dovr-; con tu è dovresti.","de":"Dovere hat den Stamm dovr-; die tu-Form ist dovresti."}}],
 "words":["volere","potere","dovere","piacere","aiutare"]},

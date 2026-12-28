@@ -95,7 +95,7 @@
 "ex":[{"it":"Oggi [fa freddo].","v":"m","en":"It's cold today.","de":"Heute ist es kalt.","fa":"امروز هوا سرد است."},
 {"it":"Posso [fare una domanda]?","en":"Can I ask a question?","de":"Darf ich eine Frage stellen?","fa":"می‌توانم یک سؤال بپرسم؟"}]}],
 "quiz":[
-{"q":"La mattina ___ colazione al bar.","o":["prendo la","faccio","ho"],"a":1,"why":{"en":"The fixed phrase is fare colazione, without an article.","it":"L'espressione è fare colazione, senza articolo.","de":"Der feste Ausdruck ist fare colazione, ohne Artikel."}},
+{"q":"La mattina ___ colazione al bar.","o":["sono","faccio","ho"],"a":1,"why":{"en":"The fixed phrase is fare colazione, without an article.","it":"L'espressione è fare colazione, senza articolo.","de":"Der feste Ausdruck ist fare colazione, ohne Artikel."}},
 {"q":"Oggi ___ molto caldo.","o":["ha","sta","fa"],"a":2,"why":{"en":"For the weather Italian says fa caldo.","it":"Per il tempo diciamo fa caldo.","de":"Beim Wetter sagt man fa caldo."}},
 {"q":"Mancano pane e latte: devo fare ___.","o":["la spesa","la doccia","una foto"],"a":0,"why":{"en":"Buying food is fare la spesa.","it":"Comprare da mangiare è fare la spesa.","de":"Lebensmittel einkaufen heißt fare la spesa."}}],
 "words":["fare","colazione","spesa","doccia","passeggiata"]}

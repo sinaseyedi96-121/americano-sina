@@ -43,7 +43,7 @@
     "it": "Ho usato l'[intelligenza artificiale] per tradurre una lettera.",
     "en": "I used artificial intelligence to translate a letter.",
     "de": "Ich habe künstliche Intelligenz benutzt, um einen Brief zu übersetzen.",
-    "fa": "برای ترجمهٔ یک نامه از هوش مصنوعی استفاده کردم."
+    "fa": "برای ترجمه‌ی یک نامه از هوش مصنوعی استفاده کردم."
    },
    {
     "lv": "B1",
@@ -539,7 +539,7 @@
     "it": "L'anno scorso [ho seguito] un corso di fotografia.",
     "en": "Last year I took a photography course.",
     "de": "Letztes Jahr habe ich einen Fotografiekurs besucht.",
-    "fa": "پارسال در یک دورهٔ عکاسی شرکت کردم."
+    "fa": "پارسال در یک دوره‌ی عکاسی شرکت کردم."
    },
    {
     "lv": "B1",
@@ -1312,7 +1312,7 @@
     "it": "Dal parrucchiere ho sentito un [pettegolezzo] sul sindaco.",
     "en": "At the hairdresser's I heard some gossip about the mayor.",
     "de": "Beim Friseur habe ich Klatsch über den Bürgermeister gehört.",
-    "fa": "در آرایشگاه شایعه‌ای دربارهٔ شهردار شنیدم."
+    "fa": "در آرایشگاه شایعه‌ای درباره‌ی شهردار شنیدم."
    },
    {
     "lv": "B1",
@@ -1742,7 +1742,7 @@
     "it": "Dopo la vittoria c'erano [bandiere] a tutte le finestre.",
     "en": "After the win there were flags at every window.",
     "de": "Nach dem Sieg hingen Fahnen an allen Fenstern.",
-    "fa": "بعد از پیروزی، از همهٔ پنجره‌ها پرچم آویزان بود."
+    "fa": "بعد از پیروزی، از همه‌ی پنجره‌ها پرچم آویزان بود."
    },
    {
     "lv": "B1",
@@ -2186,7 +2186,7 @@
     "it": "Prima di [firmare], leggi bene tutto quello che c'è scritto.",
     "en": "Before signing, read carefully everything that's written.",
     "de": "Lies alles gut durch, bevor du unterschreibst.",
-    "fa": "قبل از امضا، همهٔ نوشته‌ها را با دقت بخوان."
+    "fa": "قبل از امضا، همه‌ی نوشته‌ها را با دقت بخوان."
    }
   ],
   "fam": [
@@ -2542,7 +2542,7 @@
     "il fisco",
     "tax authorities",
     "das Finanzamt, der Fiskus",
-    "ادارهٔ مالیات"
+    "اداره‌ی مالیات"
    ],
    [
     "la tessera sanitaria",
@@ -2623,7 +2623,7 @@
     "il permesso di soggiorno",
     "residence permit",
     "die Aufenthaltserlaubnis",
-    "اجازهٔ اقامت"
+    "اجازه‌ی اقامت"
    ]
   ]
  },
@@ -2636,7 +2636,7 @@
   "pos": "noun",
   "en": "police headquarters",
   "de": "das Polizeipräsidium",
-  "fa": "ادارهٔ مرکزی پلیس",
+  "fa": "اداره‌ی مرکزی پلیس",
   "it": [
    [
     "f",
@@ -2664,14 +2664,14 @@
     "it": "Domani vado in [questura] per il permesso.",
     "en": "Tomorrow I'm going to the police headquarters for my permit.",
     "de": "Morgen gehe ich wegen der Aufenthaltserlaubnis zum Polizeipräsidium.",
-    "fa": "فردا برای اجازهٔ اقامت به ادارهٔ پلیس می‌روم."
+    "fa": "فردا برای اجازه‌ی اقامت به اداره‌ی پلیس می‌روم."
    },
    {
     "lv": "A2",
     "it": "In [questura] mi hanno preso le impronte digitali.",
     "en": "At the police headquarters they took my fingerprints.",
     "de": "Im Polizeipräsidium hat man meine Fingerabdrücke genommen.",
-    "fa": "در ادارهٔ پلیس از من اثر انگشت گرفتند."
+    "fa": "در اداره‌ی پلیس از من اثر انگشت گرفتند."
    },
    {
     "lv": "B1",
@@ -2679,7 +2679,7 @@
     "it": "Mi hanno detto che la [questura] mi avrebbe avvisato con un messaggio.",
     "en": "They told me the police headquarters would notify me by text.",
     "de": "Man sagte mir, das Polizeipräsidium würde mich per Nachricht informieren.",
-    "fa": "به من گفتند ادارهٔ پلیس با پیام به من خبر خواهد داد."
+    "fa": "به من گفتند اداره‌ی پلیس با پیام به من خبر خواهد داد."
    }
   ],
   "fam": [
@@ -2835,7 +2835,7 @@
     "it": "I [ladri] sono entrati dalla finestra della cucina.",
     "en": "The thieves got in through the kitchen window.",
     "de": "Die Diebe sind durch das Küchenfenster eingestiegen.",
-    "fa": "دزدها از پنجرهٔ آشپزخانه وارد شدند."
+    "fa": "دزدها از پنجره‌ی آشپزخانه وارد شدند."
    },
    {
     "lv": "B1",
@@ -3028,7 +3028,7 @@
     "it": "L'anno scorso hanno approvato una nuova [legge] sul fumo.",
     "en": "Last year they passed a new law on smoking.",
     "de": "Letztes Jahr wurde ein neues Gesetz zum Rauchen verabschiedet.",
-    "fa": "پارسال قانون جدیدی دربارهٔ سیگار تصویب شد."
+    "fa": "پارسال قانون جدیدی درباره‌ی سیگار تصویب شد."
    },
    {
     "lv": "B1",
@@ -3109,7 +3109,7 @@
     "it": "Il nuovo [governo] ha promesso meno tasse.",
     "en": "The new government promised lower taxes.",
     "de": "Die neue Regierung hat weniger Steuern versprochen.",
-    "fa": "دولت جدید وعدهٔ مالیات کمتر داد."
+    "fa": "دولت جدید وعده‌ی مالیات کمتر داد."
    },
    {
     "lv": "B1",
@@ -3198,7 +3198,7 @@
     "it": "La [presidente] dell'associazione ha ringraziato tutti i volontari.",
     "en": "The chair of the association thanked all the volunteers.",
     "de": "Die Vorsitzende des Vereins hat allen Freiwilligen gedankt.",
-    "fa": "رئیس انجمن از همهٔ داوطلبان تشکر کرد."
+    "fa": "رئیس انجمن از همه‌ی داوطلبان تشکر کرد."
    },
    {
     "lv": "B1",

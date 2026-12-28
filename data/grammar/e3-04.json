@@ -32,10 +32,10 @@
 {"id":"e3-04-come-se","title":{"it":"Come se","en":"As if","de":"Als ob"},
 "parts":[
 {"h":{"en":"A comparison that is not real","it":"Un confronto non reale","de":"Ein irrealer Vergleich"},
-"en":"Come se compares with something that is not true, so it always takes the imperfect subjunctive, even after a main verb in the present.",
-"it":"Come se fa un confronto con una cosa non vera. Vuole sempre il congiuntivo imperfetto, anche se il verbo principale è al presente.",
-"de":"Come se vergleicht mit etwas, das nicht wahr ist. Es steht immer mit dem Konjunktiv Imperfekt, auch nach einem Hauptverb im Präsens, wie „als ob er wäre“.",
-"tb":[["Parla come se","sapesse tutto.","as if he knew"],["Mangi come se","non ci fosse un domani.","as if there were"],["Mi guarda come se","fossi pazzo.","as if I were"]],
+"en":"Come se compares with something that is not true, so it takes the imperfect subjunctive, even after a main verb in the present. For something earlier use the past perfect subjunctive: come se fosse successo ieri.",
+"it":"Come se fa un confronto con una cosa non vera. Vuole il congiuntivo imperfetto, anche se il verbo principale è al presente. Per un fatto precedente usiamo il congiuntivo trapassato: come se fosse successo ieri.",
+"de":"Come se vergleicht mit etwas, das nicht wahr ist. Es steht mit dem Konjunktiv Imperfekt, auch nach einem Hauptverb im Präsens, wie „als ob er wäre“. Für Früheres nimmt man den Konjunktiv Plusquamperfekt: come se fosse successo ieri.",
+"tb":[["Parla come se","sapesse tutto.","as if he knew"],["Mangi come se","non ci fosse un domani.","as if there were no tomorrow"],["Mi guarda come se","fossi pazzo.","as if I were"]],
 "ex":[{"it":"Si comporta come se [fosse] il capo.","en":"He behaves as if he were the boss.","de":"Er benimmt sich, als ob er der Chef wäre.","fa":"طوری رفتار می‌کند که انگار رئیس است."},
 {"it":"Mi parli come se [avessi] cinque anni!","v":"m","en":"You talk to me as if I were five!","de":"Du redest mit mir, als ob ich fünf wäre!","fa":"طوری با من حرف می‌زنی که انگار پنج سالم است!"}]},
 {"h":{"en":"Useful phrases","it":"Espressioni utili","de":"Nützliche Wendungen"},
@@ -45,7 +45,7 @@
 "ex":[{"it":"Fa' come se [fossi] a casa tua!","en":"Make yourself at home!","de":"Fühl dich wie zu Hause!","fa":"راحت باش، انگار خانه‌ی خودت است!"},
 {"it":"Ha continuato a lavorare [come se niente fosse].","v":"m","en":"He went on working as if nothing had happened.","de":"Er hat weitergearbeitet, als wäre nichts gewesen.","fa":"به کارش ادامه داد، انگار نه انگار."}]}],
 "quiz":[
-{"q":"Spende come se ___ ricco.","o":["è","fosse","sia"],"a":1,"why":{"en":"Come se always takes the imperfect subjunctive.","it":"Come se vuole sempre il congiuntivo imperfetto.","de":"Come se verlangt immer den Konjunktiv Imperfekt."}},
+{"q":"Spende come se ___ ricco.","o":["è","fosse","sia"],"a":1,"why":{"en":"Here come se takes the imperfect subjunctive.","it":"Qui come se vuole il congiuntivo imperfetto.","de":"Come se verlangt hier den Konjunktiv Imperfekt."}},
 {"q":"Mi salutano come se mi ___.","o":["conoscessero","conoscono","conoscano"],"a":0,"why":{"en":"Loro in the imperfect subjunctive: conoscessero.","it":"Congiuntivo imperfetto con loro: conoscessero.","de":"Konjunktiv Imperfekt mit loro: conoscessero."}},
 {"q":"Corri come se ___ in ritardo!","o":["saresti","sia","fossi"],"a":2,"why":{"en":"The tu form is fossi; the conditional is not possible after come se.","it":"La forma con tu è fossi; dopo come se non usiamo il condizionale.","de":"Die tu-Form ist fossi; nach come se steht kein Konditional."}}],
 "words":["come","comportarsi","sembrare"]},

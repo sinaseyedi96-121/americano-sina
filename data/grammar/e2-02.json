@@ -87,7 +87,7 @@
 "ex":[{"it":"[Facevamo il bagno] anche a ottobre.","en":"We went swimming even in October.","de":"Wir gingen sogar im Oktober schwimmen.","fa":"حتی در اکتبر هم در دریا شنا می‌کردیم."},
 {"it":"In campeggio [ho fatto amicizia] con tutti.","v":"m","en":"At the campsite I made friends with everyone.","de":"Auf dem Campingplatz habe ich mich mit allen angefreundet.","fa":"در کمپینگ با همه دوست شدم."}]}],
 "quiz":[
-{"q":"Siete mai stati in Puglia? - Sì, ___ siamo stati nel 2019.","o":["ne","ci","vi"],"a":1,"why":{"en":"Ci replaces in Puglia.","it":"Ci sostituisce in Puglia.","de":"Ci ersetzt in Puglia."}},
+{"q":"Siete mai stati in Puglia? - Sì, ___ siamo stati nel 2019.","o":["ne","ci","la"],"a":1,"why":{"en":"Ci replaces in Puglia.","it":"Ci sostituisce in Puglia.","de":"Ci ersetzt in Puglia."}},
 {"q":"Al mare i bambini ___ sempre il bagno.","o":["prendevano","andavano","facevano"],"a":2,"why":{"en":"Fare il bagno means to go for a swim.","it":"L'espressione è fare il bagno.","de":"„Baden gehen“ heißt fare il bagno."}},
 {"q":"È una spiaggia tranquilla: ___ sempre volentieri.","o":["ci torno","torno ci","la torno"],"a":0,"why":{"en":"Ci stands before the verb.","it":"Ci sta prima del verbo.","de":"Ci steht vor dem Verb."}}],
 "words":["fare","tornare","amicizia","viaggio","gita"]},

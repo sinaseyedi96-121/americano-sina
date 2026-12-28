@@ -130,7 +130,7 @@
     "it": "L'anno scorso ho fatto un corso di [arrampicata].",
     "en": "Last year I took a climbing course.",
     "de": "Letztes Jahr habe ich einen Kletterkurs gemacht.",
-    "fa": "پارسال در یک دورهٔ صخره‌نوردی شرکت کردم."
+    "fa": "پارسال در یک دوره‌ی صخره‌نوردی شرکت کردم."
    },
    {
     "lv": "B1",
@@ -240,7 +240,7 @@
     "it": "Due amici [hanno scalato] il Cervino l'estate scorsa.",
     "en": "Two friends climbed the Matterhorn last summer.",
     "de": "Zwei Freunde haben letzten Sommer das Matterhorn bestiegen.",
-    "fa": "دو نفر از دوستانم تابستان گذشته به قلهٔ ماترهورن صعود کردند."
+    "fa": "دو نفر از دوستانم تابستان گذشته به قله‌ی ماترهورن صعود کردند."
    },
    {
     "lv": "A2",
@@ -255,7 +255,7 @@
     "it": "Non credo che sia facile [scalare] una parete di ghiaccio.",
     "en": "I don't think it's easy to climb a wall of ice.",
     "de": "Ich glaube nicht, dass es leicht ist, eine Eiswand zu erklimmen.",
-    "fa": "فکر نمی‌کنم صعود از یک دیوارهٔ یخی آسان باشد."
+    "fa": "فکر نمی‌کنم صعود از یک دیواره‌ی یخی آسان باشد."
    }
   ],
   "fam": [
@@ -329,7 +329,7 @@
     "it": "Da ragazzo facevo [vela] sul lago di Garda.",
     "en": "As a boy I used to go sailing on Lake Garda.",
     "de": "Als Junge bin ich auf dem Gardasee gesegelt.",
-    "fa": "در نوجوانی روی دریاچهٔ گاردا قایقرانی بادبانی می‌کردم."
+    "fa": "در نوجوانی روی دریاچه‌ی گاردا قایقرانی بادبانی می‌کردم."
    },
    {
     "lv": "B1",
@@ -787,7 +787,7 @@
     "it": "In piazza c'è una [scultura] moderna.",
     "en": "There is a modern sculpture in the square.",
     "de": "Auf dem Platz steht eine moderne Skulptur.",
-    "fa": "در میدان یک مجسمهٔ مدرن هست."
+    "fa": "در میدان یک مجسمه‌ی مدرن هست."
    },
    {
     "lv": "A2",
@@ -1113,7 +1113,7 @@
     "it": "Anche se non capisco tutte le parole, l'[opera lirica] mi commuove.",
     "en": "Even though I don't understand every word, opera moves me.",
     "de": "Auch wenn ich nicht jedes Wort verstehe, berührt mich die Oper.",
-    "fa": "با اینکه همهٔ کلمه‌ها را نمی‌فهمم، اپرا مرا تحت تأثیر قرار می‌دهد."
+    "fa": "با اینکه همه‌ی کلمه‌ها را نمی‌فهمم، اپرا مرا تحت تأثیر قرار می‌دهد."
    }
   ],
   "fam": [
@@ -1121,7 +1121,7 @@
     "il cantante lirico",
     "opera singer",
     "der Opernsänger",
-    "خوانندهٔ اپرا"
+    "خواننده‌ی اپرا"
    ],
    [
     "il teatro lirico",
@@ -1289,7 +1289,7 @@
     "il personaggio pubblico",
     "public figure",
     "die Person des öffentlichen Lebens",
-    "چهرهٔ سرشناس"
+    "چهره‌ی سرشناس"
    ]
   ]
  },
@@ -1459,7 +1459,7 @@
     "i mezzi pubblici",
     "public transport",
     "die öffentlichen Verkehrsmittel",
-    "وسایل نقلیهٔ عمومی"
+    "وسایل نقلیه‌ی عمومی"
    ]
   ]
  },
@@ -1931,7 +1931,7 @@
     "il sipario",
     "curtain (theatre)",
     "der Vorhang",
-    "پردهٔ تئاتر"
+    "پرده‌ی تئاتر"
    ]
   ]
  },
@@ -2204,7 +2204,7 @@
     "parlare di",
     "to talk about",
     "sprechen über",
-    "دربارهٔ چیزی حرف زدن"
+    "درباره‌ی چیزی حرف زدن"
    ],
    [
     "parlare al telefono",
@@ -2778,7 +2778,7 @@
     "it": "Le ho scritto un'[e-mail] perché avesse tutte le informazioni.",
     "en": "I wrote her an email so that she would have all the information.",
     "de": "Ich habe ihr eine E-Mail geschrieben, damit sie alle Informationen hat.",
-    "fa": "به او ایمیل زدم تا همهٔ اطلاعات را داشته باشد."
+    "fa": "به او ایمیل زدم تا همه‌ی اطلاعات را داشته باشد."
    }
   ],
   "fam": [
@@ -2867,7 +2867,7 @@
     "la rubrica",
     "contacts, address book",
     "das Adressbuch",
-    "دفترچهٔ تلفن"
+    "دفترچه‌ی تلفن"
    ],
    [
     "sbagliare numero",
@@ -3168,7 +3168,7 @@
     "l'edicola",
     "newsstand",
     "der Zeitungskiosk",
-    "دکهٔ روزنامه‌فروشی"
+    "دکه‌ی روزنامه‌فروشی"
    ],
    [
     "il giorno",
@@ -3235,7 +3235,7 @@
     "it": "È una [notizia] di cui parlano tutti i giornali.",
     "en": "It's a piece of news all the papers are talking about.",
     "de": "Das ist eine Nachricht, über die alle Zeitungen berichten.",
-    "fa": "این خبری است که همهٔ روزنامه‌ها از آن حرف می‌زنند."
+    "fa": "این خبری است که همه‌ی روزنامه‌ها از آن حرف می‌زنند."
    }
   ],
   "fam": [
