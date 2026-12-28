@@ -4,6 +4,7 @@ const KEY = 'americano-sina-v1';                       // never rename: people's
 const STEPS = [1, 3, 7, 14];                           // smart review: days until a word comes back
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const endings = s => esc(s).replace(/(^|[\s(\/])(-\p{L}[\p{L}-]*)/gu, '$1<span class="nw">$2</span>');   // keep “-iate” in one piece
 const plain = s => s.replace(/[\[\]]/g, '');
 const marked = s => esc(s).replace('[', '<mark>').replace(']', '</mark>');
 const icon = p => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
@@ -184,10 +185,10 @@ const rank = (r, q) => { const w = r.w.replace(/^(il|lo|la|i|gli|le) |^l'/, '').
 function topicView() {
   const L0 = topic.lesson, g = topic.t, on = [['en', S.gen], ['it', S.git], ['de', S.gde]].filter(l => l[1]).map(l => l[0]), ls = on.length ? on : ['en'];
   const all = L0.topics, i = all.indexOf(g), next = all[i + 1], qz = quiz[g.id] || {};
-  const para = (o, big) => ls.map((l, k) => `<p lang="${l}" class="${k ? 'itx' : ''}">${esc(o[l])}</p>`).join('');
+  const para = (o, big) => ls.map((l, k) => `<p lang="${l}" class="${k ? 'itx' : ''}">${endings(o[l])}</p>`).join('');
   return `<div class="head"><button type="button" class="tog" data-act="closetopic">Back</button><h1></h1>${modeBtn()}</div><div class="head col" style="padding-top:0"><h1 lang="it">${esc(g.title.it)}</h1><p>${esc([S.gen && g.title.en, S.gde && g.title.de].filter(Boolean).join(' / '))}</p></div>
   <div class="row" style="padding-top:8px"><span>${L0.lv}, lesson ${L0.lesson}</span>${[['gen','EN'],['git','IT'],['gde','DE']].map(l => `<button type="button" class="tog" data-act="flag" data-v="${l[0]}" aria-pressed="${S[l[0]]}">${l[1]}</button>`).join('')}</div>
-  ${g.parts.map(p => `<div class="gram"><h2>${esc(p.h[ls[0]])}</h2>${para(p)}${p.tb?.length ? `<div class="scroll" style="overflow-x:auto"><table><tbody>${p.tb.map(r => `<tr>${r.map((c, k) => `<td>${k ? esc(c) : `<b>${esc(c)}</b>`}</td>`).join('')}</tr>`).join('')}</tbody></table></div>` : ''}${p.ex.map(e => example(e, false)).join('')}</div>`).join('')}
+  ${g.parts.map(p => `<div class="gram"><h2>${esc(p.h[ls[0]])}</h2>${para(p)}${p.tb?.length ? `<div class="scroll" style="overflow-x:auto"><table><tbody>${p.tb.map(r => `<tr>${r.map((c, k) => `<td>${k ? endings(c) : `<b>${endings(c)}</b>`}</td>`).join('')}</tr>`).join('')}</tbody></table></div>` : ''}${p.ex.map(e => example(e, false)).join('')}</div>`).join('')}
   <div class="gram"><h2>Try it</h2>${g.quiz.map((q, k) => { const a = qz[k], t = a !== undefined;
     return `<div class="quiz"><p class="q" lang="it">${esc(q.q)}</p><div class="o">${q.o.map((o, j) => `<button type="button" lang="it" data-act="quiz" data-v="${k}-${j}" ${t ? 'disabled' : ''} class="${t && j === q.a ? 'ok' : t && j === a ? 'no' : ''}">${esc(o)}</button>`).join('')}</div>${t ? `<div class="why"><p>${a === q.a ? 'Right.' : 'Not quite.'}</p>${para(q.why)}</div>` : ''}</div>`; }).join('')}${Object.keys(qz).length ? '<button type="button" class="btn alt" data-act="requiz">Start the quiz again</button>' : ''}</div>
   ${g.words?.some(id => BY[id]) ? `<div class="gram"><h2>Words for this topic</h2><div class="listen">${g.words.filter(id => BY[id]).map(id => `<button type="button" lang="it" data-act="open" data-v="${id}">${esc(BY[id].w)}</button>`).join('')}</div></div>` : ''}
