@@ -39,7 +39,7 @@
 "ex":[{"it":"[Vieni] al mare con noi?","en":"Are you coming to the seaside with us?","de":"Kommst du mit uns ans Meer?","fa":"با ما به ساحل می‌آیی؟"},
 {"it":"I signori Klein [vengono] da Amburgo.","v":"m","en":"Mr and Mrs Klein come from Hamburg.","de":"Herr und Frau Klein kommen aus Hamburg.","fa":"آقا و خانم کلاین از هامبورگ می‌آیند."}]}],
 "quiz":[
-{"q":"Scusi, ___ aprire la finestra?","o":["può","puo'i","potete tu"],"a":0,"why":{"en":"Scusi is formal, so we use the Lei form: può.","it":"Scusi è formale, quindi serve la forma con Lei: può.","de":"Scusi ist förmlich, also die Lei-Form: può."}},
+{"q":"Scusi, ___ aprire la finestra?","o":["può","puoi","possono"],"a":0,"why":{"en":"Scusi is formal, so we use the Lei form: può.","it":"Scusi è formale, quindi serve la forma con Lei: può.","de":"Scusi ist förmlich, also die Lei-Form: può."}},
 {"q":"Loro ___ domani con il treno.","o":["venono","venite","vengono"],"a":2,"why":{"en":"Io vengo, loro vengono: both have the g.","it":"Io vengo, loro vengono: tutte e due le forme hanno la g.","de":"Io vengo, loro vengono: Beide Formen haben das g."}},
 {"q":"Posso ___ una domanda?","o":["faccio","fare","di fare"],"a":1,"why":{"en":"After potere comes the infinitive without a preposition.","it":"Dopo potere c'è l'infinito senza preposizione.","de":"Nach potere steht der Infinitiv ohne Präposition."}}],
 "words":["potere","venire","pagare","ripetere"]},

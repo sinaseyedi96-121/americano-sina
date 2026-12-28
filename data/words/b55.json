@@ -1,0 +1,2545 @@
+[
+ {
+  "id": "eppure",
+  "lv": "B1",
+  "topic": "Little words",
+  "w": "eppure",
+  "say": "ep·pù·re",
+  "pos": "conjunction",
+  "en": "and yet, but still",
+  "de": "und doch, trotzdem",
+  "fa": "و با این حال، ولی باز هم",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "È tardi, [eppure] i bambini non dormono.",
+    "en": "It's late, and yet the children aren't asleep.",
+    "de": "Es ist spät, und doch schlafen die Kinder nicht.",
+    "fa": "دیر است، ولی باز هم بچه‌ها نخوابیده‌اند."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Avevo messo le chiavi qui, [eppure] non le trovo.",
+    "en": "I had put the keys here, and yet I can't find them.",
+    "de": "Ich hatte die Schlüssel hierhin gelegt, und trotzdem finde ich sie nicht.",
+    "fa": "کلیدها را همین‌جا گذاشته بودم، ولی باز هم پیدایشان نمی‌کنم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Sembra una cosa da poco, [eppure] ha cambiato la mia vita.",
+    "en": "It seems like a small thing, and yet it changed my life.",
+    "de": "Es scheint eine Kleinigkeit zu sein, und doch hat es mein Leben verändert.",
+    "fa": "چیز کوچکی به نظر می‌رسد، و با این حال زندگی‌ام را عوض کرد."
+   }
+  ],
+  "fam": [
+   [
+    "tuttavia",
+    "however",
+    "jedoch, dennoch",
+    "با این حال"
+   ],
+   [
+    "però",
+    "but, however",
+    "aber",
+    "اما"
+   ],
+   [
+    "nonostante ciò",
+    "in spite of that",
+    "trotzdem",
+    "با وجود این"
+   ]
+  ],
+  "tip": {
+   "en": "It shows surprise: two facts that do not fit together. Galileo is said to have whispered “Eppur si muove!” (And yet it moves!).",
+   "de": "Es drückt Überraschung aus: Zwei Dinge passen nicht zusammen. Galilei soll geflüstert haben: „Eppur si muove!“ (Und sie bewegt sich doch!)."
+  }
+ },
+ {
+  "id": "comunque",
+  "lv": "B1",
+  "topic": "Little words",
+  "w": "comunque",
+  "say": "co·mùn·que",
+  "pos": "adverb",
+  "en": "anyway, however, in any case",
+  "de": "jedenfalls, trotzdem",
+  "fa": "به هر حال، با این حال",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Non ho fame, [comunque] grazie!",
+    "en": "I'm not hungry, but thanks anyway!",
+    "de": "Ich habe keinen Hunger, aber trotzdem danke!",
+    "fa": "گرسنه نیستم، به هر حال ممنون!"
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Pioveva, ma siamo usciti [comunque].",
+    "en": "It was raining, but we went out anyway.",
+    "de": "Es hat geregnet, aber wir sind trotzdem rausgegangen.",
+    "fa": "باران می‌آمد، ولی به هر حال بیرون رفتیم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "[Comunque] vada il colloquio, sarò orgoglioso di te.",
+    "en": "However the interview goes, I'll be proud of you.",
+    "de": "Wie auch immer das Gespräch läuft, ich werde stolz auf dich sein.",
+    "fa": "مصاحبه هر طور که پیش برود، به تو افتخار می‌کنم."
+   }
+  ],
+  "fam": [
+   [
+    "in ogni caso",
+    "in any case",
+    "auf jeden Fall",
+    "در هر صورت"
+   ],
+   [
+    "comunque sia",
+    "be that as it may",
+    "wie dem auch sei",
+    "هرچه باشد"
+   ],
+   [
+    "tuttavia",
+    "however",
+    "jedoch",
+    "با این حال"
+   ]
+  ],
+  "tip": {
+   "en": "People use “Comunque…” to go back to the main topic, like “anyway”. With the subjunctive it means “however, no matter how”.",
+   "de": "Mit „Comunque …“ kommt man zum Thema zurück, wie mit „jedenfalls“. Mit Congiuntivo heißt es „wie auch immer“."
+  }
+ },
+ {
+  "id": "piuttosto",
+  "lv": "B1",
+  "topic": "Little words",
+  "w": "piuttosto",
+  "say": "piut·tò·sto",
+  "pos": "adverb",
+  "en": "rather, quite",
+  "de": "ziemlich, lieber, eher",
+  "fa": "نسبتاً، بیشتر، ترجیحاً",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Oggi fa [piuttosto] freddo.",
+    "en": "It's rather cold today.",
+    "de": "Heute ist es ziemlich kalt.",
+    "fa": "امروز هوا نسبتاً سرد است."
+   },
+   {
+    "lv": "A2",
+    "it": "L'esame era [piuttosto] difficile, ma l'ho superato.",
+    "en": "The exam was quite difficult, but I passed it.",
+    "de": "Die Prüfung war ziemlich schwer, aber ich habe sie bestanden.",
+    "fa": "امتحان نسبتاً سخت بود، ولی قبول شدم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "[Piuttosto] che prendere l'aereo, viaggerei due giorni in treno.",
+    "en": "Rather than take a plane, I would travel by train for two days.",
+    "de": "Bevor ich ein Flugzeug nehme, würde ich lieber zwei Tage mit dem Zug fahren.",
+    "fa": "به جای هواپیما، ترجیح می‌دهم دو روز با قطار سفر کنم."
+   }
+  ],
+  "fam": [
+   [
+    "abbastanza",
+    "quite, enough",
+    "ziemlich, genug",
+    "نسبتاً، کافی"
+   ],
+   [
+    "tosto",
+    "tough, cool (informal)",
+    "hart, cool (umgangssprachlich)",
+    "سرسخت، باحال (عامیانه)"
+   ],
+   [
+    "anziché",
+    "instead of",
+    "anstatt",
+    "به جای اینکه"
+   ]
+  ],
+  "tip": {
+   "en": "“Piuttosto che” compares two choices: “rather than”. Many people use it to mean “or”, but that is considered wrong.",
+   "de": "„Piuttosto che“ vergleicht zwei Möglichkeiten: „lieber als“. Viele benutzen es für „oder“, das gilt aber als falsch."
+  }
+ },
+ {
+  "id": "anziche",
+  "lv": "B1",
+  "topic": "Little words",
+  "w": "anziché",
+  "say": "an·zi·ché",
+  "pos": "conjunction",
+  "en": "instead of, rather than",
+  "de": "anstatt, statt",
+  "fa": "به جای، به جای اینکه",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Oggi mangio a casa [anziché] al bar.",
+    "en": "Today I'm eating at home instead of at the café.",
+    "de": "Heute esse ich zu Hause statt in der Bar.",
+    "fa": "امروز به جای کافه، در خانه غذا می‌خورم."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Ho preso la bici [anziché] la macchina.",
+    "en": "I took the bike instead of the car.",
+    "de": "Ich habe das Fahrrad statt des Autos genommen.",
+    "fa": "به جای ماشین با دوچرخه رفتم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "[Anziché] lamentarti sempre, potresti provare a cambiare qualcosa.",
+    "en": "Instead of always complaining, you could try to change something.",
+    "de": "Anstatt dich immer zu beschweren, könntest du versuchen, etwas zu ändern.",
+    "fa": "به جای اینکه همیشه غر بزنی، می‌توانی سعی کنی چیزی را عوض کنی."
+   }
+  ],
+  "fam": [
+   [
+    "invece di",
+    "instead of",
+    "anstatt",
+    "به جای"
+   ],
+   [
+    "piuttosto che",
+    "rather than",
+    "lieber als",
+    "به جای اینکه"
+   ],
+   [
+    "anzi",
+    "on the contrary",
+    "im Gegenteil",
+    "برعکس"
+   ]
+  ],
+  "tip": {
+   "en": "With a verb use the infinitive: “anziché uscire”. In everyday speech “invece di” is more common.",
+   "de": "Mit Verb steht der Infinitiv: „anziché uscire“. In der Alltagssprache ist „invece di“ häufiger."
+  }
+ },
+ {
+  "id": "dato-che",
+  "lv": "B1",
+  "topic": "Little words",
+  "w": "dato che",
+  "say": "dà·to ché",
+  "pos": "conjunction",
+  "en": "given that, since",
+  "de": "da, weil",
+  "fa": "از آنجا که، چون",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "[Dato che] piove, prendo l'ombrello.",
+    "en": "Since it's raining, I'm taking the umbrella.",
+    "de": "Da es regnet, nehme ich den Regenschirm mit.",
+    "fa": "چون باران می‌آید، چتر برمی‌دارم."
+   },
+   {
+    "lv": "A2",
+    "it": "[Dato che] era il suo compleanno, le abbiamo fatto una torta.",
+    "en": "Since it was her birthday, we made her a cake.",
+    "de": "Da sie Geburtstag hatte, haben wir ihr eine Torte gebacken.",
+    "fa": "از آنجا که تولدش بود، برایش کیک درست کردیم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "[Dato che] nessuno si è offerto, me ne occuperò io.",
+    "en": "Given that nobody has volunteered, I'll take care of it.",
+    "de": "Da sich niemand gemeldet hat, werde ich mich darum kümmern.",
+    "fa": "از آنجا که هیچ‌کس داوطلب نشد، خودم انجامش می‌دهم."
+   }
+  ],
+  "fam": [
+   [
+    "visto che",
+    "seeing that, since",
+    "da, weil",
+    "از آنجا که"
+   ],
+   [
+    "siccome",
+    "since, as",
+    "da",
+    "چون"
+   ],
+   [
+    "il dato",
+    "piece of data, fact",
+    "die Angabe, der Wert",
+    "داده"
+   ]
+  ],
+  "tip": {
+   "en": "It gives a reason that is already known and uses the indicative. “Dato che”, “visto che” and “siccome” are interchangeable.",
+   "de": "Es nennt einen schon bekannten Grund und steht mit Indikativ. „Dato che“, „visto che“ und „siccome“ sind austauschbar."
+  }
+ },
+ {
+  "id": "siccome",
+  "lv": "B1",
+  "topic": "Little words",
+  "w": "siccome",
+  "say": "sic·có·me",
+  "pos": "conjunction",
+  "en": "since, as",
+  "de": "da, weil",
+  "fa": "چون، از آنجا که",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "[Siccome] ho fame, preparo un panino.",
+    "en": "Since I'm hungry, I'm making a sandwich.",
+    "de": "Da ich Hunger habe, mache ich mir ein Brötchen.",
+    "fa": "چون گرسنه‌ام، یک ساندویچ درست می‌کنم."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "[Siccome] non c'erano autobus, sono tornato a piedi.",
+    "en": "As there were no buses, I walked back.",
+    "de": "Da keine Busse fuhren, bin ich zu Fuß zurückgegangen.",
+    "fa": "چون اتوبوس نبود، پیاده برگشتم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "[Siccome] pensavo che tu fossi occupata, non ti ho disturbata.",
+    "en": "As I thought you were busy, I didn't disturb you.",
+    "de": "Da ich dachte, dass du beschäftigt bist, habe ich dich nicht gestört.",
+    "fa": "چون فکر می‌کردم سرت شلوغ است، مزاحمت نشدم."
+   }
+  ],
+  "fam": [
+   [
+    "dato che",
+    "given that",
+    "da, weil",
+    "از آنجا که"
+   ],
+   [
+    "perché",
+    "because",
+    "weil",
+    "چون"
+   ],
+   [
+    "quindi",
+    "so, therefore",
+    "also, deshalb",
+    "پس"
+   ]
+  ],
+  "tip": {
+   "en": "“Siccome” normally opens the sentence; “perché” comes in the middle. Same difference as German “da” and “weil”.",
+   "de": "„Siccome“ steht normalerweise am Satzanfang, „perché“ in der Mitte: derselbe Unterschied wie zwischen „da“ und „weil“."
+  }
+ },
+ {
+  "id": "poiche",
+  "lv": "B1",
+  "topic": "Little words",
+  "w": "poiché",
+  "say": "poi·ché",
+  "pos": "conjunction",
+  "en": "since, because",
+  "de": "da, weil",
+  "fa": "زیرا، از آنجا که",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Resto a letto [poiché] ho la febbre.",
+    "en": "I'm staying in bed because I have a temperature.",
+    "de": "Ich bleibe im Bett, weil ich Fieber habe.",
+    "fa": "در تخت می‌مانم، زیرا تب دارم."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "[Poiché] la strada era chiusa, abbiamo cambiato percorso.",
+    "en": "Since the road was closed, we changed our route.",
+    "de": "Da die Straße gesperrt war, haben wir eine andere Strecke genommen.",
+    "fa": "از آنجا که جاده بسته بود، مسیرمان را عوض کردیم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "[Poiché] il termine è scaduto, non potremo accettare altre domande.",
+    "en": "Since the deadline has passed, we cannot accept any more applications.",
+    "de": "Da die Frist abgelaufen ist, können wir keine weiteren Anträge annehmen.",
+    "fa": "از آنجا که مهلت تمام شده است، نمی‌توانیم درخواست دیگری بپذیریم."
+   }
+  ],
+  "fam": [
+   [
+    "perché",
+    "because",
+    "weil",
+    "چون"
+   ],
+   [
+    "in quanto",
+    "as, inasmuch as",
+    "da, insofern als",
+    "از آنجا که"
+   ],
+   [
+    "poi",
+    "then, afterwards",
+    "dann, danach",
+    "بعد"
+   ]
+  ],
+  "tip": {
+   "en": "Formal and mostly written: letters, news, essays. When you talk to friends, use “perché” or “siccome”.",
+   "de": "Formell und meist geschrieben: Briefe, Nachrichten, Aufsätze. Mit Freunden sagt man „perché“ oder „siccome“."
+  }
+ },
+ {
+  "id": "visto-che",
+  "lv": "B1",
+  "topic": "Little words",
+  "w": "visto che",
+  "say": "vì·sto ché",
+  "pos": "conjunction",
+  "en": "seeing that, since",
+  "de": "da ja, wo ... schon",
+  "fa": "حالا که، از آنجا که",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "[Visto che] sei qui, mi aiuti?",
+    "en": "Since you're here, will you help me?",
+    "de": "Wo du schon mal hier bist, hilfst du mir?",
+    "fa": "حالا که اینجایی، کمکم می‌کنی؟"
+   },
+   {
+    "lv": "A2",
+    "it": "[Visto che] faceva bel tempo, abbiamo pranzato in giardino.",
+    "en": "Since the weather was nice, we had lunch in the garden.",
+    "de": "Da das Wetter schön war, haben wir im Garten zu Mittag gegessen.",
+    "fa": "چون هوا خوب بود، ناهار را در باغچه خوردیم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "[Visto che] nessuno lo sapeva, avresti potuto dirmelo prima.",
+    "en": "Seeing that nobody knew, you could have told me earlier.",
+    "de": "Da es ja niemand wusste, hättest du es mir früher sagen können.",
+    "fa": "حالا که هیچ‌کس نمی‌دانست، می‌توانستی زودتر به من بگویی."
+   }
+  ],
+  "fam": [
+   [
+    "dato che",
+    "given that",
+    "da, weil",
+    "از آنجا که"
+   ],
+   [
+    "vedere",
+    "to see",
+    "sehen",
+    "دیدن"
+   ],
+   [
+    "a quanto pare",
+    "apparently",
+    "anscheinend",
+    "ظاهراً"
+   ]
+  ],
+  "tip": {
+   "en": "Literally “seen that”, like English “seeing that”. Very common in conversation, always with the indicative.",
+   "de": "Wörtlich „gesehen, dass“. Sehr häufig im Gespräch, immer mit Indikativ."
+  }
+ },
+ {
+  "id": "infine",
+  "lv": "B1",
+  "topic": "Little words",
+  "w": "infine",
+  "say": "in·fì·ne",
+  "pos": "adverb",
+  "en": "finally, lastly",
+  "de": "schließlich, zum Schluss",
+  "fa": "در پایان، سرانجام",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Mangiamo la pasta, il pesce e [infine] il dolce.",
+    "en": "We're having pasta, fish and finally dessert.",
+    "de": "Wir essen Pasta, Fisch und zum Schluss den Nachtisch.",
+    "fa": "پاستا، ماهی و در پایان دسر می‌خوریم."
+   },
+   {
+    "lv": "A2",
+    "it": "Abbiamo visitato Pisa, Lucca e [infine] Siena.",
+    "en": "We visited Pisa, Lucca and finally Siena.",
+    "de": "Wir haben Pisa, Lucca und schließlich Siena besucht.",
+    "fa": "از پیزا، لوکا و در آخر سیه‌نا دیدن کردیم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "[Infine], vorrei ringraziare tutti quelli che hanno reso possibile questa serata.",
+    "en": "Lastly, I'd like to thank everyone who made this evening possible.",
+    "de": "Zum Schluss möchte ich allen danken, die diesen Abend möglich gemacht haben.",
+    "fa": "در پایان می‌خواهم از همه‌ی کسانی که این شب را ممکن کردند تشکر کنم."
+   }
+  ],
+  "fam": [
+   [
+    "la fine",
+    "end",
+    "das Ende",
+    "پایان"
+   ],
+   [
+    "alla fine",
+    "in the end",
+    "am Ende, letztendlich",
+    "آخرش"
+   ],
+   [
+    "finalmente",
+    "at last",
+    "endlich",
+    "بالاخره"
+   ]
+  ],
+  "tip": {
+   "en": "“Infine” is the last point in a list; “finalmente” expresses relief (at last!); “alla fine” is the result (in the end).",
+   "de": "„Infine“ ist der letzte Punkt einer Liste, „finalmente“ drückt Erleichterung aus (endlich!), „alla fine“ das Ergebnis (am Ende)."
+  }
+ },
+ {
+  "id": "innanzitutto",
+  "lv": "B1",
+  "topic": "Little words",
+  "w": "innanzitutto",
+  "say": "in·nan·zi·tùt·to",
+  "pos": "adverb",
+  "en": "first of all",
+  "de": "zuallererst, vor allem",
+  "fa": "اول از همه، پیش از هر چیز",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "[Innanzitutto] ci presentiamo: io sono Giulia.",
+    "en": "First of all, let's introduce ourselves: I'm Giulia.",
+    "de": "Zuallererst stellen wir uns vor: Ich bin Giulia.",
+    "fa": "اول از همه خودمان را معرفی کنیم: من جولیا هستم."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "[Innanzitutto] abbiamo chiamato un medico, poi i suoi genitori.",
+    "en": "First of all we called a doctor, then his parents.",
+    "de": "Zuerst haben wir einen Arzt gerufen, dann seine Eltern.",
+    "fa": "اول از همه دکتر خبر کردیم، بعد پدر و مادرش را."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "[Innanzitutto] bisognerebbe capire che cosa sia successo davvero.",
+    "en": "First of all we ought to understand what really happened.",
+    "de": "Zuallererst müsste man verstehen, was wirklich passiert ist.",
+    "fa": "پیش از هر چیز باید فهمید واقعاً چه اتفاقی افتاده است."
+   }
+  ],
+  "fam": [
+   [
+    "prima di tutto",
+    "first of all",
+    "zuerst, vor allem",
+    "قبل از هر چیز"
+   ],
+   [
+    "in primo luogo",
+    "in the first place",
+    "an erster Stelle",
+    "در وهله‌ی اول"
+   ],
+   [
+    "infine",
+    "finally",
+    "schließlich",
+    "در پایان"
+   ]
+  ],
+  "tip": {
+   "en": "Good for ordering ideas: “innanzitutto… poi… infine…”. In speech “prima di tutto” is more common.",
+   "de": "Gut, um Ideen zu ordnen: „innanzitutto … poi … infine …“. Beim Sprechen ist „prima di tutto“ häufiger."
+  }
+ },
+ {
+  "id": "ossia",
+  "lv": "B1",
+  "topic": "Little words",
+  "w": "ossia",
+  "say": "os·sì·a",
+  "pos": "conjunction",
+  "en": "that is, in other words",
+  "de": "das heißt, nämlich",
+  "fa": "یعنی، به عبارت دیگر",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Siamo in quattro, [ossia] due coppie.",
+    "en": "There are four of us, that is, two couples.",
+    "de": "Wir sind zu viert, das heißt zwei Paare.",
+    "fa": "چهار نفریم، یعنی دو زوج."
+   },
+   {
+    "lv": "A2",
+    "it": "Ha studiato botanica, [ossia] la scienza delle piante.",
+    "en": "She studied botany, that is, the science of plants.",
+    "de": "Sie hat Botanik studiert, das heißt die Wissenschaft von den Pflanzen.",
+    "fa": "او گیاه‌شناسی خوانده، یعنی علمِ گیاهان."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Il contratto è a tempo determinato, [ossia] finisce dopo dodici mesi.",
+    "en": "The contract is fixed-term, that is, it ends after twelve months.",
+    "de": "Der Vertrag ist befristet, das heißt, er endet nach zwölf Monaten.",
+    "fa": "قرارداد موقت است، یعنی بعد از دوازده ماه تمام می‌شود."
+   }
+  ],
+  "fam": [
+   [
+    "cioè",
+    "that is, I mean",
+    "das heißt, also",
+    "یعنی"
+   ],
+   [
+    "ovvero",
+    "that is, or rather",
+    "beziehungsweise, das heißt",
+    "یعنی، به بیان دیگر"
+   ],
+   [
+    "vale a dire",
+    "that is to say",
+    "das heißt",
+    "به عبارت دیگر"
+   ]
+  ],
+  "tip": {
+   "en": "A more written version of “cioè”. It explains the word before it with simpler or more exact words.",
+   "de": "Die eher schriftliche Form von „cioè“. Es erklärt das Wort davor mit einfacheren oder genaueren Worten."
+  }
+ },
+ {
+  "id": "ovvero",
+  "lv": "B1",
+  "topic": "Little words",
+  "w": "ovvero",
+  "say": "ov·vé·ro",
+  "pos": "conjunction",
+  "en": "that is, or rather",
+  "de": "das heißt, nämlich",
+  "fa": "یعنی، به بیان دیگر",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Parto domenica, [ovvero] fra tre giorni.",
+    "en": "I'm leaving on Sunday, that is, in three days.",
+    "de": "Ich fahre am Sonntag, das heißt in drei Tagen.",
+    "fa": "یکشنبه می‌روم، یعنی سه روز دیگر."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Siamo stati nella capitale, [ovvero] a Roma.",
+    "en": "We were in the capital, that is, in Rome.",
+    "de": "Wir waren in der Hauptstadt, das heißt in Rom.",
+    "fa": "در پایتخت بودیم، یعنی در رم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Ha studiato l'etimologia, [ovvero] la disciplina che spiega l'origine delle parole.",
+    "en": "She studied etymology, that is, the field that explains the origin of words.",
+    "de": "Sie hat Etymologie studiert, das heißt das Fach, das die Herkunft der Wörter erklärt.",
+    "fa": "او ریشه‌شناسی خوانده، یعنی رشته‌ای که منشأ واژه‌ها را توضیح می‌دهد."
+   }
+  ],
+  "fam": [
+   [
+    "ossia",
+    "that is",
+    "das heißt",
+    "یعنی"
+   ],
+   [
+    "cioè",
+    "that is, I mean",
+    "das heißt, also",
+    "یعنی"
+   ],
+   [
+    "o",
+    "or",
+    "oder",
+    "یا"
+   ]
+  ],
+  "tip": {
+   "en": "Today it usually means “that is”. In legal texts it can still mean “or”, so read those with care.",
+   "de": "Heute heißt es meist „das heißt“. In juristischen Texten kann es noch „oder“ bedeuten, dort also genau lesen."
+  }
+ },
+ {
+  "id": "altrimenti",
+  "lv": "B1",
+  "topic": "Little words",
+  "w": "altrimenti",
+  "say": "al·tri·mén·ti",
+  "pos": "adverb",
+  "en": "otherwise, or else",
+  "de": "sonst, andernfalls",
+  "fa": "وگرنه، در غیر این صورت",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Corri, [altrimenti] perdi il treno!",
+    "en": "Run, or you'll miss the train!",
+    "de": "Lauf, sonst verpasst du den Zug!",
+    "fa": "بدو، وگرنه از قطار جا می‌مانی!"
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Ho messo la sveglia, [altrimenti] non mi sarei alzato.",
+    "en": "I set the alarm, otherwise I wouldn't have got up.",
+    "de": "Ich habe den Wecker gestellt, sonst wäre ich nicht aufgestanden.",
+    "fa": "ساعت را کوک کردم، وگرنه بیدار نمی‌شدم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Dovresti prenotare subito, [altrimenti] rischi di non trovare posto.",
+    "en": "You should book right away, otherwise you risk not finding a place.",
+    "de": "Du solltest sofort buchen, sonst riskierst du, keinen Platz mehr zu bekommen.",
+    "fa": "باید فوراً رزرو کنی، وگرنه ممکن است جا پیدا نکنی."
+   }
+  ],
+  "fam": [
+   [
+    "se no",
+    "otherwise, if not",
+    "sonst",
+    "وگرنه"
+   ],
+   [
+    "altro",
+    "other",
+    "anderer",
+    "دیگر"
+   ],
+   [
+    "in caso contrario",
+    "otherwise (formal)",
+    "andernfalls",
+    "در غیر این صورت"
+   ]
+  ],
+  "tip": {
+   "en": "In quick speech people say “se no”: “corri, se no perdi il treno”. It can also mean “in another way”: “non potevo fare altrimenti”.",
+   "de": "In der schnellen Alltagssprache sagt man „se no“: „corri, se no perdi il treno“. Es heißt auch „anders“: „non potevo fare altrimenti“."
+  }
+ },
+ {
+  "id": "perfino",
+  "lv": "B1",
+  "topic": "Little words",
+  "w": "perfino",
+  "say": "per·fì·no",
+  "pos": "adverb",
+  "en": "even",
+  "de": "sogar",
+  "fa": "حتی",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Qui è caldo [perfino] di notte.",
+    "en": "It's hot here even at night.",
+    "de": "Hier ist es sogar nachts heiß.",
+    "fa": "اینجا حتی شب‌ها هم گرم است."
+   },
+   {
+    "lv": "A2",
+    "it": "Alla festa ha ballato [perfino] mio nonno.",
+    "en": "Even my grandfather danced at the party.",
+    "de": "Auf der Feier hat sogar mein Opa getanzt.",
+    "fa": "در مهمانی حتی پدربزرگم هم رقصید."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Era così silenzioso che si sentiva [perfino] il vento tra gli alberi.",
+    "en": "It was so quiet that you could even hear the wind in the trees.",
+    "de": "Es war so still, dass man sogar den Wind in den Bäumen hörte.",
+    "fa": "آن‌قدر ساکت بود که حتی صدای باد میان درخت‌ها شنیده می‌شد."
+   }
+  ],
+  "fam": [
+   [
+    "persino",
+    "even",
+    "sogar",
+    "حتی"
+   ],
+   [
+    "addirittura",
+    "even, actually",
+    "sogar, geradezu",
+    "حتی، تا این حد"
+   ],
+   [
+    "anche",
+    "also, even",
+    "auch, sogar",
+    "هم، حتی"
+   ]
+  ],
+  "tip": {
+   "en": "“Perfino” and “persino” are the same word with two spellings. In negative sentences use “neanche”.",
+   "de": "„Perfino“ und „persino“ sind dasselbe Wort in zwei Schreibweisen. In verneinten Sätzen steht „neanche“."
+  }
+ },
+ {
+  "id": "addirittura",
+  "lv": "B1",
+  "topic": "Little words",
+  "w": "addirittura",
+  "say": "ad·di·rit·tù·ra",
+  "pos": "adverb",
+  "en": "even, actually, really?",
+  "de": "sogar, geradezu, echt?",
+  "fa": "حتی، تا این حد، واقعاً؟",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Lui mangia [addirittura] tre pizze!",
+    "en": "He actually eats three pizzas!",
+    "de": "Er isst sogar drei Pizzen!",
+    "fa": "او حتی سه تا پیتزا می‌خورد!"
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Ci hanno offerto la cena e [addirittura] l'albergo.",
+    "en": "They paid for our dinner and even for the hotel.",
+    "de": "Sie haben uns das Abendessen bezahlt und sogar das Hotel.",
+    "fa": "شام ما را مهمان کردند و حتی پول هتل را هم دادند."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Mi sembra esagerato, non credo che tu debba [addirittura] cambiare lavoro.",
+    "en": "That seems excessive, I don't think you have to go as far as changing jobs.",
+    "de": "Das finde ich übertrieben, ich glaube nicht, dass du gleich den Job wechseln musst.",
+    "fa": "به نظرم زیاده‌روی است، فکر نمی‌کنم لازم باشد دیگر تا این حد پیش بروی که کارت را عوض کنی."
+   }
+  ],
+  "fam": [
+   [
+    "perfino",
+    "even",
+    "sogar",
+    "حتی"
+   ],
+   [
+    "dritto",
+    "straight",
+    "gerade",
+    "مستقیم"
+   ],
+   [
+    "esagerare",
+    "to exaggerate",
+    "übertreiben",
+    "اغراق کردن"
+   ]
+  ],
+  "tip": {
+   "en": "As a reaction, “Addirittura!” means “Wow, that much?”. It is stronger than “perfino”.",
+   "de": "Als Reaktion heißt „Addirittura!“ „Echt, so viel?“. Es ist stärker als „perfino“."
+  }
+ },
+ {
+  "id": "ormai",
+  "lv": "B1",
+  "topic": "Little words",
+  "w": "ormai",
+  "say": "or·mài",
+  "pos": "adverb",
+  "en": "by now, by then",
+  "de": "inzwischen, mittlerweile, nun",
+  "fa": "دیگر، حالا دیگر",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "È [ormai] sera, andiamo a casa.",
+    "en": "It's evening by now, let's go home.",
+    "de": "Es ist inzwischen Abend, gehen wir nach Hause.",
+    "fa": "دیگر شب شده، برویم خانه."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Quando siamo arrivati, il negozio era [ormai] chiuso.",
+    "en": "By the time we arrived, the shop was already closed.",
+    "de": "Als wir ankamen, war das Geschäft schon geschlossen.",
+    "fa": "وقتی رسیدیم، مغازه دیگر بسته بود."
+   },
+   {
+    "lv": "B1",
+    "it": "Vivo qui da vent'anni e [ormai] mi sento italiana.",
+    "en": "I've lived here for twenty years and by now I feel Italian.",
+    "de": "Ich lebe seit zwanzig Jahren hier und fühle mich mittlerweile als Italienerin.",
+    "fa": "بیست سال است اینجا زندگی می‌کنم و دیگر خودم را ایتالیایی می‌دانم."
+   }
+  ],
+  "fam": [
+   [
+    "ora",
+    "now",
+    "jetzt",
+    "حالا"
+   ],
+   [
+    "già",
+    "already",
+    "schon",
+    "قبلاً، دیگر"
+   ],
+   [
+    "ormai è fatta",
+    "it's done now",
+    "jetzt ist es passiert",
+    "دیگر کار از کار گذشته"
+   ]
+  ],
+  "tip": {
+   "en": "It often adds a feeling of “too late to change it”: “Ormai è tardi”. “Già” only says that something has happened.",
+   "de": "Es klingt oft nach „jetzt lässt es sich nicht mehr ändern“: „Ormai è tardi“. „Già“ sagt nur, dass etwas schon passiert ist."
+  }
+ },
+ {
+  "id": "pure",
+  "lv": "B1",
+  "topic": "Little words",
+  "w": "pure",
+  "say": "pù·re",
+  "pos": "adverb",
+  "en": "also, too; go ahead",
+  "de": "auch; ruhig, nur",
+  "fa": "هم، نیز؛ بفرما",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Entra [pure], la porta è aperta!",
+    "en": "Do come in, the door's open!",
+    "de": "Komm ruhig rein, die Tür ist offen!",
+    "fa": "بفرما تو، در باز است!"
+   },
+   {
+    "lv": "A2",
+    "it": "È venuta mia sorella e [pure] mio cugino.",
+    "en": "My sister came and my cousin did too.",
+    "de": "Meine Schwester ist gekommen und mein Cousin auch.",
+    "fa": "خواهرم آمد و پسرعمویم هم آمد."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Se hai domande, chiedi [pure] senza farti problemi.",
+    "en": "If you have questions, feel free to ask.",
+    "de": "Wenn du Fragen hast, frag ruhig, ohne zu zögern.",
+    "fa": "اگر سؤالی داری، راحت و بدون رودربایستی بپرس."
+   }
+  ],
+  "fam": [
+   [
+    "anche",
+    "also, too",
+    "auch",
+    "هم"
+   ],
+   [
+    "pur di",
+    "just to, if only to",
+    "nur um zu",
+    "فقط برای اینکه"
+   ],
+   [
+    "oppure",
+    "or",
+    "oder",
+    "یا"
+   ]
+  ],
+  "tip": {
+   "en": "After an imperative “pure” is friendly permission: “siediti pure”, “fai pure”. German uses “ruhig” in the same way.",
+   "de": "Nach einem Imperativ ist „pure“ eine freundliche Erlaubnis: „siediti pure“, „fai pure“, genau wie „ruhig“."
+  }
+ },
+ {
+  "id": "mica",
+  "lv": "B1",
+  "topic": "Little words",
+  "w": "mica",
+  "say": "mì·ca",
+  "pos": "adverb",
+  "en": "not at all, by any chance",
+  "de": "gar nicht, etwa, zufällig",
+  "fa": "اصلاً، که نه، احیاناً",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Non sono [mica] stanca!",
+    "en": "I'm not tired at all!",
+    "de": "Ich bin gar nicht müde!",
+    "fa": "من که اصلاً خسته نیستم!"
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Hai [mica] visto i miei occhiali?",
+    "en": "You haven't seen my glasses by any chance, have you?",
+    "de": "Hast du zufällig meine Brille gesehen?",
+    "fa": "احیاناً عینک من را ندیدی؟"
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Guarda che io non sono [mica] arrabbiato con te.",
+    "en": "Look, I'm not actually angry with you.",
+    "de": "Hör mal, ich bin doch gar nicht böse auf dich.",
+    "fa": "ببین، من که از دستت عصبانی نیستم."
+   }
+  ],
+  "fam": [
+   [
+    "mica male",
+    "not bad at all",
+    "gar nicht schlecht",
+    "بدک نیست"
+   ],
+   [
+    "affatto",
+    "not at all",
+    "überhaupt nicht",
+    "اصلاً"
+   ],
+   [
+    "per caso",
+    "by any chance",
+    "zufällig",
+    "اتفاقی، احیاناً"
+   ]
+  ],
+  "tip": {
+   "en": "Spoken Italian only, not for formal letters. It strengthens “non”, and in questions it means “by any chance”.",
+   "de": "Nur gesprochene Sprache, nicht für formelle Briefe. Es verstärkt „non“ und heißt in Fragen „zufällig“."
+  }
+ },
+ {
+  "id": "chiunque",
+  "lv": "B1",
+  "topic": "Little words",
+  "w": "chiunque",
+  "say": "chi·ùn·que",
+  "pos": "pronoun",
+  "en": "anyone, whoever",
+  "de": "jeder, wer auch immer",
+  "fa": "هرکس، هرکسی",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "[Chiunque] può imparare a cucinare.",
+    "en": "Anyone can learn to cook.",
+    "de": "Jeder kann kochen lernen.",
+    "fa": "هرکسی می‌تواند آشپزی یاد بگیرد."
+   },
+   {
+    "lv": "A2",
+    "it": "La mostra era gratuita e aperta a [chiunque].",
+    "en": "The exhibition was free and open to anyone.",
+    "de": "Die Ausstellung war kostenlos und für jeden offen.",
+    "fa": "نمایشگاه رایگان بود و برای همه آزاد."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "[Chiunque] chiami, di' che non sono in casa.",
+    "en": "Whoever calls, say that I'm not at home.",
+    "de": "Wer auch immer anruft, sag, dass ich nicht zu Hause bin.",
+    "fa": "هرکس زنگ زد، بگو خانه نیستم."
+   }
+  ],
+  "fam": [
+   [
+    "chi",
+    "who",
+    "wer",
+    "چه کسی"
+   ],
+   [
+    "ognuno",
+    "everyone, each one",
+    "jeder",
+    "هرکس"
+   ],
+   [
+    "qualunque",
+    "any, whatever",
+    "jeder beliebige",
+    "هر، هرگونه"
+   ]
+  ],
+  "tip": {
+   "en": "Only singular. When it means “whoever” and joins two sentences, the verb is in the subjunctive: “chiunque sia”.",
+   "de": "Nur Singular. Wenn es „wer auch immer“ heißt und zwei Sätze verbindet, steht der Congiuntivo: „chiunque sia“."
+  }
+ },
+ {
+  "id": "qualunque",
+  "lv": "B1",
+  "topic": "Little words",
+  "w": "qualunque",
+  "say": "qua·lùn·que",
+  "pos": "pronoun",
+  "en": "any, whatever, whichever",
+  "de": "jeder beliebige, welcher auch immer",
+  "fa": "هر، هرگونه",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Va bene un giorno [qualunque].",
+    "en": "Any day is fine.",
+    "de": "Jeder beliebige Tag passt.",
+    "fa": "هر روزی باشد خوب است."
+   },
+   {
+    "lv": "A2",
+    "it": "Il bambino aveva paura di [qualunque] rumore.",
+    "en": "The child was afraid of any noise.",
+    "de": "Das Kind hatte vor jedem Geräusch Angst.",
+    "fa": "بچه از هر صدایی می‌ترسید."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "[Qualunque] cosa tu decida, sarò dalla tua parte.",
+    "en": "Whatever you decide, I'll be on your side.",
+    "de": "Was auch immer du entscheidest, ich stehe auf deiner Seite.",
+    "fa": "هر تصمیمی بگیری، من طرف تو هستم."
+   }
+  ],
+  "fam": [
+   [
+    "qualsiasi",
+    "any, whatever",
+    "jeder beliebige",
+    "هر، هرگونه"
+   ],
+   [
+    "in qualunque momento",
+    "at any time",
+    "jederzeit",
+    "در هر لحظه"
+   ],
+   [
+    "uno qualunque",
+    "just anyone",
+    "irgendeiner",
+    "یک آدم معمولی"
+   ]
+  ],
+  "tip": {
+   "en": "Same as “qualsiasi”, and it never changes. After the noun it can sound negative: “un vino qualunque” is just an ordinary wine.",
+   "de": "Dasselbe wie „qualsiasi“, unveränderlich. Nach dem Nomen kann es abwertend klingen: „un vino qualunque“ ist irgendein gewöhnlicher Wein."
+  }
+ },
+ {
+  "id": "ovunque",
+  "lv": "B1",
+  "topic": "Little words",
+  "w": "ovunque",
+  "say": "o·vùn·que",
+  "pos": "adverb",
+  "en": "everywhere, wherever",
+  "de": "überall, wo auch immer",
+  "fa": "همه‌جا، هرجا",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "In primavera ci sono fiori [ovunque].",
+    "en": "In spring there are flowers everywhere.",
+    "de": "Im Frühling sind überall Blumen.",
+    "fa": "در بهار همه‌جا گل هست."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Ti ho cercata [ovunque], dov'eri?",
+    "en": "I looked for you everywhere, where were you?",
+    "de": "Ich habe dich überall gesucht, wo warst du?",
+    "fa": "همه‌جا دنبالت گشتم، کجا بودی؟"
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "[Ovunque] tu vada, troverai qualcuno disposto ad aiutarti.",
+    "en": "Wherever you go, you'll find someone willing to help you.",
+    "de": "Wohin du auch gehst, du wirst jemanden finden, der dir hilft.",
+    "fa": "هرجا بروی، کسی را پیدا می‌کنی که حاضر باشد کمکت کند."
+   }
+  ],
+  "fam": [
+   [
+    "dappertutto",
+    "everywhere",
+    "überall",
+    "همه‌جا"
+   ],
+   [
+    "dove",
+    "where",
+    "wo",
+    "کجا"
+   ],
+   [
+    "altrove",
+    "elsewhere",
+    "woanders",
+    "جای دیگر"
+   ]
+  ],
+  "tip": {
+   "en": "Meaning “wherever”, it takes the subjunctive: “ovunque tu sia”. For simply “everywhere”, “dappertutto” is just as good.",
+   "de": "In der Bedeutung „wo(hin) auch immer“ steht es mit Congiuntivo: „ovunque tu sia“. Für einfaches „überall“ passt auch „dappertutto“."
+  }
+ },
+ {
+  "id": "altrove",
+  "lv": "B1",
+  "topic": "Little words",
+  "w": "altrove",
+  "say": "al·tró·ve",
+  "pos": "adverb",
+  "en": "elsewhere, somewhere else",
+  "de": "woanders, anderswo",
+  "fa": "جای دیگر، جایی دیگر",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Qui è pieno, andiamo [altrove].",
+    "en": "It's full here, let's go somewhere else.",
+    "de": "Hier ist es voll, gehen wir woandershin.",
+    "fa": "اینجا پر است، برویم جای دیگر."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "In centro era tutto caro, così abbiamo cercato casa [altrove].",
+    "en": "Everything was expensive in the centre, so we looked for a home elsewhere.",
+    "de": "Im Zentrum war alles teuer, also haben wir woanders eine Wohnung gesucht.",
+    "fa": "در مرکز شهر همه‌چیز گران بود، برای همین جای دیگری دنبال خانه گشتیم."
+   },
+   {
+    "lv": "B1",
+    "it": "Mentre lui parlava, lei aveva la testa [altrove].",
+    "en": "While he was talking, her mind was elsewhere.",
+    "de": "Während er sprach, war sie mit den Gedanken woanders.",
+    "fa": "وقتی او حرف می‌زد، حواس زن جای دیگری بود."
+   }
+  ],
+  "fam": [
+   [
+    "altro",
+    "other",
+    "anderer",
+    "دیگر"
+   ],
+   [
+    "da un'altra parte",
+    "somewhere else",
+    "woanders",
+    "جای دیگر"
+   ],
+   [
+    "dove",
+    "where",
+    "wo",
+    "کجا"
+   ]
+  ],
+  "tip": {
+   "en": "A little literary; in daily speech people say “da un'altra parte”. “Avere la testa altrove” means to be absent-minded.",
+   "de": "Etwas gehoben; im Alltag sagt man „da un'altra parte“. „Avere la testa altrove“ heißt in Gedanken woanders sein."
+  }
+ },
+ {
+  "id": "tramite",
+  "lv": "B1",
+  "topic": "Little words",
+  "w": "tramite",
+  "say": "trà·mi·te",
+  "pos": "preposition",
+  "en": "through, by means of",
+  "de": "über, durch, per",
+  "fa": "از طریق، به‌وسیله‌ی",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Potete prenotare [tramite] il nostro sito.",
+    "en": "You can book through our website.",
+    "de": "Sie können über unsere Website buchen.",
+    "fa": "می‌توانید از طریق وب‌سایت ما رزرو کنید."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Ho trovato questo lavoro [tramite] un amico.",
+    "en": "I found this job through a friend.",
+    "de": "Ich habe diese Arbeit über einen Freund gefunden.",
+    "fa": "این کار را از طریق یکی از دوستانم پیدا کردم."
+   },
+   {
+    "lv": "B1",
+    "it": "La informeremo [tramite] posta elettronica appena il documento sarà pronto.",
+    "en": "We will inform you by email as soon as the document is ready.",
+    "de": "Wir informieren Sie per E-Mail, sobald das Dokument fertig ist.",
+    "fa": "به محض آماده شدن مدرک، از طریق ایمیل به شما اطلاع می‌دهیم."
+   }
+  ],
+  "fam": [
+   [
+    "attraverso",
+    "through, across",
+    "durch, über",
+    "از میان، از طریق"
+   ],
+   [
+    "per mezzo di",
+    "by means of",
+    "mittels",
+    "به‌وسیله‌ی"
+   ],
+   [
+    "fare da tramite",
+    "to act as go-between",
+    "als Vermittler dienen",
+    "واسطه شدن"
+   ]
+  ],
+  "tip": {
+   "en": "No article or preposition follows necessarily: “tramite e-mail”, “tramite un'agenzia”. The stress is on the first syllable: TRA-mi-te.",
+   "de": "Danach steht keine weitere Präposition: „tramite e-mail“, „tramite un'agenzia“. Betont wird die erste Silbe: TRA-mi-te."
+  }
+ },
+ {
+  "id": "secondo-me",
+  "lv": "B1",
+  "topic": "Little words",
+  "w": "secondo me",
+  "say": "se·cón·do mé",
+  "pos": "expression",
+  "en": "in my opinion, I think",
+  "de": "meiner Meinung nach",
+  "fa": "به نظر من",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "[Secondo me] questo film è bello.",
+    "en": "In my opinion this film is good.",
+    "de": "Meiner Meinung nach ist dieser Film gut.",
+    "fa": "به نظر من این فیلم قشنگ است."
+   },
+   {
+    "lv": "A2",
+    "it": "[Secondo me] ieri hai fatto la scelta giusta.",
+    "en": "I think you made the right choice yesterday.",
+    "de": "Meiner Meinung nach hast du gestern die richtige Entscheidung getroffen.",
+    "fa": "به نظر من دیروز انتخاب درستی کردی."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "[Secondo me] dovremmo aspettare che la situazione si calmi.",
+    "en": "In my view we should wait for the situation to calm down.",
+    "de": "Meiner Meinung nach sollten wir abwarten, bis sich die Lage beruhigt.",
+    "fa": "به نظر من باید صبر کنیم تا اوضاع آرام شود."
+   }
+  ],
+  "fam": [
+   [
+    "secondo te",
+    "in your opinion",
+    "deiner Meinung nach",
+    "به نظر تو"
+   ],
+   [
+    "a mio parere",
+    "in my opinion (formal)",
+    "meines Erachtens",
+    "به عقیده‌ی من"
+   ],
+   [
+    "per me",
+    "for me, as I see it",
+    "für mich",
+    "از نظر من"
+   ]
+  ],
+  "tip": {
+   "en": "The easy way to give an opinion: no subjunctive needed! “Penso che”, instead, wants the subjunctive: “penso che sia bello”.",
+   "de": "Der einfache Weg, seine Meinung zu sagen: ohne Congiuntivo! „Penso che“ verlangt ihn dagegen: „penso che sia bello“."
+  }
+ },
+ {
+  "id": "grazie-a",
+  "lv": "B1",
+  "topic": "Little words",
+  "w": "grazie a",
+  "say": "grà·zie a",
+  "pos": "preposition",
+  "en": "thanks to",
+  "de": "dank",
+  "fa": "به لطفِ، به کمکِ",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Imparo molto [grazie a] questa app.",
+    "en": "I'm learning a lot thanks to this app.",
+    "de": "Dank dieser App lerne ich viel.",
+    "fa": "به کمک این اپلیکیشن خیلی چیزها یاد می‌گیرم."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "[Grazie a] mia sorella ho trovato un appartamento in centro.",
+    "en": "Thanks to my sister I found a flat in the centre.",
+    "de": "Dank meiner Schwester habe ich eine Wohnung im Zentrum gefunden.",
+    "fa": "به لطف خواهرم یک آپارتمان در مرکز شهر پیدا کردم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "[Grazie a] chi ci ha sostenuto, il progetto potrà continuare.",
+    "en": "Thanks to those who supported us, the project will be able to continue.",
+    "de": "Dank all denen, die uns unterstützt haben, kann das Projekt weitergehen.",
+    "fa": "به لطف کسانی که از ما حمایت کردند، پروژه می‌تواند ادامه پیدا کند."
+   }
+  ],
+  "fam": [
+   [
+    "ringraziare",
+    "to thank",
+    "danken",
+    "تشکر کردن"
+   ],
+   [
+    "grazie a Dio",
+    "thank God",
+    "Gott sei Dank",
+    "خدا را شکر"
+   ],
+   [
+    "a causa di",
+    "because of",
+    "wegen",
+    "به خاطرِ"
+   ]
+  ],
+  "tip": {
+   "en": "For good causes. For bad ones use “a causa di”. With articles: “grazie al medico”, “grazie alla scuola”.",
+   "de": "Für positive Gründe. Bei negativen sagt man „a causa di“. Mit Artikel: „grazie al medico“, „grazie alla scuola“."
+  }
+ },
+ {
+  "id": "a-causa-di",
+  "lv": "B1",
+  "topic": "Little words",
+  "w": "a causa di",
+  "say": "a càu·sa di",
+  "pos": "preposition",
+  "en": "because of, due to",
+  "de": "wegen, aufgrund von",
+  "fa": "به علتِ، به خاطرِ",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Il treno è in ritardo [a causa di] un incidente.",
+    "en": "The train is late because of an accident.",
+    "de": "Der Zug hat wegen eines Unfalls Verspätung.",
+    "fa": "قطار به علت یک تصادف تأخیر دارد."
+   },
+   {
+    "lv": "A2",
+    "it": "La scuola è rimasta chiusa [a causa della] neve.",
+    "en": "The school stayed closed because of the snow.",
+    "de": "Die Schule blieb wegen des Schnees geschlossen.",
+    "fa": "مدرسه به خاطر برف تعطیل ماند."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "[A causa di] un errore che nessuno aveva notato, abbiamo perso i dati.",
+    "en": "Because of a mistake that nobody had noticed, we lost the data.",
+    "de": "Wegen eines Fehlers, den niemand bemerkt hatte, haben wir die Daten verloren.",
+    "fa": "به خاطر اشتباهی که هیچ‌کس متوجهش نشده بود، داده‌ها را از دست دادیم."
+   }
+  ],
+  "fam": [
+   [
+    "la causa",
+    "cause",
+    "die Ursache",
+    "علت"
+   ],
+   [
+    "per colpa di",
+    "through the fault of",
+    "durch die Schuld von",
+    "به تقصیرِ"
+   ],
+   [
+    "grazie a",
+    "thanks to",
+    "dank",
+    "به لطفِ"
+   ]
+  ],
+  "tip": {
+   "en": "Used for problems and formal explanations. In everyday speech “per” is enough: “chiuso per neve”.",
+   "de": "Für Probleme und formelle Erklärungen. Im Alltag reicht oft „per“: „chiuso per neve“."
+  }
+ },
+ {
+  "id": "invece-di",
+  "lv": "B1",
+  "topic": "Little words",
+  "w": "invece di",
+  "say": "in·vé·ce di",
+  "pos": "preposition",
+  "en": "instead of",
+  "de": "anstatt, statt",
+  "fa": "به جای",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Prendo il tè [invece del] caffè.",
+    "en": "I'll have tea instead of coffee.",
+    "de": "Ich nehme Tee statt Kaffee.",
+    "fa": "به جای قهوه، چای می‌خورم."
+   },
+   {
+    "lv": "A2",
+    "it": "[Invece di] studiare, sono andati al parco.",
+    "en": "Instead of studying, they went to the park.",
+    "de": "Anstatt zu lernen, sind sie in den Park gegangen.",
+    "fa": "به جای درس خواندن رفتند پارک."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "[Invece di] arrabbiarti, prova a chiederle perché l'abbia fatto.",
+    "en": "Instead of getting angry, try asking her why she did it.",
+    "de": "Anstatt wütend zu werden, frag sie doch mal, warum sie das getan hat.",
+    "fa": "به جای عصبانی شدن، سعی کن از او بپرسی چرا این کار را کرده."
+   }
+  ],
+  "fam": [
+   [
+    "al posto di",
+    "in place of",
+    "an Stelle von",
+    "به جای"
+   ],
+   [
+    "anziché",
+    "instead of",
+    "anstatt",
+    "به جای اینکه"
+   ],
+   [
+    "invece",
+    "instead, whereas",
+    "dagegen, stattdessen",
+    "در عوض"
+   ]
+  ],
+  "tip": {
+   "en": "With a verb use the infinitive: “invece di dormire”. With a noun the article joins: “invece del vino”.",
+   "de": "Mit Verb steht der Infinitiv: „invece di dormire“. Beim Nomen verschmilzt der Artikel: „invece del vino“."
+  }
+ },
+ {
+  "id": "rispetto-a",
+  "lv": "B1",
+  "topic": "Little words",
+  "w": "rispetto a",
+  "say": "ri·spèt·to a",
+  "pos": "preposition",
+  "en": "compared to",
+  "de": "im Vergleich zu, gegenüber",
+  "fa": "نسبت به، در مقایسه با",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Oggi fa caldo [rispetto a] ieri.",
+    "en": "It's hot today compared to yesterday.",
+    "de": "Heute ist es im Vergleich zu gestern warm.",
+    "fa": "امروز نسبت به دیروز گرم است."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "[Rispetto a] dieci anni fa, la città è cambiata molto.",
+    "en": "Compared to ten years ago, the city has changed a lot.",
+    "de": "Im Vergleich zu vor zehn Jahren hat sich die Stadt stark verändert.",
+    "fa": "نسبت به ده سال پیش، شهر خیلی عوض شده است."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "I prezzi sono saliti [rispetto all']anno in cui ci siamo trasferiti.",
+    "en": "Prices have gone up compared to the year we moved here.",
+    "de": "Die Preise sind gegenüber dem Jahr, in dem wir umgezogen sind, gestiegen.",
+    "fa": "قیمت‌ها نسبت به سالی که اسباب‌کشی کردیم بالا رفته است."
+   }
+  ],
+  "fam": [
+   [
+    "il rispetto",
+    "respect",
+    "der Respekt",
+    "احترام"
+   ],
+   [
+    "in confronto a",
+    "in comparison with",
+    "im Vergleich zu",
+    "در مقایسه با"
+   ],
+   [
+    "rispettare",
+    "to respect",
+    "respektieren",
+    "احترام گذاشتن"
+   ]
+  ],
+  "tip": {
+   "en": "Do not confuse it with “il rispetto” (respect): “rispetto a” only compares. With articles: “rispetto al mese scorso”.",
+   "de": "Nicht mit „il rispetto“ (Respekt) verwechseln: „rispetto a“ vergleicht nur. Mit Artikel: „rispetto al mese scorso“."
+  }
+ },
+ {
+  "id": "riguardo-a",
+  "lv": "B1",
+  "topic": "Little words",
+  "w": "riguardo a",
+  "say": "ri·guàr·do a",
+  "pos": "preposition",
+  "en": "about, regarding",
+  "de": "bezüglich, was ... betrifft",
+  "fa": "درباره‌ی، در موردِ",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Ho una domanda [riguardo al] corso.",
+    "en": "I have a question about the course.",
+    "de": "Ich habe eine Frage bezüglich des Kurses.",
+    "fa": "یک سؤال درباره‌ی دوره دارم."
+   },
+   {
+    "lv": "A2",
+    "it": "[Riguardo a] sabato, hai già deciso qualcosa?",
+    "en": "About Saturday, have you decided anything yet?",
+    "de": "Was Samstag betrifft, hast du schon etwas entschieden?",
+    "fa": "در مورد شنبه، تصمیمی گرفته‌ای؟"
+   },
+   {
+    "lv": "B1",
+    "it": "Le scrivo [riguardo all']annuncio che ho letto sul vostro sito.",
+    "en": "I'm writing about the advertisement I read on your website.",
+    "de": "Ich schreibe Ihnen bezüglich der Anzeige, die ich auf Ihrer Website gelesen habe.",
+    "fa": "در مورد آگهی‌ای که در سایت شما خواندم برایتان می‌نویسم."
+   }
+  ],
+  "fam": [
+   [
+    "riguardare",
+    "to concern",
+    "betreffen",
+    "مربوط بودن به"
+   ],
+   [
+    "per quanto riguarda",
+    "as far as ... is concerned",
+    "was ... betrifft",
+    "تا جایی که به ... مربوط است"
+   ],
+   [
+    "su",
+    "about, on",
+    "über",
+    "درباره‌ی"
+   ]
+  ],
+  "tip": {
+   "en": "Handy for opening an email: “Le scrivo riguardo a…”. In conversation “su” or “per” is simpler.",
+   "de": "Praktisch für den Anfang einer E-Mail: „Le scrivo riguardo a …“. Im Gespräch sind „su“ oder „per“ einfacher."
+  }
+ },
+ {
+  "id": "tranne",
+  "lv": "B1",
+  "topic": "Little words",
+  "w": "tranne",
+  "say": "tràn·ne",
+  "pos": "preposition",
+  "en": "except (for)",
+  "de": "außer",
+  "fa": "به‌جز، غیر از",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Il museo è aperto tutti i giorni [tranne] il lunedì.",
+    "en": "The museum is open every day except Monday.",
+    "de": "Das Museum ist jeden Tag außer Montag geöffnet.",
+    "fa": "موزه هر روز به‌جز دوشنبه باز است."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Sono venuti tutti [tranne] Paolo, che era malato.",
+    "en": "Everybody came except Paolo, who was ill.",
+    "de": "Alle sind gekommen, außer Paolo, der krank war.",
+    "fa": "همه آمدند به‌جز پائولو که مریض بود."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Farei qualsiasi cosa per te, [tranne] mentire ai tuoi genitori.",
+    "en": "I'd do anything for you, except lie to your parents.",
+    "de": "Ich würde alles für dich tun, außer deine Eltern anzulügen.",
+    "fa": "هر کاری برایت می‌کنم، به‌جز دروغ گفتن به پدر و مادرت."
+   }
+  ],
+  "fam": [
+   [
+    "eccetto",
+    "except",
+    "außer",
+    "به‌جز"
+   ],
+   [
+    "a parte",
+    "apart from",
+    "abgesehen von",
+    "به غیر از"
+   ],
+   [
+    "compreso",
+    "including",
+    "inklusive",
+    "با احتسابِ، شاملِ"
+   ]
+  ],
+  "tip": {
+   "en": "No preposition after it: “tutti tranne me”. Note “me”, not “io”. On signs you will see “tranne il lunedì”.",
+   "de": "Danach steht keine Präposition: „tutti tranne me“ (nicht „io“). Auf Schildern liest man „tranne il lunedì“."
+  }
+ },
+ {
+  "id": "eccetto",
+  "lv": "B1",
+  "topic": "Little words",
+  "w": "eccetto",
+  "say": "ec·cèt·to",
+  "pos": "preposition",
+  "en": "except",
+  "de": "außer, ausgenommen",
+  "fa": "به استثنای، به‌جز",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Mangio tutto [eccetto] i funghi.",
+    "en": "I eat everything except mushrooms.",
+    "de": "Ich esse alles außer Pilzen.",
+    "fa": "همه‌چیز می‌خورم به‌جز قارچ."
+   },
+   {
+    "lv": "A2",
+    "it": "Era tutto pronto [eccetto] il dolce.",
+    "en": "Everything was ready except the dessert.",
+    "de": "Alles war fertig, außer dem Nachtisch.",
+    "fa": "همه‌چیز آماده بود به‌جز دسر."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Nessuno, [eccetto] i vicini, si era accorto che la casa fosse vuota.",
+    "en": "Nobody except the neighbours had noticed that the house was empty.",
+    "de": "Niemand außer den Nachbarn hatte bemerkt, dass das Haus leer war.",
+    "fa": "هیچ‌کس به‌جز همسایه‌ها متوجه نشده بود که خانه خالی است."
+   }
+  ],
+  "fam": [
+   [
+    "l'eccezione",
+    "exception",
+    "die Ausnahme",
+    "استثنا"
+   ],
+   [
+    "tranne",
+    "except",
+    "außer",
+    "به‌جز"
+   ],
+   [
+    "eccezionale",
+    "exceptional",
+    "außergewöhnlich",
+    "استثنایی"
+   ]
+  ],
+  "tip": {
+   "en": "“Eccetto residenti” on a road sign means that only residents may enter. It is a bit more formal than “tranne”.",
+   "de": "„Eccetto residenti“ auf einem Verkehrsschild heißt „Anwohner frei“. Es ist etwas formeller als „tranne“."
+  }
+ },
+ {
+  "id": "praticamente",
+  "lv": "B1",
+  "topic": "Little words",
+  "w": "praticamente",
+  "say": "pra·ti·ca·mén·te",
+  "pos": "adverb",
+  "en": "practically, basically",
+  "de": "praktisch, so gut wie",
+  "fa": "عملاً، تقریباً",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "La cena è [praticamente] pronta.",
+    "en": "Dinner is practically ready.",
+    "de": "Das Abendessen ist praktisch fertig.",
+    "fa": "شام تقریباً آماده است."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Ieri non ho mangiato [praticamente] niente.",
+    "en": "I ate practically nothing yesterday.",
+    "de": "Gestern habe ich so gut wie nichts gegessen.",
+    "fa": "دیروز عملاً هیچی نخوردم."
+   },
+   {
+    "lv": "B1",
+    "it": "Abitiamo nello stesso palazzo, ma non ci vediamo [praticamente] mai.",
+    "en": "We live in the same building, but we hardly ever see each other.",
+    "de": "Wir wohnen im selben Haus, sehen uns aber so gut wie nie.",
+    "fa": "در یک ساختمان زندگی می‌کنیم، ولی عملاً هیچ‌وقت همدیگر را نمی‌بینیم."
+   }
+  ],
+  "fam": [
+   [
+    "pratico",
+    "practical",
+    "praktisch",
+    "عملی، کاربردی"
+   ],
+   [
+    "in pratica",
+    "in practice, basically",
+    "in der Praxis, im Grunde",
+    "در عمل"
+   ],
+   [
+    "quasi",
+    "almost",
+    "fast",
+    "تقریباً"
+   ]
+  ],
+  "tip": {
+   "en": "In conversation it often just means “basically” and opens an explanation: “Praticamente è successo questo…”.",
+   "de": "Im Gespräch leitet es oft eine Erklärung ein, wie „also im Grunde“: „Praticamente è successo questo …“."
+  }
+ },
+ {
+  "id": "sostanzialmente",
+  "lv": "B1",
+  "topic": "Little words",
+  "w": "sostanzialmente",
+  "say": "so·stan·zial·mén·te",
+  "pos": "adverb",
+  "en": "essentially, basically",
+  "de": "im Wesentlichen, im Grunde",
+  "fa": "اساساً، در اصل",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Le due case sono [sostanzialmente] uguali.",
+    "en": "The two houses are essentially the same.",
+    "de": "Die beiden Häuser sind im Wesentlichen gleich.",
+    "fa": "این دو خانه در اصل مثل هم هستند."
+   },
+   {
+    "lv": "A2",
+    "it": "Il viaggio è andato [sostanzialmente] bene.",
+    "en": "The trip basically went well.",
+    "de": "Die Reise ist im Großen und Ganzen gut verlaufen.",
+    "fa": "سفر در کل خوب پیش رفت."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "I medici hanno detto che la situazione è [sostanzialmente] stabile.",
+    "en": "The doctors said that the situation is essentially stable.",
+    "de": "Die Ärzte sagten, dass die Lage im Wesentlichen stabil ist.",
+    "fa": "پزشکان گفتند که وضعیت اساساً پایدار است."
+   }
+  ],
+  "fam": [
+   [
+    "la sostanza",
+    "substance",
+    "die Substanz, das Wesentliche",
+    "ماده، اصل مطلب"
+   ],
+   [
+    "in sostanza",
+    "in essence",
+    "im Wesentlichen",
+    "در اصل"
+   ],
+   [
+    "fondamentalmente",
+    "fundamentally",
+    "grundsätzlich",
+    "اساساً"
+   ]
+  ],
+  "tip": {
+   "en": "A word for work, news and discussions. It says “looking at the main points”, leaving out small details.",
+   "de": "Ein Wort für Arbeit, Nachrichten und Diskussionen. Es heißt „wenn man auf das Wichtigste schaut“, ohne kleine Details."
+  }
+ },
+ {
+  "id": "assolutamente",
+  "lv": "B1",
+  "topic": "Little words",
+  "w": "assolutamente",
+  "say": "as·so·lu·ta·mén·te",
+  "pos": "adverb",
+  "en": "absolutely, definitely",
+  "de": "absolut, unbedingt",
+  "fa": "کاملاً، حتماً",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Devi [assolutamente] assaggiare questo dolce!",
+    "en": "You absolutely must try this dessert!",
+    "de": "Du musst diesen Nachtisch unbedingt probieren!",
+    "fa": "باید حتماً این شیرینی را بچشی!"
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Avevi [assolutamente] ragione tu.",
+    "en": "You were absolutely right.",
+    "de": "Du hattest absolut recht.",
+    "fa": "کاملاً حق با تو بود."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Non voglio [assolutamente] che voi vi preoccupiate per me.",
+    "en": "I really don't want you to worry about me.",
+    "de": "Ich will auf keinen Fall, dass ihr euch Sorgen um mich macht.",
+    "fa": "اصلاً نمی‌خواهم نگران من باشید."
+   }
+  ],
+  "fam": [
+   [
+    "assoluto",
+    "absolute",
+    "absolut",
+    "مطلق"
+   ],
+   [
+    "assolutamente no",
+    "absolutely not",
+    "auf keinen Fall",
+    "به هیچ وجه"
+   ],
+   [
+    "assolutamente sì",
+    "definitely yes",
+    "auf jeden Fall",
+    "صددرصد بله"
+   ]
+  ],
+  "tip": {
+   "en": "Alone it is unclear: add “sì” or “no”. In a sentence with “non” it means “not at all”.",
+   "de": "Allein ist es unklar, deshalb sagt man „sì“ oder „no“ dazu. In einem Satz mit „non“ heißt es „auf keinen Fall“."
+  }
+ },
+ {
+  "id": "assai",
+  "lv": "B1",
+  "topic": "Little words",
+  "w": "assai",
+  "say": "as·sài",
+  "pos": "adverb",
+  "en": "very, a lot",
+  "de": "sehr, viel",
+  "fa": "بسیار، خیلی",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Questo vino è [assai] buono.",
+    "en": "This wine is very good.",
+    "de": "Dieser Wein ist sehr gut.",
+    "fa": "این شراب بسیار خوب است."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Era una giornata [assai] fredda e siamo rimasti in casa.",
+    "en": "It was a very cold day and we stayed indoors.",
+    "de": "Es war ein sehr kalter Tag und wir sind drinnen geblieben.",
+    "fa": "روز بسیار سردی بود و در خانه ماندیم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "La questione è [assai] più complessa di quanto si pensi.",
+    "en": "The matter is far more complex than people think.",
+    "de": "Die Sache ist weitaus komplexer, als man denkt.",
+    "fa": "موضوع بسیار پیچیده‌تر از آن است که فکر می‌کنند."
+   }
+  ],
+  "fam": [
+   [
+    "molto",
+    "very, much",
+    "sehr, viel",
+    "خیلی"
+   ],
+   [
+    "parecchio",
+    "quite a lot",
+    "ziemlich viel",
+    "خیلی، زیاد"
+   ],
+   [
+    "poco",
+    "little, not much",
+    "wenig",
+    "کم"
+   ]
+  ],
+  "tip": {
+   "en": "In books it is an elegant “molto”; in southern Italy people also use it in daily speech, often after the verb: “mi piace assai”.",
+   "de": "In Büchern ist es ein gehobenes „molto“; in Süditalien hört man es auch im Alltag, oft nach dem Verb: „mi piace assai“."
+  }
+ },
+ {
+  "id": "idea",
+  "lv": "A1",
+  "topic": "Thinking and opinions",
+  "w": "l'idea",
+  "say": "i·dè·a",
+  "pos": "noun",
+  "en": "idea",
+  "de": "die Idee, die Ahnung",
+  "fa": "فکر، ایده",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Che bella [idea]! Andiamo al mare!",
+    "en": "What a great idea! Let's go to the seaside!",
+    "de": "Was für eine schöne Idee! Fahren wir ans Meer!",
+    "fa": "چه فکر خوبی! برویم کنار دریا!"
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Ho avuto un'[idea] per il regalo di Chiara.",
+    "en": "I've had an idea for Chiara's present.",
+    "de": "Ich hatte eine Idee für Chiaras Geschenk.",
+    "fa": "برای هدیه‌ی کیارا فکری به ذهنم رسید."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Non ho la minima [idea] di dove possa essere finito il telefono.",
+    "en": "I haven't the faintest idea where the phone could be.",
+    "de": "Ich habe nicht die geringste Ahnung, wo das Handy sein könnte.",
+    "fa": "اصلاً نمی‌دانم تلفن کجا می‌تواند باشد."
+   }
+  ],
+  "fam": [
+   [
+    "ideale",
+    "ideal",
+    "ideal",
+    "ایده‌آل"
+   ],
+   [
+    "non ne ho idea",
+    "I have no idea",
+    "ich habe keine Ahnung",
+    "هیچ نمی‌دانم"
+   ],
+   [
+    "cambiare idea",
+    "to change one's mind",
+    "seine Meinung ändern",
+    "تغییر عقیده دادن"
+   ]
+  ],
+  "tip": {
+   "en": "The stress is on the e: i-DE-a. “Non ne ho idea” matches German “keine Ahnung”.",
+   "de": "Betont wird das e: i-DE-a. „Non ne ho idea“ entspricht „keine Ahnung“."
+  },
+  "it": [
+   [
+    "f",
+    "l'idea",
+    "le idee",
+    "un'idea"
+   ]
+  ],
+  "de_f": [
+   [
+    "f",
+    "die Idee",
+    "die Ideen",
+    "eine Idee"
+   ],
+   [
+    "f",
+    "die Ahnung",
+    "die Ahnungen",
+    "eine Ahnung"
+   ]
+  ]
+ },
+ {
+  "id": "problema",
+  "lv": "A1",
+  "topic": "Thinking and opinions",
+  "w": "il problema",
+  "say": "pro·blè·ma",
+  "pos": "noun",
+  "en": "problem",
+  "de": "das Problem",
+  "fa": "مشکل، مسئله",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "C'è un [problema] con il conto.",
+    "en": "There's a problem with the bill.",
+    "de": "Es gibt ein Problem mit der Rechnung.",
+    "fa": "صورت‌حساب یک مشکل دارد."
+   },
+   {
+    "lv": "A2",
+    "it": "Abbiamo avuto dei [problemi] con la macchina in autostrada.",
+    "en": "We had some problems with the car on the motorway.",
+    "de": "Wir hatten auf der Autobahn Probleme mit dem Auto.",
+    "fa": "در اتوبان ماشینمان مشکل پیدا کرد."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Se avessi un [problema] serio, ne parlerei prima con mio fratello.",
+    "en": "If I had a serious problem, I'd talk to my brother about it first.",
+    "de": "Wenn ich ein ernstes Problem hätte, würde ich zuerst mit meinem Bruder darüber sprechen.",
+    "fa": "اگر مشکلی جدی داشتم، اول با برادرم درباره‌اش حرف می‌زدم."
+   }
+  ],
+  "fam": [
+   [
+    "nessun problema",
+    "no problem",
+    "kein Problem",
+    "مشکلی نیست"
+   ],
+   [
+    "problematico",
+    "problematic",
+    "problematisch",
+    "مشکل‌ساز"
+   ],
+   [
+    "risolvere un problema",
+    "to solve a problem",
+    "ein Problem lösen",
+    "حل کردن مشکل"
+   ]
+  ],
+  "tip": {
+   "en": "It ends in -a but is masculine, because it comes from Greek: il problema, i problemi. Also: il sistema, il tema, il programma.",
+   "de": "Es endet auf -a, ist aber maskulin, weil es aus dem Griechischen kommt: il problema, i problemi. Ebenso: il sistema, il tema, il programma."
+  },
+  "it": [
+   [
+    "m",
+    "il problema",
+    "i problemi",
+    "un problema"
+   ]
+  ],
+  "de_f": [
+   [
+    "n",
+    "das Problem",
+    "die Probleme",
+    "ein Problem"
+   ]
+  ]
+ },
+ {
+  "id": "ragione",
+  "lv": "A1",
+  "topic": "Thinking and opinions",
+  "w": "la ragione",
+  "say": "ra·gió·ne",
+  "pos": "noun",
+  "en": "reason; (being) right",
+  "de": "der Grund, die Vernunft, das Recht",
+  "fa": "دلیل، عقل، حق",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Sì, hai [ragione] tu!",
+    "en": "Yes, you're right!",
+    "de": "Ja, du hast recht!",
+    "fa": "بله، حق با توست!"
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Non mi ha mai spiegato la [ragione] della sua scelta.",
+    "en": "She never explained the reason for her choice to me.",
+    "de": "Sie hat mir nie den Grund für ihre Entscheidung erklärt.",
+    "fa": "هیچ‌وقت دلیل انتخابش را برایم توضیح نداد."
+   },
+   {
+    "lv": "B1",
+    "it": "Non c'è nessuna [ragione] per cui tu debba sentirti in colpa.",
+    "en": "There is no reason why you should feel guilty.",
+    "de": "Es gibt keinen Grund, warum du dich schuldig fühlen solltest.",
+    "fa": "هیچ دلیلی ندارد که احساس گناه کنی."
+   }
+  ],
+  "fam": [
+   [
+    "avere ragione",
+    "to be right",
+    "recht haben",
+    "حق داشتن"
+   ],
+   [
+    "ragionevole",
+    "reasonable",
+    "vernünftig",
+    "معقول"
+   ],
+   [
+    "il motivo",
+    "reason",
+    "der Grund",
+    "دلیل"
+   ]
+  ],
+  "tip": {
+   "en": "“To be right” uses “avere” in Italian, exactly like German “recht haben”: “hai ragione”, never “sei ragione”.",
+   "de": "„Recht haben“ funktioniert wie im Deutschen mit „avere“: „hai ragione“. Das Gegenteil ist „avere torto“."
+  },
+  "it": [
+   [
+    "f",
+    "la ragione",
+    "le ragioni",
+    "una ragione"
+   ]
+  ],
+  "de_f": [
+   [
+    "m",
+    "der Grund",
+    "die Gründe",
+    "ein Grund"
+   ],
+   [
+    "f",
+    "die Vernunft",
+    "",
+    ""
+   ],
+   [
+    "n",
+    "das Recht",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "essere-d-accordo",
+  "lv": "A1",
+  "topic": "Thinking and opinions",
+  "w": "essere d'accordo",
+  "say": "ès·se·re d'ac·còr·do",
+  "pos": "verb",
+  "en": "to agree",
+  "de": "einverstanden sein, einer Meinung sein",
+  "fa": "موافق بودن",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Io [sono d'accordo] con te.",
+    "en": "I agree with you.",
+    "de": "Ich bin deiner Meinung.",
+    "fa": "من با تو موافقم."
+   },
+   {
+    "lv": "A2",
+    "it": "I miei genitori non [erano d'accordo] sul prezzo.",
+    "en": "My parents didn't agree about the price.",
+    "de": "Meine Eltern waren sich über den Preis nicht einig.",
+    "fa": "پدر و مادرم سر قیمت توافق نداشتند."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Se [sei d'accordo], domani partiremo presto.",
+    "en": "If you agree, we'll leave early tomorrow.",
+    "de": "Wenn du einverstanden bist, fahren wir morgen früh los.",
+    "fa": "اگر موافقی، فردا زود راه می‌افتیم."
+   },
+   {
+    "lv": "B1",
+    "it": "Non credo che loro [siano d'accordo] con questa decisione.",
+    "en": "I don't think they agree with this decision.",
+    "de": "Ich glaube nicht, dass sie mit dieser Entscheidung einverstanden sind.",
+    "fa": "فکر نمی‌کنم آن‌ها با این تصمیم موافق باشند."
+   }
+  ],
+  "fam": [
+   [
+    "l'accordo",
+    "agreement",
+    "die Vereinbarung, das Abkommen",
+    "توافق، قرارداد"
+   ],
+   [
+    "d'accordo!",
+    "OK!, agreed!",
+    "einverstanden!",
+    "قبول!"
+   ],
+   [
+    "andare d'accordo",
+    "to get along",
+    "sich gut verstehen",
+    "با هم کنار آمدن"
+   ]
+  ],
+  "tip": {
+   "en": "“D'accordo” never changes: “siamo d'accordo”. “Andare d'accordo” is different: it means to get along well with somebody.",
+   "de": "„D'accordo“ ändert sich nie: „siamo d'accordo“. „Andare d'accordo“ ist etwas anderes: sich gut verstehen."
+  },
+  "v": {
+   "base": "essere",
+   "aux": "essere",
+   "pp": "stato",
+   "ger": "essendo",
+   "tail": "d'accordo"
+  },
+  "de_v": [
+   [
+    "einverstanden sein",
+    "er ist einverstanden",
+    "er war einverstanden",
+    "er ist einverstanden gewesen",
+    "with a plan or proposal"
+   ],
+   [
+    "einer Meinung sein",
+    "sie sind einer Meinung",
+    "sie waren einer Meinung",
+    "sie sind einer Meinung gewesen",
+    "to share an opinion"
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "agree",
+    "past": "agreed",
+    "perf": "have agreed",
+    "ing": "agreeing",
+    "inf": "agree"
+   },
+   "de": {
+    "pres": "ich bin einverstanden",
+    "past": "ich war einverstanden",
+    "perf": "ich bin einverstanden gewesen",
+    "inf": "einverstanden sein",
+    "sub": "dass ich einverstanden bin",
+    "imp": "sei einverstanden!"
+   },
+   "fa": {
+    "pres": "موافقم",
+    "past": "موافق بودم",
+    "perf": "موافق بوده‌ام",
+    "impf": "موافق بودم",
+    "fut": "موافق خواهم بود",
+    "sub": "موافق باشم",
+    "imp": "موافق باش!"
+   }
+  }
+ },
+ {
+  "id": "certo",
+  "lv": "A1",
+  "topic": "Thinking and opinions",
+  "w": "certo",
+  "w2": "certa",
+  "say": "cèr·to",
+  "pos": "adjective",
+  "en": "certain, sure; of course",
+  "de": "sicher, gewiss",
+  "fa": "مطمئن، معین؛ البته",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "«Posso entrare un momento?» «[Certo]!»",
+    "en": "\"Can I come in for a moment?\" \"Of course!\"",
+    "de": "„Darf ich kurz reinkommen?“ „Natürlich!“",
+    "fa": "«می‌توانم یک لحظه بیایم تو؟» «البته!»"
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Ero [certo] di avere chiuso la porta.",
+    "en": "I was certain I had closed the door.",
+    "de": "Ich war sicher, dass ich die Tür zugemacht hatte.",
+    "fa": "مطمئن بودم که در را بسته‌ام."
+   },
+   {
+    "lv": "B1",
+    "it": "[Certe] cose si capiscono solo quando si diventa genitori.",
+    "en": "You only understand certain things when you become a parent.",
+    "de": "Manche Dinge versteht man erst, wenn man selbst Kinder hat.",
+    "fa": "بعضی چیزها را آدم فقط وقتی می‌فهمد که پدر یا مادر شود."
+   }
+  ],
+  "fam": [
+   [
+    "certamente",
+    "certainly",
+    "sicherlich, gewiss",
+    "حتماً، البته"
+   ],
+   [
+    "la certezza",
+    "certainty",
+    "die Gewissheit",
+    "اطمینان، یقین"
+   ],
+   [
+    "incerto",
+    "uncertain",
+    "unsicher",
+    "نامطمئن"
+   ]
+  ],
+  "tip": {
+   "en": "Before a noun it means “certain, some”: “certe persone”. After “essere” it means “sure”. “Certo!” is the usual “Of course!”.",
+   "de": "Vor dem Nomen heißt es „gewiss, manche“: „certe persone“. Nach „essere“ heißt es „sicher“. „Certo!“ ist das übliche „Natürlich!“."
+  },
+  "adj": [
+   [
+    "m",
+    "certo",
+    "certi"
+   ],
+   [
+    "f",
+    "certa",
+    "certe"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein gewisser Herr"
+   ],
+   [
+    "f",
+    "eine gewisse Zeit"
+   ],
+   [
+    "n",
+    "ein gewisses Problem"
+   ]
+  ],
+  "de_comp": ""
+ }
+]

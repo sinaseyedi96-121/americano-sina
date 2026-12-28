@@ -538,10 +538,10 @@
    {
     "lv": "B1",
     "v": "m",
-    "it": "Mi aveva promesso che sarebbe venuto, e di solito [promette] solo ciò che può mantenere.",
-    "en": "He had promised me he would come, and he usually only promises what he can keep.",
-    "de": "Er hatte mir versprochen zu kommen, und normalerweise verspricht er nur, was er halten kann.",
-    "fa": "به من قول داده بود بیاید و معمولاً فقط قولی می‌دهد که بتواند به آن عمل کند."
+    "it": "È una persona che [promette] solo ciò che può mantenere.",
+    "en": "He's someone who only promises what he can deliver.",
+    "de": "Er ist jemand, der nur verspricht, was er auch halten kann.",
+    "fa": "او آدمی است که فقط قولی می‌دهد که بتواند به آن عمل کند."
    },
    {
     "lv": "B1",
@@ -605,10 +605,10 @@
   "ex": [
    {
     "lv": "A1",
-    "it": "È una [promessa]!",
-    "en": "It's a promise!",
-    "de": "Versprochen!",
-    "fa": "قول می‌دهم!"
+    "it": "Ti faccio una [promessa].",
+    "en": "I'll make you a promise.",
+    "de": "Ich gebe dir ein Versprechen.",
+    "fa": "به تو قولی می‌دهم."
    },
    {
     "lv": "A2",
@@ -1677,7 +1677,7 @@
    ]
   ],
   "tip": {
-   "en": "On signs you see Poste or Ufficio postale. In Italian post offices you also pay bills and collect pensions; take a number first.",
+   "en": "On signs you see Poste or Ufficio postale. In Italian post offices you also pay bills; take a number first.",
    "de": "Auf Schildern steht Poste oder Ufficio postale. Dort bezahlt man auch Rechnungen; man zieht zuerst eine Nummer."
   },
   "ex": [

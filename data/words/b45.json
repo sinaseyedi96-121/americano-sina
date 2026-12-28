@@ -1,0 +1,3362 @@
+[
+ {
+  "id": "sindaco",
+  "lv": "A2",
+  "topic": "Offices and society",
+  "w": "il sindaco",
+  "w2": "la sindaca",
+  "say": "sìn·da·co",
+  "pos": "noun",
+  "en": "mayor",
+  "de": "der Bürgermeister, die Bürgermeisterin",
+  "fa": "شهردار",
+  "it": [
+   [
+    "m",
+    "il sindaco",
+    "i sindaci",
+    "un sindaco"
+   ],
+   [
+    "f",
+    "la sindaca",
+    "le sindache",
+    "una sindaca"
+   ]
+  ],
+  "de_f": [
+   [
+    "m",
+    "der Bürgermeister",
+    "die Bürgermeister",
+    "ein Bürgermeister"
+   ],
+   [
+    "f",
+    "die Bürgermeisterin",
+    "die Bürgermeisterinnen",
+    "eine Bürgermeisterin"
+   ]
+  ],
+  "tip": {
+   "en": "Stress the i: sìndaco. Plural i sindaci (soft c) but le sindache (hard k).",
+   "de": "Betonung auf dem i: sìndaco. Plural i sindaci (weiches c), aber le sindache (hartes k)."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Il [sindaco] lavora in municipio.",
+    "en": "The mayor works at the town hall.",
+    "de": "Der Bürgermeister arbeitet im Rathaus.",
+    "fa": "شهردار در ساختمان شهرداری کار می‌کند."
+   },
+   {
+    "lv": "A2",
+    "it": "Ieri la [sindaca] ha inaugurato la nuova scuola.",
+    "en": "Yesterday the mayor opened the new school.",
+    "de": "Gestern hat die Bürgermeisterin die neue Schule eröffnet.",
+    "fa": "دیروز خانم شهردار مدرسهٔ جدید را افتتاح کرد."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "I cittadini hanno chiesto al [sindaco] che il centro venga chiuso al traffico.",
+    "en": "The residents asked the mayor to close the centre to traffic.",
+    "de": "Die Bürger haben den Bürgermeister gebeten, das Zentrum für den Verkehr zu sperren.",
+    "fa": "مردم از شهردار خواستند که مرکز شهر به روی خودروها بسته شود."
+   }
+  ],
+  "fam": [
+   [
+    "il comune",
+    "municipality, town hall",
+    "die Gemeinde",
+    "شهرداری"
+   ],
+   [
+    "il municipio",
+    "town hall",
+    "das Rathaus",
+    "ساختمان شهرداری"
+   ],
+   [
+    "il vicesindaco",
+    "deputy mayor",
+    "der stellvertretende Bürgermeister",
+    "معاون شهردار"
+   ]
+  ]
+ },
+ {
+  "id": "guerra",
+  "lv": "A2",
+  "topic": "Offices and society",
+  "w": "la guerra",
+  "say": "guèr·ra",
+  "pos": "noun",
+  "en": "war",
+  "de": "der Krieg",
+  "fa": "جنگ",
+  "it": [
+   [
+    "f",
+    "la guerra",
+    "le guerre",
+    "una guerra"
+   ]
+  ],
+  "de_f": [
+   [
+    "m",
+    "der Krieg",
+    "die Kriege",
+    "ein Krieg"
+   ]
+  ],
+  "tip": {
+   "en": "At war is in guerra; to wage war is fare la guerra. The opposite is la pace.",
+   "de": "Im Krieg heißt in guerra, Krieg führen fare la guerra. Das Gegenteil ist la pace."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Nessuno vuole la [guerra].",
+    "en": "Nobody wants war.",
+    "de": "Niemand will Krieg.",
+    "fa": "هیچ‌کس جنگ نمی‌خواهد."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Mio nonno era un bambino durante la [guerra].",
+    "en": "My grandfather was a child during the war.",
+    "de": "Mein Großvater war während des Krieges ein Kind.",
+    "fa": "پدربزرگم در زمان جنگ بچه بود."
+   },
+   {
+    "lv": "B1",
+    "it": "È un romanzo che racconta la [guerra] con gli occhi di una ragazza.",
+    "en": "It's a novel that tells of the war through a girl's eyes.",
+    "de": "Der Roman erzählt den Krieg aus der Sicht eines Mädchens.",
+    "fa": "این رمان جنگ را از نگاه یک دختر روایت می‌کند."
+   }
+  ],
+  "fam": [
+   [
+    "la pace",
+    "peace",
+    "der Frieden",
+    "صلح"
+   ],
+   [
+    "il guerriero",
+    "warrior",
+    "der Krieger",
+    "جنگجو"
+   ],
+   [
+    "il dopoguerra",
+    "post-war period",
+    "die Nachkriegszeit",
+    "دوران پس از جنگ"
+   ]
+  ]
+ },
+ {
+  "id": "pace",
+  "lv": "A2",
+  "topic": "Offices and society",
+  "w": "la pace",
+  "say": "pà·ce",
+  "pos": "noun",
+  "en": "peace",
+  "de": "der Frieden, die Ruhe",
+  "fa": "صلح، آرامش",
+  "it": [
+   [
+    "f",
+    "la pace",
+    "le paci",
+    "una pace"
+   ]
+  ],
+  "de_f": [
+   [
+    "m",
+    "der Frieden",
+    "",
+    "ein Frieden"
+   ],
+   [
+    "f",
+    "die Ruhe",
+    "",
+    ""
+   ]
+  ],
+  "tip": {
+   "en": "Fare pace is to make up after a quarrel; fare la pace can also mean to make peace between countries.",
+   "de": "Fare pace heißt sich nach einem Streit versöhnen; fare la pace sagt man auch von Ländern."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "La colomba è un simbolo di [pace].",
+    "en": "The dove is a symbol of peace.",
+    "de": "Die Taube ist ein Symbol des Friedens.",
+    "fa": "کبوتر نماد صلح است."
+   },
+   {
+    "lv": "A2",
+    "it": "Dopo la lite abbiamo fatto [pace].",
+    "en": "After the argument we made up.",
+    "de": "Nach dem Streit haben wir uns wieder vertragen.",
+    "fa": "بعد از دعوا آشتی کردیم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Vorrei solo che mi lasciassero in [pace] per un paio d'ore.",
+    "en": "I just wish they would leave me in peace for a couple of hours.",
+    "de": "Ich möchte nur, dass man mich ein paar Stunden in Ruhe lässt.",
+    "fa": "فقط می‌خواهم یکی دو ساعت مرا به حال خودم بگذارند."
+   }
+  ],
+  "fam": [
+   [
+    "pacifico",
+    "peaceful",
+    "friedlich",
+    "صلح‌آمیز"
+   ],
+   [
+    "fare pace",
+    "to make up",
+    "sich versöhnen",
+    "آشتی کردن"
+   ],
+   [
+    "lasciare in pace",
+    "to leave alone",
+    "in Ruhe lassen",
+    "راحت گذاشتن"
+   ]
+  ]
+ },
+ {
+  "id": "liberta",
+  "lv": "A2",
+  "topic": "Offices and society",
+  "w": "la libertà",
+  "say": "li·ber·tà",
+  "pos": "noun",
+  "en": "freedom, liberty",
+  "de": "die Freiheit",
+  "fa": "آزادی",
+  "it": [
+   [
+    "f",
+    "la libertà",
+    "le libertà",
+    "una libertà"
+   ]
+  ],
+  "de_f": [
+   [
+    "f",
+    "die Freiheit",
+    "die Freiheiten",
+    "eine Freiheit"
+   ]
+  ],
+  "tip": {
+   "en": "Like all nouns in -tà it is feminine and does not change: la libertà, le libertà.",
+   "de": "Wie alle Nomen auf -tà weiblich und unveränderlich: la libertà, le libertà."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Amo la mia [libertà].",
+    "en": "I love my freedom.",
+    "de": "Ich liebe meine Freiheit.",
+    "fa": "من آزادی‌ام را دوست دارم."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Il 25 aprile gli italiani festeggiano la [libertà].",
+    "en": "On 25 April Italians celebrate freedom.",
+    "de": "Am 25. April feiern die Italiener die Freiheit.",
+    "fa": "ایتالیایی‌ها در ۲۵ آوریل آزادی را جشن می‌گیرند."
+   },
+   {
+    "lv": "B1",
+    "it": "Credo che ognuno debba avere la [libertà] di scegliere.",
+    "en": "I believe everyone should have the freedom to choose.",
+    "de": "Ich finde, jeder sollte die Freiheit haben zu wählen.",
+    "fa": "معتقدم هر کس باید آزادی انتخاب داشته باشد."
+   }
+  ],
+  "fam": [
+   [
+    "libero",
+    "free",
+    "frei",
+    "آزاد"
+   ],
+   [
+    "liberare",
+    "to free",
+    "befreien",
+    "آزاد کردن"
+   ],
+   [
+    "la libertà di parola",
+    "freedom of speech",
+    "die Redefreiheit",
+    "آزادی بیان"
+   ]
+  ]
+ },
+ {
+  "id": "religione",
+  "lv": "A2",
+  "topic": "Offices and society",
+  "w": "la religione",
+  "say": "re·li·gió·ne",
+  "pos": "noun",
+  "en": "religion",
+  "de": "die Religion",
+  "fa": "دین، مذهب",
+  "it": [
+   [
+    "f",
+    "la religione",
+    "le religioni",
+    "una religione"
+   ]
+  ],
+  "de_f": [
+   [
+    "f",
+    "die Religion",
+    "die Religionen",
+    "eine Religion"
+   ]
+  ],
+  "tip": {
+   "en": "To say you are religious: sono credente. Adjectives like cattolico, musulmano, ebreo take no capital letter.",
+   "de": "„Ich bin gläubig“ heißt sono credente. Adjektive wie cattolico, musulmano, ebreo schreibt man klein."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "A scuola studiamo storia e [religione].",
+    "en": "At school we study history and religion.",
+    "de": "In der Schule haben wir Geschichte und Religion.",
+    "fa": "در مدرسه تاریخ و دین می‌خوانیم."
+   },
+   {
+    "lv": "A2",
+    "it": "Nel mio quartiere vivevano persone di [religioni] diverse.",
+    "en": "People of different religions used to live in my neighbourhood.",
+    "de": "In meinem Viertel lebten Menschen verschiedener Religionen.",
+    "fa": "در محلهٔ من آدم‌هایی با دین‌های مختلف زندگی می‌کردند."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Ognuno è libero di praticare la [religione] che preferisce.",
+    "en": "Everyone is free to practise the religion they prefer.",
+    "de": "Jeder darf die Religion ausüben, die er möchte.",
+    "fa": "هر کس آزاد است دینی را که می‌خواهد داشته باشد."
+   }
+  ],
+  "fam": [
+   [
+    "religioso",
+    "religious",
+    "religiös",
+    "مذهبی"
+   ],
+   [
+    "credere",
+    "to believe",
+    "glauben",
+    "باور داشتن"
+   ],
+   [
+    "la fede",
+    "faith, wedding ring",
+    "der Glaube, der Ehering",
+    "ایمان، حلقهٔ ازدواج"
+   ]
+  ]
+ },
+ {
+  "id": "popolazione",
+  "lv": "A2",
+  "topic": "Offices and society",
+  "w": "la popolazione",
+  "say": "po·po·la·zió·ne",
+  "pos": "noun",
+  "en": "population",
+  "de": "die Bevölkerung",
+  "fa": "جمعیت",
+  "it": [
+   [
+    "f",
+    "la popolazione",
+    "le popolazioni",
+    "una popolazione"
+   ]
+  ],
+  "de_f": [
+   [
+    "f",
+    "die Bevölkerung",
+    "die Bevölkerungen",
+    "eine Bevölkerung"
+   ]
+  ],
+  "tip": {
+   "en": "The verb is singular: la popolazione è aumentata. For a number of people, use abitanti: tremila abitanti.",
+   "de": "Das Verb steht im Singular: la popolazione è aumentata. Bei Zahlen sagt man abitanti: tremila abitanti."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "La [popolazione] di questa città è giovane.",
+    "en": "The population of this city is young.",
+    "de": "Die Bevölkerung dieser Stadt ist jung.",
+    "fa": "جمعیت این شهر جوان است."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Negli ultimi anni la [popolazione] del paese è diminuita.",
+    "en": "In recent years the population of the village has fallen.",
+    "de": "In den letzten Jahren ist die Bevölkerung des Dorfes zurückgegangen.",
+    "fa": "در سال‌های اخیر جمعیت روستا کم شده است."
+   },
+   {
+    "lv": "B1",
+    "it": "Si prevede che la [popolazione] anziana aumenti ancora.",
+    "en": "The elderly population is expected to grow further.",
+    "de": "Es wird erwartet, dass die ältere Bevölkerung weiter wächst.",
+    "fa": "پیش‌بینی می‌شود جمعیت سالمند باز هم بیشتر شود."
+   }
+  ],
+  "fam": [
+   [
+    "il popolo",
+    "people, nation",
+    "das Volk",
+    "ملت، مردم"
+   ],
+   [
+    "popoloso",
+    "populous",
+    "bevölkerungsreich",
+    "پرجمعیت"
+   ],
+   [
+    "l'abitante",
+    "inhabitant",
+    "der Einwohner",
+    "ساکن"
+   ]
+  ]
+ },
+ {
+  "id": "capitale",
+  "lv": "A2",
+  "topic": "Offices and society",
+  "w": "la capitale",
+  "say": "ca·pi·tà·le",
+  "pos": "noun",
+  "en": "capital (city)",
+  "de": "die Hauptstadt",
+  "fa": "پایتخت",
+  "it": [
+   [
+    "f",
+    "la capitale",
+    "le capitali",
+    "una capitale"
+   ]
+  ],
+  "de_f": [
+   [
+    "f",
+    "die Hauptstadt",
+    "die Hauptstädte",
+    "eine Hauptstadt"
+   ]
+  ],
+  "tip": {
+   "en": "The gender changes the meaning: la capitale is the city, il capitale is money.",
+   "de": "Das Genus ändert die Bedeutung: la capitale ist die Hauptstadt, il capitale das Kapital."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Roma è la [capitale] d'Italia.",
+    "en": "Rome is the capital of Italy.",
+    "de": "Rom ist die Hauptstadt Italiens.",
+    "fa": "رم پایتخت ایتالیاست."
+   },
+   {
+    "lv": "A2",
+    "it": "Quest'estate abbiamo visitato quattro [capitali] europee.",
+    "en": "This summer we visited four European capitals.",
+    "de": "Diesen Sommer haben wir vier europäische Hauptstädte besucht.",
+    "fa": "این تابستان از چهار پایتخت اروپایی دیدن کردیم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Non tutti sanno che Torino è stata la prima [capitale] d'Italia.",
+    "en": "Not everyone knows that Turin was Italy's first capital.",
+    "de": "Nicht jeder weiß, dass Turin die erste Hauptstadt Italiens war.",
+    "fa": "همه نمی‌دانند که تورین اولین پایتخت ایتالیا بوده است."
+   }
+  ],
+  "fam": [
+   [
+    "il capoluogo",
+    "regional capital",
+    "die Hauptstadt einer Region",
+    "مرکز استان"
+   ],
+   [
+    "il capitale",
+    "capital (money)",
+    "das Kapital",
+    "سرمایه"
+   ],
+   [
+    "la città",
+    "city",
+    "die Stadt",
+    "شهر"
+   ]
+  ]
+ },
+ {
+  "id": "provincia",
+  "lv": "A2",
+  "topic": "Offices and society",
+  "w": "la provincia",
+  "say": "pro·vìn·cia",
+  "pos": "noun",
+  "en": "province",
+  "de": "die Provinz",
+  "fa": "شهرستان، استان",
+  "it": [
+   [
+    "f",
+    "la provincia",
+    "le province",
+    "una provincia"
+   ]
+  ],
+  "de_f": [
+   [
+    "f",
+    "die Provinz",
+    "die Provinzen",
+    "eine Provinz"
+   ]
+  ],
+  "tip": {
+   "en": "Italian regions are divided into provinces with a two-letter code, such as BG or NA. Plural: le province.",
+   "de": "Die Regionen sind in Provinzen mit zwei Buchstaben unterteilt, zum Beispiel BG oder NA. Plural: le province."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Abito in [provincia] di Bergamo.",
+    "en": "I live in the province of Bergamo.",
+    "de": "Ich wohne in der Provinz Bergamo.",
+    "fa": "در شهرستان برگامو زندگی می‌کنم."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Siamo cresciuti in un piccolo paese di [provincia].",
+    "en": "We grew up in a small provincial town.",
+    "de": "Wir sind in einer Kleinstadt in der Provinz aufgewachsen.",
+    "fa": "ما در یک شهر کوچک دور از مرکز بزرگ شدیم."
+   },
+   {
+    "lv": "B1",
+    "it": "Chi vive in [provincia] spesso deve usare la macchina per andare al lavoro.",
+    "en": "People who live in the provinces often have to drive to work.",
+    "de": "Wer in der Provinz lebt, muss oft mit dem Auto zur Arbeit fahren.",
+    "fa": "کسانی که در شهرستان زندگی می‌کنند، اغلب باید با ماشین سر کار بروند."
+   }
+  ],
+  "fam": [
+   [
+    "provinciale",
+    "provincial",
+    "provinziell, Provinz-",
+    "شهرستانی"
+   ],
+   [
+    "la regione",
+    "region",
+    "die Region",
+    "منطقه"
+   ],
+   [
+    "il capoluogo di provincia",
+    "provincial capital",
+    "die Provinzhauptstadt",
+    "مرکز شهرستان"
+   ]
+  ]
+ },
+ {
+  "id": "denuncia",
+  "lv": "A2",
+  "topic": "Offices and society",
+  "w": "la denuncia",
+  "say": "de·nùn·cia",
+  "pos": "noun",
+  "en": "report (to the police), complaint",
+  "de": "die Anzeige",
+  "fa": "شکایت (به پلیس)",
+  "it": [
+   [
+    "f",
+    "la denuncia",
+    "le denunce",
+    "una denuncia"
+   ]
+  ],
+  "de_f": [
+   [
+    "f",
+    "die Anzeige",
+    "die Anzeigen",
+    "eine Anzeige"
+   ]
+  ],
+  "tip": {
+   "en": "If you lose your passport or wallet in Italy, the police will ask you to fare denuncia.",
+   "de": "Wer in Italien Pass oder Geldbeutel verliert, muss fare denuncia. Eine Anzeige in der Zeitung ist dagegen un annuncio."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Vado dalla polizia a fare una [denuncia].",
+    "en": "I'm going to the police to report a crime.",
+    "de": "Ich gehe zur Polizei, um Anzeige zu erstatten.",
+    "fa": "می‌روم پیش پلیس شکایت کنم."
+   },
+   {
+    "lv": "A2",
+    "it": "Dopo il furto abbiamo fatto subito [denuncia].",
+    "en": "After the theft we reported it to the police right away.",
+    "de": "Nach dem Diebstahl haben wir sofort Anzeige erstattet.",
+    "fa": "بعد از دزدی فوراً به پلیس شکایت کردیم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Per avere un nuovo documento, è necessaria la [denuncia] di smarrimento.",
+    "en": "To get a new ID, you need a report of loss.",
+    "de": "Für einen neuen Ausweis braucht man eine Verlustanzeige.",
+    "fa": "برای گرفتن مدرک جدید، گزارش مفقودی لازم است."
+   }
+  ],
+  "fam": [
+   [
+    "denunciare",
+    "to report (a crime)",
+    "anzeigen",
+    "شکایت کردن"
+   ],
+   [
+    "sporgere denuncia",
+    "to file a complaint",
+    "Anzeige erstatten",
+    "شکایت رسمی کردن"
+   ],
+   [
+    "la denuncia dei redditi",
+    "tax return",
+    "die Steuererklärung",
+    "اظهارنامهٔ مالیاتی"
+   ]
+  ]
+ },
+ {
+  "id": "denunciare",
+  "lv": "A2",
+  "topic": "Offices and society",
+  "w": "denunciare",
+  "say": "de·nun·cià·re",
+  "pos": "verb",
+  "en": "to report (to the police)",
+  "de": "anzeigen",
+  "fa": "شکایت کردن از، گزارش دادن",
+  "v": {
+   "base": "denunciare",
+   "aux": "avere",
+   "pp": "denunciato",
+   "ger": "denunciando"
+  },
+  "de_v": [
+   [
+    "anzeigen",
+    "er zeigt an",
+    "er zeigte an",
+    "er hat angezeigt",
+    ""
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "report",
+    "past": "reported",
+    "perf": "have reported",
+    "ing": "reporting",
+    "inf": "report"
+   },
+   "de": {
+    "pres": "ich zeige an",
+    "past": "ich zeigte an",
+    "perf": "ich habe angezeigt",
+    "inf": "anzeigen",
+    "sub": "dass ich anzeige",
+    "imp": "zeig an!"
+   },
+   "fa": {
+    "pres": "شکایت می‌کنم",
+    "past": "شکایت کردم",
+    "perf": "شکایت کرده‌ام",
+    "impf": "شکایت می‌کردم",
+    "fut": "شکایت خواهم کرد",
+    "sub": "شکایت کنم",
+    "imp": "شکایت کن!"
+   }
+  },
+  "tip": {
+   "en": "You can report a person or a fact: denunciare un ladro, denunciare un furto.",
+   "de": "Man kann eine Person oder eine Tat anzeigen: denunciare un ladro, denunciare un furto."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Domani [denuncio] il furto della bici.",
+    "en": "Tomorrow I'm reporting my bike stolen.",
+    "de": "Morgen zeige ich den Fahrraddiebstahl an.",
+    "fa": "فردا دزدی دوچرخه‌ام را به پلیس گزارش می‌دهم."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "I vicini [hanno denunciato] il proprietario del cane.",
+    "en": "The neighbours reported the owner of the dog.",
+    "de": "Die Nachbarn haben den Hundebesitzer angezeigt.",
+    "fa": "همسایه‌ها از صاحب سگ شکایت کردند."
+   },
+   {
+    "lv": "A2",
+    "it": "Mia zia [ha denunciato] la perdita della carta di credito.",
+    "en": "My aunt reported the loss of her credit card.",
+    "de": "Meine Tante hat den Verlust ihrer Kreditkarte gemeldet.",
+    "fa": "خاله‌ام گم شدن کارت اعتباری‌اش را گزارش داد."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Se le vittime [denunciassero] sempre, ci sarebbero meno truffe.",
+    "en": "If victims always went to the police, there would be fewer scams.",
+    "de": "Wenn die Opfer immer Anzeige erstatten würden, gäbe es weniger Betrug.",
+    "fa": "اگر قربانی‌ها همیشه شکایت می‌کردند، کلاهبرداری کمتر می‌شد."
+   }
+  ],
+  "fam": [
+   [
+    "la denuncia",
+    "report, complaint",
+    "die Anzeige",
+    "شکایت"
+   ],
+   [
+    "il furto",
+    "theft",
+    "der Diebstahl",
+    "دزدی"
+   ],
+   [
+    "la truffa",
+    "scam, fraud",
+    "der Betrug",
+    "کلاهبرداری"
+   ]
+  ]
+ },
+ {
+  "id": "testimone",
+  "lv": "A2",
+  "topic": "Offices and society",
+  "w": "il testimone",
+  "w2": "la testimone",
+  "say": "te·sti·mó·ne",
+  "pos": "noun",
+  "en": "witness, best man, maid of honour",
+  "de": "der Zeuge, die Zeugin",
+  "fa": "شاهد",
+  "it": [
+   [
+    "m",
+    "il testimone",
+    "i testimoni",
+    "un testimone"
+   ],
+   [
+    "f",
+    "la testimone",
+    "le testimoni",
+    "una testimone"
+   ]
+  ],
+  "de_f": [
+   [
+    "m",
+    "der Zeuge",
+    "die Zeugen",
+    "ein Zeuge"
+   ],
+   [
+    "f",
+    "die Zeugin",
+    "die Zeuginnen",
+    "eine Zeugin"
+   ]
+  ],
+  "tip": {
+   "en": "One form for men and women; only the article changes. In a relay race il testimone is the baton.",
+   "de": "Eine Form für Mann und Frau, nur der Artikel ändert sich. Im Staffellauf ist il testimone der Stab."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "La signora Ferri è una [testimone] importante.",
+    "en": "Mrs Ferri is an important witness.",
+    "de": "Frau Ferri ist eine wichtige Zeugin.",
+    "fa": "خانم فری شاهد مهمی است."
+   },
+   {
+    "lv": "A2",
+    "it": "Sono stata [testimone] di nozze di mia sorella.",
+    "en": "I was maid of honour at my sister's wedding.",
+    "de": "Ich war die Trauzeugin meiner Schwester.",
+    "fa": "من شاهد عقد خواهرم بودم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "La polizia cerca un [testimone] che abbia visto l'incidente.",
+    "en": "The police are looking for a witness who saw the accident.",
+    "de": "Die Polizei sucht einen Zeugen, der den Unfall gesehen hat.",
+    "fa": "پلیس دنبال شاهدی است که تصادف را دیده باشد."
+   }
+  ],
+  "fam": [
+   [
+    "testimoniare",
+    "to testify",
+    "aussagen",
+    "شهادت دادن"
+   ],
+   [
+    "la testimonianza",
+    "testimony",
+    "die Aussage",
+    "شهادت"
+   ],
+   [
+    "il testimone di nozze",
+    "best man",
+    "der Trauzeuge",
+    "شاهد عقد"
+   ]
+  ]
+ },
+ {
+  "id": "rinnovare",
+  "lv": "A2",
+  "topic": "Offices and society",
+  "w": "rinnovare",
+  "say": "rin·no·và·re",
+  "pos": "verb",
+  "en": "to renew",
+  "de": "verlängern, erneuern",
+  "fa": "تمدید کردن، نو کردن",
+  "v": {
+   "base": "rinnovare",
+   "aux": "avere",
+   "pp": "rinnovato",
+   "ger": "rinnovando"
+  },
+  "de_v": [
+   [
+    "verlängern",
+    "er verlängert",
+    "er verlängerte",
+    "er hat verlängert",
+    "passport, contract"
+   ],
+   [
+    "erneuern",
+    "er erneuert",
+    "er erneuerte",
+    "er hat erneuert",
+    "to make new"
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "renew",
+    "past": "renewed",
+    "perf": "have renewed",
+    "ing": "renewing",
+    "inf": "renew"
+   },
+   "de": {
+    "pres": "ich verlängere",
+    "past": "ich verlängerte",
+    "perf": "ich habe verlängert",
+    "inf": "verlängern",
+    "sub": "dass ich verlängere",
+    "imp": "verlängere!"
+   },
+   "fa": {
+    "pres": "تمدید می‌کنم",
+    "past": "تمدید کردم",
+    "perf": "تمدید کرده‌ام",
+    "impf": "تمدید می‌کردم",
+    "fut": "تمدید خواهم کرد",
+    "sub": "تمدید کنم",
+    "imp": "تمدید کن!"
+   }
+  },
+  "tip": {
+   "en": "Double n, single v: rinnovare. For renovating a house, say ristrutturare.",
+   "de": "Doppel-n, ein v: rinnovare. Eine Wohnung renovieren heißt ristrutturare."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Devo [rinnovare] il passaporto.",
+    "en": "I have to renew my passport.",
+    "de": "Ich muss meinen Pass verlängern lassen.",
+    "fa": "باید گذرنامه‌ام را تمدید کنم."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "[Hanno rinnovato] il mio contratto per un altro anno.",
+    "en": "They've renewed my contract for another year.",
+    "de": "Mein Vertrag wurde um ein weiteres Jahr verlängert.",
+    "fa": "قراردادم را برای یک سال دیگر تمدید کردند."
+   },
+   {
+    "lv": "A2",
+    "it": "Ogni due anni [rinnovavamo] il permesso di soggiorno.",
+    "en": "Every two years we used to renew our residence permit.",
+    "de": "Alle zwei Jahre haben wir die Aufenthaltserlaubnis verlängert.",
+    "fa": "هر دو سال یک بار اجازهٔ اقامتمان را تمدید می‌کردیم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Nel caso in cui l'abbonamento non [venga rinnovato], la tessera scade a giugno.",
+    "en": "If the subscription isn't renewed, the card expires in June.",
+    "de": "Falls das Abo nicht verlängert wird, läuft die Karte im Juni ab.",
+    "fa": "اگر اشتراک تمدید نشود، کارت در ماه ژوئن باطل می‌شود."
+   }
+  ],
+  "fam": [
+   [
+    "il rinnovo",
+    "renewal",
+    "die Verlängerung",
+    "تمدید"
+   ],
+   [
+    "nuovo",
+    "new",
+    "neu",
+    "نو، جدید"
+   ],
+   [
+    "scadere",
+    "to expire",
+    "ablaufen",
+    "منقضی شدن"
+   ]
+  ]
+ },
+ {
+  "id": "tessera",
+  "lv": "A2",
+  "topic": "Offices and society",
+  "w": "la tessera",
+  "say": "tès·se·ra",
+  "pos": "noun",
+  "en": "card, membership card",
+  "de": "der Ausweis, die Mitgliedskarte",
+  "fa": "کارت (عضویت)",
+  "it": [
+   [
+    "f",
+    "la tessera",
+    "le tessere",
+    "una tessera"
+   ]
+  ],
+  "de_f": [
+   [
+    "m",
+    "der Ausweis",
+    "die Ausweise",
+    "ein Ausweis"
+   ],
+   [
+    "f",
+    "die Mitgliedskarte",
+    "die Mitgliedskarten",
+    "eine Mitgliedskarte"
+   ]
+  ],
+  "tip": {
+   "en": "Club, library and health cards are tessere; bank and ID cards are carte: carta di credito, carta d'identità.",
+   "de": "Vereins-, Bibliotheks- und Gesundheitskarten sind tessere; Bank- und Ausweiskarten sind carte: carta di credito, carta d'identità."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Ecco la mia [tessera] della biblioteca.",
+    "en": "Here is my library card.",
+    "de": "Hier ist mein Bibliotheksausweis.",
+    "fa": "این هم کارت کتابخانهٔ من."
+   },
+   {
+    "lv": "A2",
+    "it": "Ho perso la [tessera] sanitaria e ne ho chiesta un'altra.",
+    "en": "I lost my health card and asked for another one.",
+    "de": "Ich habe meine Gesundheitskarte verloren und eine neue beantragt.",
+    "fa": "کارت سلامتم را گم کردم و یکی دیگر درخواست دادم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Con la [tessera] si entra gratis, a patto che non sia scaduta.",
+    "en": "With the card you get in free, provided it hasn't expired.",
+    "de": "Mit der Karte kommt man gratis hinein, sofern sie nicht abgelaufen ist.",
+    "fa": "با کارت ورود رایگان است، به شرطی که تاریخش نگذشته باشد."
+   }
+  ],
+  "fam": [
+   [
+    "la tessera sanitaria",
+    "health card",
+    "die Gesundheitskarte",
+    "کارت سلامت"
+   ],
+   [
+    "tesserato",
+    "registered (member)",
+    "eingetragen (als Mitglied)",
+    "دارای کارت عضویت"
+   ],
+   [
+    "la carta",
+    "card, paper",
+    "die Karte, das Papier",
+    "کارت، کاغذ"
+   ]
+  ]
+ },
+ {
+  "id": "cittadinanza",
+  "lv": "A2",
+  "topic": "Offices and society",
+  "w": "la cittadinanza",
+  "say": "cit·ta·di·nàn·za",
+  "pos": "noun",
+  "en": "citizenship",
+  "de": "die Staatsbürgerschaft",
+  "fa": "تابعیت، شهروندی",
+  "it": [
+   [
+    "f",
+    "la cittadinanza",
+    "le cittadinanze",
+    "una cittadinanza"
+   ]
+  ],
+  "de_f": [
+   [
+    "f",
+    "die Staatsbürgerschaft",
+    "die Staatsbürgerschaften",
+    "eine Staatsbürgerschaft"
+   ]
+  ],
+  "tip": {
+   "en": "La cittadinanza can also mean all the people of a town: la cittadinanza è invitata.",
+   "de": "La cittadinanza kann auch alle Einwohner einer Stadt meinen: la cittadinanza è invitata."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Mio marito ha la [cittadinanza] italiana.",
+    "en": "My husband has Italian citizenship.",
+    "de": "Mein Mann hat die italienische Staatsbürgerschaft.",
+    "fa": "شوهرم تابعیت ایتالیا را دارد."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Dopo dieci anni in Italia ho chiesto la [cittadinanza].",
+    "en": "After ten years in Italy I applied for citizenship.",
+    "de": "Nach zehn Jahren in Italien habe ich die Staatsbürgerschaft beantragt.",
+    "fa": "بعد از ده سال زندگی در ایتالیا درخواست تابعیت دادم."
+   },
+   {
+    "lv": "B1",
+    "it": "Per ottenere la [cittadinanza] bisogna conoscere l'italiano almeno a livello B1.",
+    "en": "To obtain citizenship you need Italian at level B1 or above.",
+    "de": "Für die Staatsbürgerschaft braucht man Italienisch mindestens auf B1-Niveau.",
+    "fa": "برای گرفتن تابعیت باید ایتالیایی را دست‌کم در سطح B1 بلد بود."
+   }
+  ],
+  "fam": [
+   [
+    "il cittadino",
+    "citizen",
+    "der Bürger",
+    "شهروند"
+   ],
+   [
+    "la città",
+    "city",
+    "die Stadt",
+    "شهر"
+   ],
+   [
+    "la doppia cittadinanza",
+    "dual citizenship",
+    "die doppelte Staatsbürgerschaft",
+    "تابعیت دوگانه"
+   ]
+  ]
+ },
+ {
+  "id": "urgente",
+  "lv": "A2",
+  "topic": "Offices and society",
+  "w": "urgente",
+  "say": "ur·gèn·te",
+  "pos": "adjective",
+  "en": "urgent",
+  "de": "dringend, eilig",
+  "fa": "فوری",
+  "adj": [
+   [
+    "mf",
+    "urgente",
+    "urgenti"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein dringender Anruf"
+   ],
+   [
+    "f",
+    "eine dringende Nachricht"
+   ],
+   [
+    "n",
+    "ein dringendes Problem"
+   ]
+  ],
+  "de_comp": "dringend, dringender, am dringendsten",
+  "tip": {
+   "en": "Urgente is only an adjective. “I urgently need” is ho urgente bisogno di.",
+   "de": "„Dringend brauchen“ heißt avere urgente bisogno di: ho urgente bisogno di aiuto."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "È una telefonata [urgente].",
+    "en": "It's an urgent phone call.",
+    "de": "Es ist ein dringender Anruf.",
+    "fa": "این یک تماس فوری است."
+   },
+   {
+    "lv": "A2",
+    "it": "Non ho risposto perché avevo due lavori [urgenti].",
+    "en": "I didn't answer because I had two urgent jobs.",
+    "de": "Ich habe nicht geantwortet, weil ich zwei dringende Arbeiten hatte.",
+    "fa": "جواب ندادم، چون دو کار فوری داشتم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Se non fosse [urgente], non ti chiamerei di domenica.",
+    "en": "If it weren't urgent, I wouldn't call you on a Sunday.",
+    "de": "Wenn es nicht dringend wäre, würde ich dich nicht am Sonntag anrufen.",
+    "fa": "اگر فوری نبود، یکشنبه به تو زنگ نمی‌زدم."
+   }
+  ],
+  "fam": [
+   [
+    "l'urgenza",
+    "urgency",
+    "die Dringlichkeit",
+    "فوریت"
+   ],
+   [
+    "urgentemente",
+    "urgently",
+    "dringend",
+    "فوراً"
+   ],
+   [
+    "d'urgenza",
+    "as an emergency",
+    "notfallmäßig",
+    "اورژانسی"
+   ]
+  ]
+ },
+ {
+  "id": "obbligatorio",
+  "lv": "A2",
+  "topic": "Offices and society",
+  "w": "obbligatorio",
+  "w2": "obbligatoria",
+  "say": "ob·bli·ga·tò·rio",
+  "pos": "adjective",
+  "en": "compulsory, mandatory",
+  "de": "obligatorisch, verpflichtend",
+  "fa": "اجباری",
+  "adj": [
+   [
+    "m",
+    "obbligatorio",
+    "obbligatori"
+   ],
+   [
+    "f",
+    "obbligatoria",
+    "obbligatorie"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein obligatorischer Kurs"
+   ],
+   [
+    "f",
+    "eine obligatorische Prüfung"
+   ],
+   [
+    "n",
+    "ein obligatorisches Praktikum"
+   ]
+  ],
+  "de_comp": "",
+  "tip": {
+   "en": "Double b, unlike English and German: obbligatorio. The opposite is facoltativo.",
+   "de": "Doppel-b, anders als im Deutschen: obbligatorio. Das Gegenteil ist facoltativo."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "In moto il casco è [obbligatorio].",
+    "en": "On a motorbike a helmet is compulsory.",
+    "de": "Auf dem Motorrad ist ein Helm Pflicht.",
+    "fa": "هنگام موتورسواری کلاه ایمنی اجباری است."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Quando andavo a scuola io, il francese era [obbligatorio].",
+    "en": "When I was at school, French was compulsory.",
+    "de": "Als ich zur Schule ging, war Französisch Pflicht.",
+    "fa": "وقتی من مدرسه می‌رفتم، زبان فرانسوی اجباری بود."
+   },
+   {
+    "lv": "B1",
+    "it": "La prenotazione non è [obbligatoria], ma è meglio che tu chiami.",
+    "en": "Booking isn't compulsory, but you'd better call.",
+    "de": "Eine Reservierung ist nicht nötig, aber ruf besser an.",
+    "fa": "رزرو اجباری نیست، ولی بهتر است زنگ بزنی."
+   }
+  ],
+  "fam": [
+   [
+    "l'obbligo",
+    "obligation",
+    "die Pflicht",
+    "اجبار، الزام"
+   ],
+   [
+    "obbligare",
+    "to force",
+    "zwingen",
+    "مجبور کردن"
+   ],
+   [
+    "facoltativo",
+    "optional",
+    "freiwillig",
+    "اختیاری"
+   ]
+  ]
+ },
+ {
+  "id": "necessario",
+  "lv": "A2",
+  "topic": "Offices and society",
+  "w": "necessario",
+  "w2": "necessaria",
+  "say": "ne·ces·sà·rio",
+  "pos": "adjective",
+  "en": "necessary",
+  "de": "nötig, notwendig",
+  "fa": "لازم، ضروری",
+  "adj": [
+   [
+    "m",
+    "necessario",
+    "necessari"
+   ],
+   [
+    "f",
+    "necessaria",
+    "necessarie"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein notwendiger Schritt"
+   ],
+   [
+    "f",
+    "eine notwendige Reparatur"
+   ],
+   [
+    "n",
+    "ein notwendiges Dokument"
+   ]
+  ],
+  "de_comp": "notwendig, notwendiger, am notwendigsten",
+  "tip": {
+   "en": "È necessario plus infinitive in general, è necessario che plus subjunctive for a certain person.",
+   "de": "È necessario mit Infinitiv allgemein, è necessario che mit Konjunktiv für eine bestimmte Person."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Non è [necessario] pagare subito.",
+    "en": "It isn't necessary to pay right away.",
+    "de": "Man muss nicht sofort bezahlen.",
+    "fa": "لازم نیست فوراً پرداخت کنید."
+   },
+   {
+    "lv": "A2",
+    "it": "Abbiamo comprato solo le cose [necessarie] per il viaggio.",
+    "en": "We only bought the things we needed for the trip.",
+    "de": "Wir haben nur das Nötige für die Reise gekauft.",
+    "fa": "فقط چیزهای لازم برای سفر را خریدیم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "È [necessario] che tutti arrivino con un documento valido.",
+    "en": "Everyone must arrive with a valid ID.",
+    "de": "Es ist notwendig, dass alle einen gültigen Ausweis mitbringen.",
+    "fa": "لازم است همه با مدرک شناسایی معتبر بیایند."
+   }
+  ],
+  "fam": [
+   [
+    "la necessità",
+    "need, necessity",
+    "die Notwendigkeit",
+    "ضرورت، نیاز"
+   ],
+   [
+    "necessariamente",
+    "necessarily",
+    "unbedingt",
+    "لزوماً"
+   ],
+   [
+    "il necessario",
+    "what is needed",
+    "das Nötige",
+    "چیزهای لازم"
+   ]
+  ]
+ },
+ {
+  "id": "permesso",
+  "lv": "A2",
+  "topic": "Offices and society",
+  "w": "il permesso",
+  "say": "per·més·so",
+  "pos": "noun",
+  "en": "permission, permit, leave",
+  "de": "die Erlaubnis, die Genehmigung",
+  "fa": "اجازه، مجوز",
+  "it": [
+   [
+    "m",
+    "il permesso",
+    "i permessi",
+    "un permesso"
+   ]
+  ],
+  "de_f": [
+   [
+    "f",
+    "die Erlaubnis",
+    "die Erlaubnisse",
+    "eine Erlaubnis"
+   ],
+   [
+    "f",
+    "die Genehmigung",
+    "die Genehmigungen",
+    "eine Genehmigung"
+   ]
+  ],
+  "tip": {
+   "en": "Say Permesso! when entering someone's home or squeezing past people on the bus.",
+   "de": "Permesso! sagt man, wenn man eine Wohnung betritt oder im Bus an anderen vorbei möchte."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Hai il [permesso] dei tuoi genitori?",
+    "en": "Do you have your parents' permission?",
+    "de": "Hast du die Erlaubnis deiner Eltern?",
+    "fa": "اجازهٔ پدر و مادرت را داری؟"
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Ieri ho preso un [permesso] e sono uscito prima dal lavoro.",
+    "en": "Yesterday I took some time off and left work early.",
+    "de": "Gestern habe ich mir freigenommen und bin früher gegangen.",
+    "fa": "دیروز مرخصی ساعتی گرفتم و زودتر از کار بیرون آمدم."
+   },
+   {
+    "lv": "B1",
+    "it": "Senza il [permesso] del Comune non si può costruire niente.",
+    "en": "Without the council's permission you can't build anything.",
+    "de": "Ohne Genehmigung der Gemeinde darf man nichts bauen.",
+    "fa": "بدون مجوز شهرداری نمی‌شود چیزی ساخت."
+   }
+  ],
+  "fam": [
+   [
+    "permettere",
+    "to allow",
+    "erlauben",
+    "اجازه دادن"
+   ],
+   [
+    "il permesso di soggiorno",
+    "residence permit",
+    "die Aufenthaltserlaubnis",
+    "اجازهٔ اقامت"
+   ],
+   [
+    "chiedere il permesso",
+    "to ask permission",
+    "um Erlaubnis bitten",
+    "اجازه گرفتن"
+   ]
+  ]
+ },
+ {
+  "id": "diritto",
+  "lv": "B1",
+  "topic": "Offices and society",
+  "w": "il diritto",
+  "say": "di·rìt·to",
+  "pos": "noun",
+  "en": "right, law (subject)",
+  "de": "das Recht, die Rechtswissenschaft",
+  "fa": "حق، حقوق",
+  "it": [
+   [
+    "m",
+    "il diritto",
+    "i diritti",
+    "un diritto"
+   ]
+  ],
+  "de_f": [
+   [
+    "n",
+    "das Recht",
+    "die Rechte",
+    "ein Recht"
+   ],
+   [
+    "f",
+    "die Rechtswissenschaft",
+    "die Rechtswissenschaften",
+    ""
+   ]
+  ],
+  "tip": {
+   "en": "As an adverb diritto or dritto means straight on: vada sempre dritto. To be right is avere ragione.",
+   "de": "Als Adverb heißt diritto oder dritto geradeaus: vada sempre dritto. Recht haben heißt avere ragione."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Tutti i bambini hanno [diritto] alla scuola.",
+    "en": "All children have the right to go to school.",
+    "de": "Alle Kinder haben ein Recht auf Schule.",
+    "fa": "همهٔ بچه‌ها حق دارند به مدرسه بروند."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Mia figlia ha studiato [diritto] a Pavia.",
+    "en": "My daughter studied law in Pavia.",
+    "de": "Meine Tochter hat in Pavia Jura studiert.",
+    "fa": "دخترم در پاویا حقوق خواند."
+   },
+   {
+    "lv": "B1",
+    "it": "Dopo un anno di lavoro avresti [diritto] a quattro settimane di ferie.",
+    "en": "After a year of work you would be entitled to four weeks' holiday.",
+    "de": "Nach einem Jahr Arbeit hättest du Anspruch auf vier Wochen Urlaub.",
+    "fa": "بعد از یک سال کار، حق چهار هفته مرخصی داری."
+   }
+  ],
+  "fam": [
+   [
+    "i diritti umani",
+    "human rights",
+    "die Menschenrechte",
+    "حقوق بشر"
+   ],
+   [
+    "avere diritto a",
+    "to be entitled to",
+    "Anspruch haben auf",
+    "حق چیزی را داشتن"
+   ],
+   [
+    "il dovere",
+    "duty",
+    "die Pflicht",
+    "وظیفه"
+   ]
+  ]
+ },
+ {
+  "id": "societa",
+  "lv": "B1",
+  "topic": "Offices and society",
+  "w": "la società",
+  "say": "so·cie·tà",
+  "pos": "noun",
+  "en": "society, company",
+  "de": "die Gesellschaft",
+  "fa": "جامعه، شرکت",
+  "it": [
+   [
+    "f",
+    "la società",
+    "le società",
+    "una società"
+   ]
+  ],
+  "de_f": [
+   [
+    "f",
+    "die Gesellschaft",
+    "die Gesellschaften",
+    "eine Gesellschaft"
+   ]
+  ],
+  "tip": {
+   "en": "Two meanings, like German Gesellschaft: society and company. It never changes in the plural: le società.",
+   "de": "Zwei Bedeutungen wie bei Gesellschaft: soziale Gemeinschaft und Firma. Im Plural unverändert: le società."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Lavoro per una [società] di trasporti.",
+    "en": "I work for a transport company.",
+    "de": "Ich arbeite für ein Transportunternehmen.",
+    "fa": "در یک شرکت حمل‌ونقل کار می‌کنم."
+   },
+   {
+    "lv": "A2",
+    "it": "Cento anni fa la [società] italiana era molto diversa.",
+    "en": "A hundred years ago Italian society was very different.",
+    "de": "Vor hundert Jahren war die italienische Gesellschaft ganz anders.",
+    "fa": "صد سال پیش جامعهٔ ایتالیا خیلی فرق داشت."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Viviamo in una [società] in cui tutti hanno sempre fretta.",
+    "en": "We live in a society where everyone is always in a hurry.",
+    "de": "Wir leben in einer Gesellschaft, in der es alle immer eilig haben.",
+    "fa": "در جامعه‌ای زندگی می‌کنیم که همه همیشه عجله دارند."
+   }
+  ],
+  "fam": [
+   [
+    "sociale",
+    "social",
+    "sozial, gesellschaftlich",
+    "اجتماعی"
+   ],
+   [
+    "il socio",
+    "partner, member",
+    "der Partner, das Mitglied",
+    "شریک، عضو"
+   ],
+   [
+    "l'azienda",
+    "company, firm",
+    "die Firma",
+    "شرکت"
+   ]
+  ]
+ },
+ {
+  "id": "democrazia",
+  "lv": "B1",
+  "topic": "Offices and society",
+  "w": "la democrazia",
+  "say": "de·mo·cra·zì·a",
+  "pos": "noun",
+  "en": "democracy",
+  "de": "die Demokratie",
+  "fa": "دموکراسی",
+  "it": [
+   [
+    "f",
+    "la democrazia",
+    "le democrazie",
+    "una democrazia"
+   ]
+  ],
+  "de_f": [
+   [
+    "f",
+    "die Demokratie",
+    "die Demokratien",
+    "eine Demokratie"
+   ]
+  ],
+  "tip": {
+   "en": "Stress the last i: democrazìa, like farmacìa and polizìa.",
+   "de": "Betont wird das letzte i: democrazìa, wie farmacìa und polizìa."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "L'Italia è una [democrazia].",
+    "en": "Italy is a democracy.",
+    "de": "Italien ist eine Demokratie.",
+    "fa": "ایتالیا یک دموکراسی است."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "A scuola abbiamo parlato della nascita della [democrazia] ad Atene.",
+    "en": "At school we talked about the birth of democracy in Athens.",
+    "de": "In der Schule haben wir über die Entstehung der Demokratie in Athen gesprochen.",
+    "fa": "در مدرسه دربارهٔ پیدایش دموکراسی در آتن حرف زدیم."
+   },
+   {
+    "lv": "B1",
+    "it": "Senza una stampa libera la [democrazia] non potrebbe funzionare.",
+    "en": "Without a free press, democracy could not work.",
+    "de": "Ohne freie Presse könnte die Demokratie nicht funktionieren.",
+    "fa": "بدون مطبوعات آزاد، دموکراسی نمی‌تواند کار کند."
+   }
+  ],
+  "fam": [
+   [
+    "democratico",
+    "democratic",
+    "demokratisch",
+    "دموکراتیک"
+   ],
+   [
+    "la dittatura",
+    "dictatorship",
+    "die Diktatur",
+    "دیکتاتوری"
+   ],
+   [
+    "votare",
+    "to vote",
+    "wählen",
+    "رأی دادن"
+   ]
+  ]
+ },
+ {
+  "id": "costituzione",
+  "lv": "B1",
+  "topic": "Offices and society",
+  "w": "la costituzione",
+  "say": "co·sti·tu·zió·ne",
+  "pos": "noun",
+  "en": "constitution",
+  "de": "die Verfassung",
+  "fa": "قانون اساسی",
+  "it": [
+   [
+    "f",
+    "la costituzione",
+    "le costituzioni",
+    "una costituzione"
+   ]
+  ],
+  "de_f": [
+   [
+    "f",
+    "die Verfassung",
+    "die Verfassungen",
+    "eine Verfassung"
+   ]
+  ],
+  "tip": {
+   "en": "No n before st: costituzione. With a capital letter it is the constitution of a country.",
+   "de": "Kein n vor st: costituzione. Großgeschrieben ist die Verfassung eines Landes gemeint."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "La [Costituzione] italiana è del 1948.",
+    "en": "The Italian constitution dates from 1948.",
+    "de": "Die italienische Verfassung ist von 1948.",
+    "fa": "قانون اساسی ایتالیا مربوط به سال ۱۹۴۸ است."
+   },
+   {
+    "lv": "A2",
+    "it": "A diciotto anni ho ricevuto una copia della [Costituzione].",
+    "en": "When I turned eighteen I received a copy of the constitution.",
+    "de": "Mit achtzehn habe ich ein Exemplar der Verfassung bekommen.",
+    "fa": "در هجده‌سالگی یک نسخه از قانون اساسی گرفتم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "La [Costituzione] stabilisce che tutti i cittadini siano uguali davanti alla legge.",
+    "en": "The constitution establishes that all citizens are equal before the law.",
+    "de": "Die Verfassung legt fest, dass alle Bürger vor dem Gesetz gleich sind.",
+    "fa": "قانون اساسی مقرر می‌کند که همهٔ شهروندان در برابر قانون برابرند."
+   }
+  ],
+  "fam": [
+   [
+    "costituzionale",
+    "constitutional",
+    "verfassungsmäßig, Verfassungs-",
+    "مربوط به قانون اساسی"
+   ],
+   [
+    "costituire",
+    "to form, to constitute",
+    "bilden",
+    "تشکیل دادن"
+   ],
+   [
+    "l'articolo",
+    "article",
+    "der Artikel",
+    "ماده، اصل"
+   ]
+  ]
+ },
+ {
+  "id": "parlamento",
+  "lv": "B1",
+  "topic": "Offices and society",
+  "w": "il parlamento",
+  "say": "par·la·mén·to",
+  "pos": "noun",
+  "en": "parliament",
+  "de": "das Parlament",
+  "fa": "مجلس، پارلمان",
+  "it": [
+   [
+    "m",
+    "il parlamento",
+    "i parlamenti",
+    "un parlamento"
+   ]
+  ],
+  "de_f": [
+   [
+    "n",
+    "das Parlament",
+    "die Parlamente",
+    "ein Parlament"
+   ]
+  ],
+  "tip": {
+   "en": "The Italian parliament has two chambers, la Camera and il Senato. The word comes from parlare.",
+   "de": "Das italienische Parlament hat zwei Kammern, la Camera und il Senato. Das Wort kommt von parlare."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Il [Parlamento] fa le leggi.",
+    "en": "Parliament makes the laws.",
+    "de": "Das Parlament macht die Gesetze.",
+    "fa": "مجلس قانون وضع می‌کند."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Durante la gita a Roma abbiamo visitato il [Parlamento].",
+    "en": "On our trip to Rome we visited the parliament.",
+    "de": "Bei der Fahrt nach Rom haben wir das Parlament besucht.",
+    "fa": "در سفر به رم از پارلمان دیدن کردیم."
+   },
+   {
+    "lv": "B1",
+    "it": "Si spera che il [Parlamento] approvi la legge prima dell'estate.",
+    "en": "It is hoped that Parliament will pass the law before the summer.",
+    "de": "Man hofft, dass das Parlament das Gesetz vor dem Sommer verabschiedet.",
+    "fa": "امید می‌رود که مجلس قانون را قبل از تابستان تصویب کند."
+   }
+  ],
+  "fam": [
+   [
+    "il parlamentare",
+    "member of parliament",
+    "der Abgeordnete",
+    "نمایندهٔ مجلس"
+   ],
+   [
+    "la Camera dei deputati",
+    "Chamber of Deputies",
+    "die Abgeordnetenkammer",
+    "مجلس نمایندگان"
+   ],
+   [
+    "il Senato",
+    "Senate",
+    "der Senat",
+    "مجلس سنا"
+   ]
+  ]
+ },
+ {
+  "id": "ministro",
+  "lv": "B1",
+  "topic": "Offices and society",
+  "w": "il ministro",
+  "w2": "la ministra",
+  "say": "mi·nì·stro",
+  "pos": "noun",
+  "en": "minister",
+  "de": "der Minister, die Ministerin",
+  "fa": "وزیر",
+  "it": [
+   [
+    "m",
+    "il ministro",
+    "i ministri",
+    "un ministro"
+   ],
+   [
+    "f",
+    "la ministra",
+    "le ministre",
+    "una ministra"
+   ]
+  ],
+  "de_f": [
+   [
+    "m",
+    "der Minister",
+    "die Minister",
+    "ein Minister"
+   ],
+   [
+    "f",
+    "die Ministerin",
+    "die Ministerinnen",
+    "eine Ministerin"
+   ]
+  ],
+  "tip": {
+   "en": "La ministra is now the usual form for a woman in office. The ministry is il ministero.",
+   "de": "La ministra ist heute die übliche Form für eine Frau im Amt. Das Ministerium heißt il ministero."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "La [ministra] visita l'ospedale oggi.",
+    "en": "The minister is visiting the hospital today.",
+    "de": "Die Ministerin besucht heute das Krankenhaus.",
+    "fa": "خانم وزیر امروز از بیمارستان بازدید می‌کند."
+   },
+   {
+    "lv": "A2",
+    "it": "Il [ministro] dell'istruzione ha risposto alle domande degli studenti.",
+    "en": "The education minister answered the students' questions.",
+    "de": "Der Bildungsminister hat die Fragen der Schüler beantwortet.",
+    "fa": "وزیر آموزش به سؤال‌های دانش‌آموزان جواب داد."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Sebbene i [ministri] abbiano discusso a lungo, non hanno trovato un accordo.",
+    "en": "Although the ministers talked at length, they didn't reach an agreement.",
+    "de": "Obwohl die Minister lange diskutiert haben, haben sie keine Einigung gefunden.",
+    "fa": "با اینکه وزیران مدت زیادی بحث کردند، به توافق نرسیدند."
+   }
+  ],
+  "fam": [
+   [
+    "il ministero",
+    "ministry",
+    "das Ministerium",
+    "وزارتخانه"
+   ],
+   [
+    "il governo",
+    "government",
+    "die Regierung",
+    "دولت"
+   ],
+   [
+    "il primo ministro",
+    "prime minister",
+    "der Premierminister",
+    "نخست‌وزیر"
+   ]
+  ]
+ },
+ {
+  "id": "partito",
+  "lv": "B1",
+  "topic": "Offices and society",
+  "w": "il partito",
+  "say": "par·tì·to",
+  "pos": "noun",
+  "en": "(political) party",
+  "de": "die Partei",
+  "fa": "حزب",
+  "it": [
+   [
+    "m",
+    "il partito",
+    "i partiti",
+    "un partito"
+   ]
+  ],
+  "de_f": [
+   [
+    "f",
+    "die Partei",
+    "die Parteien",
+    "eine Partei"
+   ]
+  ],
+  "tip": {
+   "en": "A birthday party is la festa, and a match is la partita. Partito is also the participle of partire: sono partito.",
+   "de": "Eine Party ist la festa, ein Spiel la partita. Partito ist auch das Partizip von partire: sono partito."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "In Italia ci sono molti [partiti].",
+    "en": "In Italy there are many parties.",
+    "de": "In Italien gibt es viele Parteien.",
+    "fa": "در ایتالیا حزب‌های زیادی هست."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "I due [partiti] hanno formato un nuovo governo.",
+    "en": "The two parties formed a new government.",
+    "de": "Die beiden Parteien haben eine neue Regierung gebildet.",
+    "fa": "آن دو حزب دولت جدیدی تشکیل دادند."
+   },
+   {
+    "lv": "B1",
+    "it": "Ha lasciato il [partito] perché non ne condivideva più le idee.",
+    "en": "She left the party because she no longer shared its ideas.",
+    "de": "Sie hat die Partei verlassen, weil sie deren Ideen nicht mehr teilte.",
+    "fa": "حزب را ترک کرد، چون دیگر با عقایدش موافق نبود."
+   }
+  ],
+  "fam": [
+   [
+    "politico",
+    "political",
+    "politisch",
+    "سیاسی"
+   ],
+   [
+    "la partita",
+    "match, game",
+    "das Spiel",
+    "مسابقه، بازی"
+   ],
+   [
+    "prendere partito",
+    "to take sides",
+    "Partei ergreifen",
+    "طرف کسی را گرفتن"
+   ]
+  ]
+ },
+ {
+  "id": "manifestazione",
+  "lv": "B1",
+  "topic": "Offices and society",
+  "w": "la manifestazione",
+  "say": "ma·ni·fe·sta·zió·ne",
+  "pos": "noun",
+  "en": "demonstration, event",
+  "de": "die Demonstration, die Veranstaltung",
+  "fa": "تظاهرات، مراسم",
+  "it": [
+   [
+    "f",
+    "la manifestazione",
+    "le manifestazioni",
+    "una manifestazione"
+   ]
+  ],
+  "de_f": [
+   [
+    "f",
+    "die Demonstration",
+    "die Demonstrationen",
+    "eine Demonstration"
+   ],
+   [
+    "f",
+    "die Veranstaltung",
+    "die Veranstaltungen",
+    "eine Veranstaltung"
+   ]
+  ],
+  "tip": {
+   "en": "It can be a protest, but also any public event: una manifestazione culturale.",
+   "de": "Es kann eine Demo sein, aber auch jede öffentliche Veranstaltung: una manifestazione culturale."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Oggi c'è una [manifestazione] in centro.",
+    "en": "There's a demonstration in the city centre today.",
+    "de": "Heute gibt es eine Demonstration in der Innenstadt.",
+    "fa": "امروز در مرکز شهر تظاهرات است."
+   },
+   {
+    "lv": "A2",
+    "it": "Alla [manifestazione] per il clima c'erano migliaia di studenti.",
+    "en": "There were thousands of students at the climate demonstration.",
+    "de": "Bei der Klimademo waren Tausende von Schülern.",
+    "fa": "در تظاهرات برای اقلیم هزاران دانش‌آموز حضور داشتند."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "A causa della [manifestazione] gli autobus potrebbero subire ritardi.",
+    "en": "Because of the demonstration, buses may be delayed.",
+    "de": "Wegen der Demonstration kann es bei den Bussen zu Verspätungen kommen.",
+    "fa": "ممکن است به‌خاطر تظاهرات اتوبوس‌ها تأخیر داشته باشند."
+   }
+  ],
+  "fam": [
+   [
+    "manifestare",
+    "to demonstrate, to show",
+    "demonstrieren, zeigen",
+    "تظاهرات کردن، نشان دادن"
+   ],
+   [
+    "il corteo",
+    "march, procession",
+    "der Demonstrationszug",
+    "راهپیمایی"
+   ],
+   [
+    "la manifestazione sportiva",
+    "sporting event",
+    "die Sportveranstaltung",
+    "رویداد ورزشی"
+   ]
+  ]
+ },
+ {
+  "id": "manifestare",
+  "lv": "B1",
+  "topic": "Offices and society",
+  "w": "manifestare",
+  "say": "ma·ni·fe·stà·re",
+  "pos": "verb",
+  "en": "to demonstrate, to show",
+  "de": "demonstrieren, zeigen",
+  "fa": "تظاهرات کردن، نشان دادن",
+  "v": {
+   "base": "manifestare",
+   "aux": "avere",
+   "pp": "manifestato",
+   "ger": "manifestando"
+  },
+  "de_v": [
+   [
+    "demonstrieren",
+    "er demonstriert",
+    "er demonstrierte",
+    "er hat demonstriert",
+    "für/gegen + accusative"
+   ],
+   [
+    "zeigen",
+    "er zeigt",
+    "er zeigte",
+    "er hat gezeigt",
+    "feelings"
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "demonstrate",
+    "past": "demonstrated",
+    "perf": "have demonstrated",
+    "ing": "demonstrating",
+    "inf": "demonstrate"
+   },
+   "de": {
+    "pres": "ich demonstriere",
+    "past": "ich demonstrierte",
+    "perf": "ich habe demonstriert",
+    "inf": "demonstrieren",
+    "sub": "dass ich demonstriere",
+    "imp": "demonstriere!"
+   },
+   "fa": {
+    "pres": "تظاهرات می‌کنم",
+    "past": "تظاهرات کردم",
+    "perf": "تظاهرات کرده‌ام",
+    "impf": "تظاهرات می‌کردم",
+    "fut": "تظاهرات خواهم کرد",
+    "sub": "تظاهرات کنم",
+    "imp": "تظاهرات کن!"
+   }
+  },
+  "tip": {
+   "en": "Manifestare per is in favour, manifestare contro is against. Showing feelings is the more formal use.",
+   "de": "Manifestare per heißt dafür, manifestare contro dagegen. Gefühle zeigen ist der gehobenere Gebrauch."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Gli studenti [manifestano] davanti alla scuola.",
+    "en": "The students are demonstrating in front of the school.",
+    "de": "Die Schüler demonstrieren vor der Schule.",
+    "fa": "دانش‌آموزان جلوی مدرسه تظاهرات می‌کنند."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Sabato [abbiamo manifestato] contro la chiusura della biblioteca.",
+    "en": "On Saturday we demonstrated against the closure of the library.",
+    "de": "Am Samstag haben wir gegen die Schließung der Bibliothek demonstriert.",
+    "fa": "شنبه در اعتراض به بسته شدن کتابخانه تظاهرات کردیم."
+   },
+   {
+    "lv": "A2",
+    "it": "Negli anni Settanta i miei genitori [manifestavano] spesso.",
+    "en": "In the seventies my parents often went on demonstrations.",
+    "de": "In den Siebzigern haben meine Eltern oft demonstriert.",
+    "fa": "در دههٔ هفتاد پدر و مادرم زیاد به تظاهرات می‌رفتند."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "È un uomo che fatica a [manifestare] i propri sentimenti.",
+    "en": "He's a man who struggles to show his feelings.",
+    "de": "Er ist ein Mann, dem es schwerfällt, seine Gefühle zu zeigen.",
+    "fa": "او مردی است که به‌سختی احساساتش را نشان می‌دهد."
+   }
+  ],
+  "fam": [
+   [
+    "la manifestazione",
+    "demonstration, event",
+    "die Demonstration",
+    "تظاهرات"
+   ],
+   [
+    "il manifestante",
+    "demonstrator",
+    "der Demonstrant",
+    "تظاهرکننده"
+   ],
+   [
+    "il manifesto",
+    "poster",
+    "das Plakat",
+    "پوستر"
+   ]
+  ]
+ },
+ {
+  "id": "protesta",
+  "lv": "B1",
+  "topic": "Offices and society",
+  "w": "la protesta",
+  "say": "pro·tè·sta",
+  "pos": "noun",
+  "en": "protest",
+  "de": "der Protest",
+  "fa": "اعتراض",
+  "it": [
+   [
+    "f",
+    "la protesta",
+    "le proteste",
+    "una protesta"
+   ]
+  ],
+  "de_f": [
+   [
+    "m",
+    "der Protest",
+    "die Proteste",
+    "ein Protest"
+   ]
+  ],
+  "tip": {
+   "en": "Feminine in Italian, masculine in German: la protesta, der Protest.",
+   "de": "Im Italienischen weiblich: la protesta, der Protest."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "La [protesta] comincia a mezzogiorno.",
+    "en": "The protest starts at noon.",
+    "de": "Der Protest beginnt um zwölf Uhr mittags.",
+    "fa": "اعتراض ظهر شروع می‌شود."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Dopo le [proteste] dei clienti il negozio ha cambiato gli orari.",
+    "en": "After the customers' protests the shop changed its opening hours.",
+    "de": "Nach den Protesten der Kunden hat das Geschäft die Öffnungszeiten geändert.",
+    "fa": "بعد از اعتراض مشتری‌ها، مغازه ساعت کارش را عوض کرد."
+   },
+   {
+    "lv": "B1",
+    "it": "In segno di [protesta], i lavoratori sono rimasti fuori dai cancelli.",
+    "en": "As a sign of protest, the workers stayed outside the gates.",
+    "de": "Aus Protest sind die Arbeiter vor den Toren geblieben.",
+    "fa": "کارگران به نشانهٔ اعتراض بیرون دروازه‌ها ماندند."
+   }
+  ],
+  "fam": [
+   [
+    "protestare",
+    "to protest",
+    "protestieren",
+    "اعتراض کردن"
+   ],
+   [
+    "lo sciopero",
+    "strike",
+    "der Streik",
+    "اعتصاب"
+   ],
+   [
+    "la lamentela",
+    "complaint",
+    "die Beschwerde",
+    "گله، شکایت"
+   ]
+  ]
+ },
+ {
+  "id": "protestare",
+  "lv": "B1",
+  "topic": "Offices and society",
+  "w": "protestare",
+  "say": "pro·te·stà·re",
+  "pos": "verb",
+  "en": "to protest",
+  "de": "protestieren",
+  "fa": "اعتراض کردن",
+  "v": {
+   "base": "protestare",
+   "aux": "avere",
+   "pp": "protestato",
+   "ger": "protestando"
+  },
+  "de_v": [
+   [
+    "protestieren",
+    "er protestiert",
+    "er protestierte",
+    "er hat protestiert",
+    "gegen + accusative"
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "protest",
+    "past": "protested",
+    "perf": "have protested",
+    "ing": "protesting",
+    "inf": "protest"
+   },
+   "de": {
+    "pres": "ich protestiere",
+    "past": "ich protestierte",
+    "perf": "ich habe protestiert",
+    "inf": "protestieren",
+    "sub": "dass ich protestiere",
+    "imp": "protestiere!"
+   },
+   "fa": {
+    "pres": "اعتراض می‌کنم",
+    "past": "اعتراض کردم",
+    "perf": "اعتراض کرده‌ام",
+    "impf": "اعتراض می‌کردم",
+    "fut": "اعتراض خواهم کرد",
+    "sub": "اعتراض کنم",
+    "imp": "اعتراض کن!"
+   }
+  },
+  "tip": {
+   "en": "Protestare contro someone or something, protestare per a reason: protestano per i prezzi.",
+   "de": "Protestare contro jemanden oder etwas, protestare per einen Grund: protestano per i prezzi."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "I bambini [protestano]: vogliono il gelato!",
+    "en": "The children are protesting: they want ice cream!",
+    "de": "Die Kinder protestieren: Sie wollen Eis!",
+    "fa": "بچه‌ها اعتراض می‌کنند: بستنی می‌خواهند!"
+   },
+   {
+    "lv": "A2",
+    "it": "I passeggeri [hanno protestato] per il lungo ritardo.",
+    "en": "The passengers protested about the long delay.",
+    "de": "Die Fahrgäste haben gegen die lange Verspätung protestiert.",
+    "fa": "مسافران به تأخیر طولانی اعتراض کردند."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Quando mia madre spegneva la TV, noi [protestavamo] sempre.",
+    "en": "When my mother turned off the TV, we always protested.",
+    "de": "Wenn meine Mutter den Fernseher ausschaltete, protestierten wir immer.",
+    "fa": "وقتی مادرم تلویزیون را خاموش می‌کرد، همیشه اعتراض می‌کردیم."
+   },
+   {
+    "lv": "B1",
+    "it": "Invece di [protestare] e basta, dovreste proporre una soluzione.",
+    "en": "Instead of just protesting, you should suggest a solution.",
+    "de": "Statt nur zu protestieren, solltet ihr eine Lösung vorschlagen.",
+    "fa": "به جای اینکه فقط اعتراض کنید، باید راه‌حلی پیشنهاد بدهید."
+   }
+  ],
+  "fam": [
+   [
+    "la protesta",
+    "protest",
+    "der Protest",
+    "اعتراض"
+   ],
+   [
+    "lamentarsi",
+    "to complain",
+    "sich beschweren",
+    "گله کردن"
+   ],
+   [
+    "scioperare",
+    "to strike",
+    "streiken",
+    "اعتصاب کردن"
+   ]
+  ]
+ },
+ {
+  "id": "immigrazione",
+  "lv": "B1",
+  "topic": "Offices and society",
+  "w": "l'immigrazione",
+  "say": "im·mi·gra·zió·ne",
+  "pos": "noun",
+  "en": "immigration",
+  "de": "die Einwanderung",
+  "fa": "مهاجرت (به کشوری)",
+  "it": [
+   [
+    "f",
+    "l'immigrazione",
+    "le immigrazioni",
+    "un'immigrazione"
+   ]
+  ],
+  "de_f": [
+   [
+    "f",
+    "die Einwanderung",
+    "die Einwanderungen",
+    "eine Einwanderung"
+   ]
+  ],
+  "tip": {
+   "en": "Immigrazione is coming in (in-), emigrazione is going out (e-). Mind the double m only in the first one.",
+   "de": "Immigrazione ist Einwanderung (in-), emigrazione Auswanderung (e-). Nur das erste Wort hat Doppel-m."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Leggo un libro sull'[immigrazione] in Italia.",
+    "en": "I'm reading a book about immigration to Italy.",
+    "de": "Ich lese ein Buch über die Einwanderung nach Italien.",
+    "fa": "کتابی دربارهٔ مهاجرت به ایتالیا می‌خوانم."
+   },
+   {
+    "lv": "A2",
+    "it": "L'[immigrazione] è cresciuta molto negli anni Novanta.",
+    "en": "Immigration grew a lot in the nineties.",
+    "de": "Die Einwanderung hat in den Neunzigern stark zugenommen.",
+    "fa": "مهاجرت در دههٔ نود خیلی زیاد شد."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Il museo racconta l'[immigrazione] attraverso le voci di chi l'ha vissuta.",
+    "en": "The museum tells of immigration through the voices of those who lived it.",
+    "de": "Das Museum erzählt von der Einwanderung durch die Stimmen derer, die sie erlebt haben.",
+    "fa": "موزه مهاجرت را از زبان کسانی روایت می‌کند که آن را تجربه کرده‌اند."
+   }
+  ],
+  "fam": [
+   [
+    "immigrato",
+    "immigrant",
+    "eingewandert",
+    "مهاجر"
+   ],
+   [
+    "immigrare",
+    "to immigrate",
+    "einwandern",
+    "مهاجرت کردن (به کشوری)"
+   ],
+   [
+    "l'emigrazione",
+    "emigration",
+    "die Auswanderung",
+    "مهاجرت (از کشوری)"
+   ]
+  ]
+ },
+ {
+  "id": "immigrato",
+  "lv": "B1",
+  "topic": "Offices and society",
+  "w": "l'immigrato",
+  "w2": "l'immigrata",
+  "say": "im·mi·grà·to",
+  "pos": "noun",
+  "en": "immigrant",
+  "de": "der Einwanderer, die Einwanderin",
+  "fa": "مهاجر",
+  "it": [
+   [
+    "m",
+    "l'immigrato",
+    "gli immigrati",
+    "un immigrato"
+   ],
+   [
+    "f",
+    "l'immigrata",
+    "le immigrate",
+    "un'immigrata"
+   ]
+  ],
+  "de_f": [
+   [
+    "m",
+    "der Einwanderer",
+    "die Einwanderer",
+    "ein Einwanderer"
+   ],
+   [
+    "f",
+    "die Einwanderin",
+    "die Einwanderinnen",
+    "eine Einwanderin"
+   ]
+  ],
+  "tip": {
+   "en": "Neutral words in the news today are also migrante and persona di origine straniera.",
+   "de": "Neutral sagt man heute auch migrante oder persona di origine straniera."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Mio padre è un [immigrato] turco in Germania.",
+    "en": "My father is a Turkish immigrant in Germany.",
+    "de": "Mein Vater ist ein türkischer Einwanderer in Deutschland.",
+    "fa": "پدرم یک مهاجر ترک در آلمان است."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Molti [immigrati] hanno aperto un negozio in questa via.",
+    "en": "Many immigrants have opened a shop in this street.",
+    "de": "Viele Einwanderer haben in dieser Straße ein Geschäft eröffnet.",
+    "fa": "خیلی از مهاجران در این خیابان مغازه باز کرده‌اند."
+   },
+   {
+    "lv": "B1",
+    "it": "Essendo figlia di [immigrati], parlo tre lingue fin da piccola.",
+    "en": "As the daughter of immigrants, I've spoken three languages since childhood.",
+    "de": "Als Tochter von Einwanderern spreche ich seit meiner Kindheit drei Sprachen.",
+    "fa": "چون فرزند مهاجر هستم، از بچگی به سه زبان حرف می‌زنم."
+   }
+  ],
+  "fam": [
+   [
+    "l'immigrazione",
+    "immigration",
+    "die Einwanderung",
+    "مهاجرت"
+   ],
+   [
+    "lo straniero",
+    "foreigner",
+    "der Ausländer",
+    "خارجی"
+   ],
+   [
+    "integrarsi",
+    "to integrate",
+    "sich integrieren",
+    "با جامعه یکی شدن"
+   ]
+  ]
+ },
+ {
+  "id": "emigrare",
+  "lv": "B1",
+  "topic": "Offices and society",
+  "w": "emigrare",
+  "say": "e·mi·grà·re",
+  "pos": "verb",
+  "en": "to emigrate",
+  "de": "auswandern",
+  "fa": "مهاجرت کردن",
+  "v": {
+   "base": "emigrare",
+   "aux": "essere",
+   "pp": "emigrato",
+   "ger": "emigrando"
+  },
+  "de_v": [
+   [
+    "auswandern",
+    "er wandert aus",
+    "er wanderte aus",
+    "er ist ausgewandert",
+    ""
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "emigrate",
+    "past": "emigrated",
+    "perf": "have emigrated",
+    "ing": "emigrating",
+    "inf": "emigrate"
+   },
+   "de": {
+    "pres": "ich wandere aus",
+    "past": "ich wanderte aus",
+    "perf": "ich bin ausgewandert",
+    "inf": "auswandern",
+    "sub": "dass ich auswandere",
+    "imp": "wandere aus!"
+   },
+   "fa": {
+    "pres": "مهاجرت می‌کنم",
+    "past": "مهاجرت کردم",
+    "perf": "مهاجرت کرده‌ام",
+    "impf": "مهاجرت می‌کردم",
+    "fut": "مهاجرت خواهم کرد",
+    "sub": "مهاجرت کنم",
+    "imp": "مهاجرت کن!"
+   }
+  },
+  "tip": {
+   "en": "Usually with essere: è emigrata a Berlino. You may also meet avere when no destination is named.",
+   "de": "Meist mit essere: è emigrata a Berlino. Ohne Ziel findet man auch avere."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Molti giovani [emigrano] per lavoro.",
+    "en": "Many young people emigrate for work.",
+    "de": "Viele junge Leute wandern wegen der Arbeit aus.",
+    "fa": "خیلی از جوان‌ها برای کار مهاجرت می‌کنند."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Mio nonno [è emigrato] in Argentina nel 1950.",
+    "en": "My grandfather emigrated to Argentina in 1950.",
+    "de": "Mein Großvater ist 1950 nach Argentinien ausgewandert.",
+    "fa": "پدربزرگم در سال ۱۹۵۰ به آرژانتین مهاجرت کرد."
+   },
+   {
+    "lv": "A2",
+    "it": "Allora intere famiglie [emigravano] dal Sud verso Milano e Torino.",
+    "en": "Back then whole families migrated from the South to Milan and Turin.",
+    "de": "Damals zogen ganze Familien aus dem Süden nach Mailand und Turin.",
+    "fa": "آن زمان خانواده‌های زیادی از جنوب به میلان و تورین مهاجرت می‌کردند."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Se non avesse trovato lavoro qui, probabilmente [sarebbe emigrata] in Canada.",
+    "en": "If she hadn't found work here, she would probably have emigrated to Canada.",
+    "de": "Wenn sie hier keine Arbeit gefunden hätte, wäre sie wohl nach Kanada ausgewandert.",
+    "fa": "اگر اینجا کار پیدا نکرده بود، احتمالاً به کانادا مهاجرت می‌کرد."
+   }
+  ],
+  "fam": [
+   [
+    "l'emigrazione",
+    "emigration",
+    "die Auswanderung",
+    "مهاجرت"
+   ],
+   [
+    "l'emigrante",
+    "emigrant",
+    "der Auswanderer",
+    "مهاجر"
+   ],
+   [
+    "trasferirsi",
+    "to move",
+    "umziehen",
+    "نقل مکان کردن"
+   ]
+  ]
+ },
+ {
+  "id": "emigrazione",
+  "lv": "B1",
+  "topic": "Offices and society",
+  "w": "l'emigrazione",
+  "say": "e·mi·gra·zió·ne",
+  "pos": "noun",
+  "en": "emigration",
+  "de": "die Auswanderung",
+  "fa": "مهاجرت (از کشوری)",
+  "it": [
+   [
+    "f",
+    "l'emigrazione",
+    "le emigrazioni",
+    "un'emigrazione"
+   ]
+  ],
+  "de_f": [
+   [
+    "f",
+    "die Auswanderung",
+    "die Auswanderungen",
+    "eine Auswanderung"
+   ]
+  ],
+  "tip": {
+   "en": "Millions of Italians left between 1860 and 1970, so almost every family has a story of emigrazione.",
+   "de": "Zwischen 1860 und 1970 gingen Millionen Italiener fort; fast jede Familie kennt eine Geschichte von emigrazione."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "A Genova c'è un museo dell'[emigrazione].",
+    "en": "In Genoa there is an emigration museum.",
+    "de": "In Genua gibt es ein Auswanderungsmuseum.",
+    "fa": "در جنوا موزهٔ مهاجرت هست."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "L'[emigrazione] verso l'America è cominciata nell'Ottocento.",
+    "en": "Emigration to America began in the nineteenth century.",
+    "de": "Die Auswanderung nach Amerika begann im 19. Jahrhundert.",
+    "fa": "مهاجرت به آمریکا در قرن نوزدهم شروع شد."
+   },
+   {
+    "lv": "B1",
+    "it": "L'[emigrazione] dei giovani laureati preoccupa molto il paese.",
+    "en": "The emigration of young graduates worries the country a great deal.",
+    "de": "Die Auswanderung junger Akademiker macht dem Land große Sorgen.",
+    "fa": "مهاجرت جوانان تحصیل‌کرده کشور را بسیار نگران کرده است."
+   }
+  ],
+  "fam": [
+   [
+    "emigrare",
+    "to emigrate",
+    "auswandern",
+    "مهاجرت کردن"
+   ],
+   [
+    "l'immigrazione",
+    "immigration",
+    "die Einwanderung",
+    "مهاجرت (به کشوری)"
+   ],
+   [
+    "la fuga dei cervelli",
+    "brain drain",
+    "die Abwanderung von Fachkräften",
+    "فرار مغزها"
+   ]
+  ]
+ },
+ {
+  "id": "integrazione",
+  "lv": "B1",
+  "topic": "Offices and society",
+  "w": "l'integrazione",
+  "say": "in·te·gra·zió·ne",
+  "pos": "noun",
+  "en": "integration",
+  "de": "die Integration",
+  "fa": "ادغام، هم‌پیوستگی با جامعه",
+  "it": [
+   [
+    "f",
+    "l'integrazione",
+    "le integrazioni",
+    "un'integrazione"
+   ]
+  ],
+  "de_f": [
+   [
+    "f",
+    "die Integration",
+    "die Integrationen",
+    "eine Integration"
+   ]
+  ],
+  "tip": {
+   "en": "Same meaning as in English and German. Un integratore, however, is a food supplement.",
+   "de": "Dieselbe Bedeutung wie im Deutschen. Un integratore ist dagegen ein Nahrungsergänzungsmittel."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "La lingua aiuta l'[integrazione].",
+    "en": "Language helps integration.",
+    "de": "Die Sprache hilft bei der Integration.",
+    "fa": "زبان به ادغام در جامعه کمک می‌کند."
+   },
+   {
+    "lv": "A2",
+    "it": "Il Comune ha organizzato un progetto di [integrazione] per le famiglie straniere.",
+    "en": "The council organised an integration project for foreign families.",
+    "de": "Die Gemeinde hat ein Integrationsprojekt für ausländische Familien organisiert.",
+    "fa": "شهرداری طرحی برای ادغام خانواده‌های خارجی در جامعه برگزار کرد."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Lo sport può favorire l'[integrazione] più di tanti discorsi.",
+    "en": "Sport can do more for integration than lots of speeches.",
+    "de": "Sport kann die Integration mehr fördern als viele Reden.",
+    "fa": "ورزش می‌تواند بیشتر از خیلی حرف‌ها به ادغام در جامعه کمک کند."
+   }
+  ],
+  "fam": [
+   [
+    "integrarsi",
+    "to integrate",
+    "sich integrieren",
+    "با جامعه یکی شدن"
+   ],
+   [
+    "integrato",
+    "integrated",
+    "integriert",
+    "ادغام‌شده"
+   ],
+   [
+    "l'accoglienza",
+    "welcome, reception",
+    "die Aufnahme, der Empfang",
+    "پذیرش، استقبال"
+   ]
+  ]
+ },
+ {
+  "id": "integrarsi",
+  "lv": "B1",
+  "topic": "Offices and society",
+  "w": "integrarsi",
+  "say": "in·te·gràr·si",
+  "pos": "verb",
+  "en": "to integrate, to fit in",
+  "de": "sich integrieren",
+  "fa": "با جامعه یکی شدن، جا افتادن",
+  "v": {
+   "base": "integrare",
+   "aux": "essere",
+   "pp": "integrato",
+   "ger": "integrando",
+   "refl": true
+  },
+  "de_v": [
+   [
+    "sich integrieren",
+    "er integriert sich",
+    "er integrierte sich",
+    "er hat sich integriert",
+    ""
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "fit in",
+    "past": "fitted in",
+    "perf": "have fitted in",
+    "ing": "fitting in",
+    "inf": "fit in"
+   },
+   "de": {
+    "pres": "ich integriere mich",
+    "past": "ich integrierte mich",
+    "perf": "ich habe mich integriert",
+    "inf": "mich integrieren",
+    "sub": "dass ich mich integriere",
+    "imp": "integriere dich!"
+   },
+   "fa": {
+    "pres": "جا می‌افتم",
+    "past": "جا افتادم",
+    "perf": "جا افتاده‌ام",
+    "impf": "جا می‌افتادم",
+    "fut": "جا خواهم افتاد",
+    "sub": "جا بیفتم",
+    "imp": "جا بیفت!"
+   }
+  },
+  "tip": {
+   "en": "Integrarsi in or a: mi sono integrata nel quartiere. Settling into a new place is ambientarsi.",
+   "de": "Integrarsi in oder a: mi sono integrata nel quartiere. Sich einleben heißt ambientarsi."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "I bambini [si integrano] in fretta.",
+    "en": "Children fit in quickly.",
+    "de": "Kinder integrieren sich schnell.",
+    "fa": "بچه‌ها زود جا می‌افتند."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "All'inizio era difficile, ma poi [mi sono integrato] bene.",
+    "en": "At first it was hard, but then I fitted in well.",
+    "de": "Am Anfang war es schwer, aber dann habe ich mich gut integriert.",
+    "fa": "اولش سخت بود، ولی بعد خوب جا افتادم."
+   },
+   {
+    "lv": "A2",
+    "it": "La nuova collega [si è integrata] subito nel gruppo.",
+    "en": "The new colleague fitted into the group right away.",
+    "de": "Die neue Kollegin hat sich sofort in die Gruppe integriert.",
+    "fa": "همکار جدید فوراً در گروه جا افتاد."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Chi impara la lingua riesce a [integrarsi] molto più facilmente.",
+    "en": "Those who learn the language manage to integrate much more easily.",
+    "de": "Wer die Sprache lernt, kann sich viel leichter integrieren.",
+    "fa": "کسی که زبان یاد می‌گیرد، خیلی راحت‌تر در جامعه جا می‌افتد."
+   }
+  ],
+  "fam": [
+   [
+    "l'integrazione",
+    "integration",
+    "die Integration",
+    "ادغام"
+   ],
+   [
+    "ambientarsi",
+    "to settle in",
+    "sich einleben",
+    "به محیط عادت کردن"
+   ],
+   [
+    "integrale",
+    "wholemeal, full",
+    "Vollkorn-, vollständig",
+    "سبوس‌دار، کامل"
+   ]
+  ]
+ },
+ {
+  "id": "razzismo",
+  "lv": "B1",
+  "topic": "Offices and society",
+  "w": "il razzismo",
+  "say": "raz·zì·smo",
+  "pos": "noun",
+  "en": "racism",
+  "de": "der Rassismus",
+  "fa": "نژادپرستی",
+  "it": [
+   [
+    "m",
+    "il razzismo",
+    "i razzismi",
+    ""
+   ]
+  ],
+  "de_f": [
+   [
+    "m",
+    "der Rassismus",
+    "die Rassismen",
+    ""
+   ]
+  ],
+  "tip": {
+   "en": "Almost always singular. The adjective razzista is the same for men and women: un commento razzista, una frase razzista.",
+   "de": "Fast immer im Singular. Das Adjektiv razzista ist für beide Geschlechter gleich: un commento razzista, una frase razzista."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "A scuola parliamo di [razzismo].",
+    "en": "At school we talk about racism.",
+    "de": "In der Schule sprechen wir über Rassismus.",
+    "fa": "در مدرسه دربارهٔ نژادپرستی حرف می‌زنیم."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "I tifosi hanno mostrato uno striscione contro il [razzismo].",
+    "en": "The fans held up a banner against racism.",
+    "de": "Die Fans haben ein Banner gegen Rassismus gezeigt.",
+    "fa": "هواداران پارچه‌نوشته‌ای علیه نژادپرستی بالا بردند."
+   },
+   {
+    "lv": "B1",
+    "it": "Penso che il [razzismo] nasca spesso dalla paura e dall'ignoranza.",
+    "en": "I think racism often comes from fear and ignorance.",
+    "de": "Ich denke, dass Rassismus oft aus Angst und Unwissenheit entsteht.",
+    "fa": "فکر می‌کنم نژادپرستی اغلب از ترس و ناآگاهی به وجود می‌آید."
+   }
+  ],
+  "fam": [
+   [
+    "razzista",
+    "racist",
+    "rassistisch",
+    "نژادپرست"
+   ],
+   [
+    "la discriminazione",
+    "discrimination",
+    "die Diskriminierung",
+    "تبعیض"
+   ],
+   [
+    "la tolleranza",
+    "tolerance",
+    "die Toleranz",
+    "مدارا"
+   ]
+  ]
+ },
+ {
+  "id": "pregiudizio",
+  "lv": "B1",
+  "topic": "Offices and society",
+  "w": "il pregiudizio",
+  "say": "pre·giu·dì·zio",
+  "pos": "noun",
+  "en": "prejudice",
+  "de": "das Vorurteil",
+  "fa": "پیش‌داوری",
+  "it": [
+   [
+    "m",
+    "il pregiudizio",
+    "i pregiudizi",
+    "un pregiudizio"
+   ]
+  ],
+  "de_f": [
+   [
+    "n",
+    "das Vorurteil",
+    "die Vorurteile",
+    "ein Vorurteil"
+   ]
+  ],
+  "tip": {
+   "en": "Built exactly like Vorurteil: pre (before) + giudizio (judgement).",
+   "de": "Genau wie Vorurteil gebaut: pre (vor) + giudizio (Urteil)."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Mio nonno ha molti [pregiudizi].",
+    "en": "My grandfather has a lot of prejudices.",
+    "de": "Mein Großvater hat viele Vorurteile.",
+    "fa": "پدربزرگم پیش‌داوری‌های زیادی دارد."
+   },
+   {
+    "lv": "A2",
+    "it": "Prima di conoscerla avevo dei [pregiudizi] su di lei.",
+    "en": "Before I got to know her, I was prejudiced against her.",
+    "de": "Bevor ich sie kannte, hatte ich Vorurteile gegen sie.",
+    "fa": "قبل از اینکه بشناسمش، دربارهٔ او پیش‌داوری داشتم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Viaggiare è il modo migliore per liberarsi dai [pregiudizi].",
+    "en": "Travelling is the best way to free yourself from prejudice.",
+    "de": "Reisen ist der beste Weg, sich von Vorurteilen zu befreien.",
+    "fa": "سفر بهترین راه برای رها شدن از پیش‌داوری است."
+   }
+  ],
+  "fam": [
+   [
+    "giudicare",
+    "to judge",
+    "urteilen, beurteilen",
+    "قضاوت کردن"
+   ],
+   [
+    "il giudizio",
+    "judgement",
+    "das Urteil",
+    "قضاوت"
+   ],
+   [
+    "senza pregiudizi",
+    "without prejudice, open-minded",
+    "vorurteilsfrei",
+    "بدون پیش‌داوری"
+   ]
+  ]
+ },
+ {
+  "id": "uguaglianza",
+  "lv": "B1",
+  "topic": "Offices and society",
+  "w": "l'uguaglianza",
+  "say": "u·gua·gliàn·za",
+  "pos": "noun",
+  "en": "equality",
+  "de": "die Gleichheit",
+  "fa": "برابری",
+  "it": [
+   [
+    "f",
+    "l'uguaglianza",
+    "le uguaglianze",
+    "un'uguaglianza"
+   ]
+  ],
+  "de_f": [
+   [
+    "f",
+    "die Gleichheit",
+    "die Gleichheiten",
+    "eine Gleichheit"
+   ]
+  ],
+  "tip": {
+   "en": "You may also see eguaglianza, an older spelling. For equality between men and women say la parità di genere.",
+   "de": "Auch die ältere Form eguaglianza kommt vor. Gleichstellung der Geschlechter heißt la parità di genere."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Per noi l'[uguaglianza] è importante.",
+    "en": "Equality is important to us.",
+    "de": "Gleichheit ist uns wichtig.",
+    "fa": "برابری برای ما مهم است."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Le donne hanno lottato a lungo per l'[uguaglianza].",
+    "en": "Women fought for equality for a long time.",
+    "de": "Die Frauen haben lange für die Gleichheit gekämpft.",
+    "fa": "زنان مدت زیادی برای برابری مبارزه کردند."
+   },
+   {
+    "lv": "B1",
+    "it": "Non può esserci vera [uguaglianza] se la scuola non è per tutti.",
+    "en": "There can be no true equality if school isn't for everyone.",
+    "de": "Es kann keine echte Gleichheit geben, wenn die Schule nicht für alle da ist.",
+    "fa": "اگر مدرسه برای همه نباشد، برابری واقعی ممکن نیست."
+   }
+  ],
+  "fam": [
+   [
+    "uguale",
+    "equal, same",
+    "gleich",
+    "برابر، یکسان"
+   ],
+   [
+    "la disuguaglianza",
+    "inequality",
+    "die Ungleichheit",
+    "نابرابری"
+   ],
+   [
+    "la parità",
+    "parity, equality",
+    "die Gleichberechtigung",
+    "برابری"
+   ]
+  ]
+ },
+ {
+  "id": "disuguaglianza",
+  "lv": "B1",
+  "topic": "Offices and society",
+  "w": "la disuguaglianza",
+  "say": "di·su·gua·gliàn·za",
+  "pos": "noun",
+  "en": "inequality",
+  "de": "die Ungleichheit",
+  "fa": "نابرابری",
+  "it": [
+   [
+    "f",
+    "la disuguaglianza",
+    "le disuguaglianze",
+    "una disuguaglianza"
+   ]
+  ],
+  "de_f": [
+   [
+    "f",
+    "die Ungleichheit",
+    "die Ungleichheiten",
+    "eine Ungleichheit"
+   ]
+  ],
+  "tip": {
+   "en": "Often plural in the news: le disuguaglianze. Dis- turns the meaning round, as in disordine or disoccupato.",
+   "de": "In den Nachrichten oft Plural: le disuguaglianze. Dis- kehrt die Bedeutung um, wie bei disordine oder disoccupato."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Nel mondo c'è molta [disuguaglianza].",
+    "en": "There is a lot of inequality in the world.",
+    "de": "Auf der Welt gibt es viel Ungleichheit.",
+    "fa": "در دنیا نابرابری زیادی هست."
+   },
+   {
+    "lv": "A2",
+    "it": "Negli ultimi anni le [disuguaglianze] tra ricchi e poveri sono aumentate.",
+    "en": "In recent years inequalities between rich and poor have increased.",
+    "de": "In den letzten Jahren ist die Ungleichheit zwischen Arm und Reich gewachsen.",
+    "fa": "در سال‌های اخیر نابرابری میان ثروتمند و فقیر بیشتر شده است."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Una scuola gratuita e di qualità ridurrebbe le [disuguaglianze] sociali.",
+    "en": "Free, high-quality schools would reduce social inequality.",
+    "de": "Eine kostenlose und gute Schule würde soziale Ungleichheiten verringern.",
+    "fa": "مدرسهٔ رایگان و باکیفیت نابرابری‌های اجتماعی را کم می‌کند."
+   }
+  ],
+  "fam": [
+   [
+    "l'uguaglianza",
+    "equality",
+    "die Gleichheit",
+    "برابری"
+   ],
+   [
+    "disuguale",
+    "unequal",
+    "ungleich",
+    "نابرابر"
+   ],
+   [
+    "l'ingiustizia",
+    "injustice",
+    "die Ungerechtigkeit",
+    "بی‌عدالتی"
+   ]
+  ]
+ },
+ {
+  "id": "parita",
+  "lv": "B1",
+  "topic": "Offices and society",
+  "w": "la parità",
+  "say": "pa·ri·tà",
+  "pos": "noun",
+  "en": "equality, parity, tie",
+  "de": "die Gleichberechtigung, der Gleichstand",
+  "fa": "برابری، تساوی",
+  "it": [
+   [
+    "f",
+    "la parità",
+    "le parità",
+    "una parità"
+   ]
+  ],
+  "de_f": [
+   [
+    "f",
+    "die Gleichberechtigung",
+    "",
+    "eine Gleichberechtigung"
+   ],
+   [
+    "m",
+    "der Gleichstand",
+    "",
+    "ein Gleichstand"
+   ]
+  ],
+  "tip": {
+   "en": "Used for equal rights and for a tie in sport. Un numero pari is an even number.",
+   "de": "Für Gleichberechtigung und für Gleichstand im Sport. Un numero pari ist eine gerade Zahl."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Siamo due a due, è [parità]!",
+    "en": "It's two all, a draw!",
+    "de": "Es steht zwei zu zwei, Gleichstand!",
+    "fa": "دو بر دو مساوی هستیم!"
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "La partita è finita in [parità].",
+    "en": "The match ended in a draw.",
+    "de": "Das Spiel endete unentschieden.",
+    "fa": "بازی مساوی تمام شد."
+   },
+   {
+    "lv": "B1",
+    "it": "La [parità] tra uomini e donne sul lavoro non è ancora stata raggiunta.",
+    "en": "Equality between men and women at work has not yet been achieved.",
+    "de": "Die Gleichberechtigung von Männern und Frauen im Beruf ist noch nicht erreicht.",
+    "fa": "برابری زن و مرد در محیط کار هنوز به دست نیامده است."
+   }
+  ],
+  "fam": [
+   [
+    "pari",
+    "equal, even",
+    "gleich, gerade",
+    "برابر، زوج"
+   ],
+   [
+    "la parità di genere",
+    "gender equality",
+    "die Gleichstellung der Geschlechter",
+    "برابری جنسیتی"
+   ],
+   [
+    "a parità di prezzo",
+    "for the same price",
+    "bei gleichem Preis",
+    "با قیمت برابر"
+   ]
+  ]
+ }
+]

@@ -2158,10 +2158,10 @@
   "ex": [
    {
     "lv": "A1",
-    "it": "Tu [parli] italiano?",
-    "en": "Do you speak Italian?",
-    "de": "Sprichst du Italienisch?",
-    "fa": "ایتالیایی حرف می‌زنی؟"
+    "it": "Tua sorella [parla] italiano?",
+    "en": "Does your sister speak Italian?",
+    "de": "Spricht deine Schwester Italienisch?",
+    "fa": "خواهرت ایتالیایی حرف می‌زند؟"
    },
    {
     "lv": "A1",

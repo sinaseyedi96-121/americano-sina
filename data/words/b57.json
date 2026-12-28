@@ -1,0 +1,3768 @@
+[
+ {
+  "id": "dedurre",
+  "lv": "B1",
+  "topic": "Thinking and opinions",
+  "w": "dedurre",
+  "say": "de·dùr·re",
+  "pos": "verb",
+  "en": "to deduce, to infer; to deduct",
+  "de": "folgern, schließen; abziehen",
+  "fa": "نتیجه گرفتن، پی بردن؛ کم کردن",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Dalla tua faccia [deduco] che sei contento.",
+    "en": "From your face I deduce that you're happy.",
+    "de": "Aus deinem Gesicht schließe ich, dass du zufrieden bist.",
+    "fa": "از قیافه‌ات می‌فهمم که خوشحالی."
+   },
+   {
+    "lv": "A2",
+    "it": "La luce era spenta e [abbiamo dedotto] che dormivano.",
+    "en": "The light was off and we deduced that they were asleep.",
+    "de": "Das Licht war aus, und wir haben daraus geschlossen, dass sie schliefen.",
+    "fa": "چراغ خاموش بود و نتیجه گرفتیم که خوابند."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Da quello che hai scritto si [deduce] che il lavoro non ti piaccia più.",
+    "en": "From what you wrote one can infer that you no longer like your job.",
+    "de": "Aus dem, was du geschrieben hast, lässt sich schließen, dass dir die Arbeit nicht mehr gefällt.",
+    "fa": "از آنچه نوشته‌ای می‌شود نتیجه گرفت که دیگر کارت را دوست نداری."
+   },
+   {
+    "lv": "B1",
+    "it": "Queste spese si possono [dedurre] dalle tasse.",
+    "en": "These expenses can be deducted from your taxes.",
+    "de": "Diese Ausgaben kann man von der Steuer absetzen.",
+    "fa": "این هزینه‌ها را می‌شود از مالیات کم کرد."
+   }
+  ],
+  "fam": [
+   [
+    "la deduzione",
+    "deduction",
+    "die Schlussfolgerung, der Abzug",
+    "استنتاج، کسر"
+   ],
+   [
+    "concludere",
+    "to conclude",
+    "schließen, folgern",
+    "نتیجه گرفتن"
+   ],
+   [
+    "produrre",
+    "to produce",
+    "produzieren",
+    "تولید کردن"
+   ]
+  ],
+  "tip": {
+   "en": "Verbs in -durre share one pattern: deduco, dedotto, deducevo. The same goes for tradurre, produrre and ridurre.",
+   "de": "Verben auf -durre folgen demselben Muster: deduco, dedotto, deducevo. Ebenso tradurre, produrre und ridurre."
+  },
+  "v": {
+   "base": "dedurre",
+   "aux": "avere",
+   "pp": "dedotto",
+   "ger": "deducendo"
+  },
+  "de_v": [
+   [
+    "folgern",
+    "er folgert",
+    "er folgerte",
+    "er hat gefolgert",
+    ""
+   ],
+   [
+    "abziehen",
+    "er zieht ab",
+    "er zog ab",
+    "er hat abgezogen",
+    "to deduct costs or tax"
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "deduce",
+    "past": "deduced",
+    "perf": "have deduced",
+    "ing": "deducing",
+    "inf": "deduce"
+   },
+   "de": {
+    "pres": "ich folgere",
+    "past": "ich folgerte",
+    "perf": "ich habe gefolgert",
+    "inf": "folgern",
+    "sub": "dass ich folgere",
+    "imp": "folgere!"
+   },
+   "fa": {
+    "pres": "نتیجه می‌گیرم",
+    "past": "نتیجه گرفتم",
+    "perf": "نتیجه گرفته‌ام",
+    "impf": "نتیجه می‌گرفتم",
+    "fut": "نتیجه خواهم گرفت",
+    "sub": "نتیجه بگیرم",
+    "imp": "نتیجه بگیر!"
+   }
+  }
+ },
+ {
+  "id": "conclusione",
+  "lv": "B1",
+  "topic": "Thinking and opinions",
+  "w": "la conclusione",
+  "say": "con·clu·sió·ne",
+  "pos": "noun",
+  "en": "conclusion, end",
+  "de": "der Schluss, die Schlussfolgerung",
+  "fa": "نتیجه‌گیری، پایان",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Questa è la [conclusione] della storia.",
+    "en": "This is the end of the story.",
+    "de": "Das ist der Schluss der Geschichte.",
+    "fa": "این پایان داستان است."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Dopo due ore siamo arrivati alla stessa [conclusione].",
+    "en": "After two hours we came to the same conclusion.",
+    "de": "Nach zwei Stunden sind wir zu demselben Schluss gekommen.",
+    "fa": "بعد از دو ساعت به همان نتیجه رسیدیم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "In [conclusione], credo che sia meglio rinviare la riunione.",
+    "en": "In conclusion, I think it's better to postpone the meeting.",
+    "de": "Abschließend glaube ich, dass es besser ist, die Besprechung zu verschieben.",
+    "fa": "در نتیجه، فکر می‌کنم بهتر است جلسه را عقب بیندازیم."
+   }
+  ],
+  "fam": [
+   [
+    "concludere",
+    "to conclude",
+    "abschließen, folgern",
+    "به پایان رساندن، نتیجه گرفتن"
+   ],
+   [
+    "trarre conclusioni",
+    "to draw conclusions",
+    "Schlüsse ziehen",
+    "نتیجه‌گیری کردن"
+   ],
+   [
+    "in conclusione",
+    "in conclusion",
+    "abschließend, zum Schluss",
+    "در پایان"
+   ]
+  ],
+  "tip": {
+   "en": "“Arrivare alla conclusione che” is the usual phrase. Use “in conclusione” to end a text or a talk.",
+   "de": "Die übliche Wendung ist „arrivare alla conclusione che“. Mit „in conclusione“ beendet man einen Text oder Vortrag."
+  },
+  "it": [
+   [
+    "f",
+    "la conclusione",
+    "le conclusioni",
+    "una conclusione"
+   ]
+  ],
+  "de_f": [
+   [
+    "m",
+    "der Schluss",
+    "die Schlüsse",
+    "ein Schluss"
+   ],
+   [
+    "f",
+    "die Schlussfolgerung",
+    "die Schlussfolgerungen",
+    "eine Schlussfolgerung"
+   ]
+  ]
+ },
+ {
+  "id": "concludere",
+  "lv": "B1",
+  "topic": "Thinking and opinions",
+  "w": "concludere",
+  "say": "con·clù·de·re",
+  "pos": "verb",
+  "en": "to conclude, to finish",
+  "de": "abschließen, schließen",
+  "fa": "به پایان رساندن، نتیجه گرفتن",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Oggi [concludo] il corso di italiano.",
+    "en": "Today I'm finishing my Italian course.",
+    "de": "Heute schließe ich den Italienischkurs ab.",
+    "fa": "امروز دوره‌ی ایتالیایی‌ام را به پایان می‌رسانم."
+   },
+   {
+    "lv": "A2",
+    "it": "[Abbiamo concluso] la serata con un gelato.",
+    "en": "We ended the evening with an ice cream.",
+    "de": "Wir haben den Abend mit einem Eis beendet.",
+    "fa": "شب را با یک بستنی به پایان رساندیم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Prima di [concludere], vorrei aggiungere una cosa importante.",
+    "en": "Before I conclude, I'd like to add something important.",
+    "de": "Bevor ich zum Schluss komme, möchte ich noch etwas Wichtiges hinzufügen.",
+    "fa": "قبل از پایان دادن به صحبتم، می‌خواهم نکته‌ی مهمی اضافه کنم."
+   },
+   {
+    "lv": "B1",
+    "it": "Non so che cosa lei [abbia concluso] dalle mie parole.",
+    "en": "I don't know what she concluded from my words.",
+    "de": "Ich weiß nicht, was sie aus meinen Worten geschlossen hat.",
+    "fa": "نمی‌دانم از حرف‌هایم چه نتیجه‌ای گرفته است."
+   }
+  ],
+  "fam": [
+   [
+    "la conclusione",
+    "conclusion",
+    "der Schluss",
+    "نتیجه، پایان"
+   ],
+   [
+    "concludere un affare",
+    "to close a deal",
+    "ein Geschäft abschließen",
+    "معامله‌ای را انجام دادن"
+   ],
+   [
+    "finire",
+    "to finish",
+    "beenden",
+    "تمام کردن"
+   ]
+  ],
+  "tip": {
+   "en": "“Oggi non ho concluso niente” is a typical sigh: I got nothing done today. The participle is “concluso”.",
+   "de": "„Oggi non ho concluso niente“ ist ein typischer Seufzer: Heute habe ich nichts geschafft. Das Partizip heißt „concluso“."
+  },
+  "v": {
+   "base": "concludere",
+   "aux": "avere",
+   "pp": "concluso",
+   "ger": "concludendo"
+  },
+  "de_v": [
+   [
+    "abschließen",
+    "er schließt ab",
+    "er schloss ab",
+    "er hat abgeschlossen",
+    "to finish"
+   ],
+   [
+    "schließen",
+    "er schließt",
+    "er schloss",
+    "er hat geschlossen",
+    "to infer"
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "conclude",
+    "past": "concluded",
+    "perf": "have concluded",
+    "ing": "concluding",
+    "inf": "conclude"
+   },
+   "de": {
+    "pres": "ich schließe ab",
+    "past": "ich schloss ab",
+    "perf": "ich habe abgeschlossen",
+    "inf": "abschließen",
+    "sub": "dass ich abschließe",
+    "imp": "schließ ab!"
+   },
+   "fa": {
+    "pres": "به پایان می‌رسانم",
+    "past": "به پایان رساندم",
+    "perf": "به پایان رسانده‌ام",
+    "impf": "به پایان می‌رساندم",
+    "fut": "به پایان خواهم رساند",
+    "sub": "به پایان برسانم",
+    "imp": "به پایان برسان!"
+   }
+  }
+ },
+ {
+  "id": "conseguenza",
+  "lv": "B1",
+  "topic": "Thinking and opinions",
+  "w": "la conseguenza",
+  "say": "con·se·guèn·za",
+  "pos": "noun",
+  "en": "consequence",
+  "de": "die Folge, die Konsequenz",
+  "fa": "پیامد، نتیجه",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Ogni scelta ha una [conseguenza].",
+    "en": "Every choice has a consequence.",
+    "de": "Jede Entscheidung hat eine Folge.",
+    "fa": "هر انتخابی پیامدی دارد."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "L'incidente non ha avuto gravi [conseguenze].",
+    "en": "The accident had no serious consequences.",
+    "de": "Der Unfall hatte keine schweren Folgen.",
+    "fa": "تصادف پیامد جدی‌ای نداشت."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Se avessi pensato alle [conseguenze], non avrei detto quella frase.",
+    "en": "If I had thought about the consequences, I wouldn't have said that.",
+    "de": "Wenn ich an die Folgen gedacht hätte, hätte ich diesen Satz nicht gesagt.",
+    "fa": "اگر به پیامدهایش فکر کرده بودم، آن حرف را نمی‌زدم."
+   }
+  ],
+  "fam": [
+   [
+    "di conseguenza",
+    "consequently",
+    "folglich",
+    "در نتیجه"
+   ],
+   [
+    "conseguire",
+    "to achieve; to follow",
+    "erlangen; folgen",
+    "به دست آوردن؛ نتیجه شدن"
+   ],
+   [
+    "la causa",
+    "cause",
+    "die Ursache",
+    "علت"
+   ]
+  ],
+  "tip": {
+   "en": "“Di conseguenza” is a good linking word for texts: “Piove; di conseguenza il concerto è annullato”.",
+   "de": "„Di conseguenza“ ist ein gutes Verbindungswort für Texte: „Piove; di conseguenza il concerto è annullato“."
+  },
+  "it": [
+   [
+    "f",
+    "la conseguenza",
+    "le conseguenze",
+    "una conseguenza"
+   ]
+  ],
+  "de_f": [
+   [
+    "f",
+    "die Folge",
+    "die Folgen",
+    "eine Folge"
+   ],
+   [
+    "f",
+    "die Konsequenz",
+    "die Konsequenzen",
+    "eine Konsequenz"
+   ]
+  ]
+ },
+ {
+  "id": "causa",
+  "lv": "B1",
+  "topic": "Thinking and opinions",
+  "w": "la causa",
+  "say": "càu·sa",
+  "pos": "noun",
+  "en": "cause; lawsuit",
+  "de": "die Ursache, der Prozess",
+  "fa": "علت؛ دعوای حقوقی",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Qual è la [causa] del problema?",
+    "en": "What is the cause of the problem?",
+    "de": "Was ist die Ursache des Problems?",
+    "fa": "علت مشکل چیست؟"
+   },
+   {
+    "lv": "A2",
+    "it": "I pompieri hanno trovato la [causa] dell'incendio.",
+    "en": "The firefighters found the cause of the fire.",
+    "de": "Die Feuerwehr hat die Ursache des Brandes gefunden.",
+    "fa": "آتش‌نشان‌ها علت آتش‌سوزی را پیدا کردند."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Ha fatto [causa] all'azienda che non lo aveva pagato.",
+    "en": "He sued the company that hadn't paid him.",
+    "de": "Er hat die Firma verklagt, die ihn nicht bezahlt hatte.",
+    "fa": "از شرکتی که به او پول نداده بود شکایت کرد."
+   }
+  ],
+  "fam": [
+   [
+    "a causa di",
+    "because of",
+    "wegen",
+    "به علتِ"
+   ],
+   [
+    "causare",
+    "to cause",
+    "verursachen",
+    "باعث شدن"
+   ],
+   [
+    "fare causa a",
+    "to sue",
+    "verklagen",
+    "شکایت کردن از"
+   ]
+  ],
+  "tip": {
+   "en": "Do not mix it up with “la cosa” (thing) or “la casa” (house). “Per causa mia” means “because of me”.",
+   "de": "Nicht mit „la cosa“ (Sache) oder „la casa“ (Haus) verwechseln. „Per causa mia“ heißt „meinetwegen, durch meine Schuld“."
+  },
+  "it": [
+   [
+    "f",
+    "la causa",
+    "le cause",
+    "una causa"
+   ]
+  ],
+  "de_f": [
+   [
+    "f",
+    "die Ursache",
+    "die Ursachen",
+    "eine Ursache"
+   ],
+   [
+    "m",
+    "der Prozess",
+    "die Prozesse",
+    "ein Prozess"
+   ]
+  ]
+ },
+ {
+  "id": "causare",
+  "lv": "B1",
+  "topic": "Thinking and opinions",
+  "w": "causare",
+  "say": "cau·sà·re",
+  "pos": "verb",
+  "en": "to cause",
+  "de": "verursachen",
+  "fa": "باعث شدن، موجب شدن",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Il fumo [causa] molte malattie.",
+    "en": "Smoking causes many diseases.",
+    "de": "Rauchen verursacht viele Krankheiten.",
+    "fa": "سیگار کشیدن باعث بیماری‌های زیادی می‌شود."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Il temporale [ha causato] danni in tutta la regione.",
+    "en": "The storm caused damage throughout the region.",
+    "de": "Das Gewitter hat in der ganzen Region Schäden verursacht.",
+    "fa": "توفان در سراسر منطقه خسارت به بار آورد."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Mi dispiace, non volevo [causarti] tutti questi problemi.",
+    "en": "I'm sorry, I didn't want to cause you all these problems.",
+    "de": "Es tut mir leid, ich wollte dir nicht all diese Probleme bereiten.",
+    "fa": "متأسفم، نمی‌خواستم این همه مشکل برایت درست کنم."
+   },
+   {
+    "lv": "B1",
+    "it": "Si teme che la siccità [causi] un aumento dei prezzi.",
+    "en": "It is feared that the drought will cause prices to rise.",
+    "de": "Man befürchtet, dass die Dürre einen Preisanstieg verursacht.",
+    "fa": "بیم آن می‌رود که خشکسالی باعث افزایش قیمت‌ها شود."
+   }
+  ],
+  "fam": [
+   [
+    "la causa",
+    "cause",
+    "die Ursache",
+    "علت"
+   ],
+   [
+    "provocare",
+    "to cause, to provoke",
+    "hervorrufen, provozieren",
+    "باعث شدن، تحریک کردن"
+   ],
+   [
+    "l'effetto",
+    "effect",
+    "die Wirkung",
+    "اثر"
+   ]
+  ],
+  "tip": {
+   "en": "Nearly always for negative things: damage, delays, illnesses. For something positive use “portare” or “creare”.",
+   "de": "Fast immer bei Negativem: Schäden, Verspätungen, Krankheiten. Bei Positivem sagt man eher „portare“ oder „creare“."
+  },
+  "v": {
+   "base": "causare",
+   "aux": "avere",
+   "pp": "causato",
+   "ger": "causando"
+  },
+  "de_v": [
+   [
+    "verursachen",
+    "er verursacht",
+    "er verursachte",
+    "er hat verursacht",
+    ""
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "cause",
+    "past": "caused",
+    "perf": "have caused",
+    "ing": "causing",
+    "inf": "cause"
+   },
+   "de": {
+    "pres": "ich verursache",
+    "past": "ich verursachte",
+    "perf": "ich habe verursacht",
+    "inf": "verursachen",
+    "sub": "dass ich verursache",
+    "imp": ""
+   },
+   "fa": {
+    "pres": "باعث می‌شوم",
+    "past": "باعث شدم",
+    "perf": "باعث شده‌ام",
+    "impf": "باعث می‌شدم",
+    "fut": "باعث خواهم شد",
+    "sub": "باعث شوم",
+    "imp": ""
+   }
+  }
+ },
+ {
+  "id": "provocare",
+  "lv": "B1",
+  "topic": "Thinking and opinions",
+  "w": "provocare",
+  "say": "pro·vo·cà·re",
+  "pos": "verb",
+  "en": "to cause, to provoke",
+  "de": "hervorrufen, provozieren",
+  "fa": "باعث شدن، تحریک کردن",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Non lo [provocare], è già nervoso!",
+    "en": "Don't provoke him, he's already on edge!",
+    "de": "Provozier ihn nicht, er ist schon gereizt!",
+    "fa": "تحریکش نکن، همین‌طوری هم عصبی است!"
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Un guasto elettrico [ha provocato] l'incendio.",
+    "en": "An electrical fault caused the fire.",
+    "de": "Ein elektrischer Defekt hat den Brand ausgelöst.",
+    "fa": "یک نقص برقی باعث آتش‌سوزی شد."
+   },
+   {
+    "lv": "B1",
+    "it": "Alcuni farmaci possono [provocare] sonnolenza in chi li prende.",
+    "en": "Some medicines can cause drowsiness in those who take them.",
+    "de": "Manche Medikamente können bei der Einnahme Schläfrigkeit hervorrufen.",
+    "fa": "بعضی داروها ممکن است در مصرف‌کننده خواب‌آلودگی ایجاد کنند."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Credo che lui ti [provochi] solo per farti arrabbiare.",
+    "en": "I think he only provokes you to make you angry.",
+    "de": "Ich glaube, er provoziert dich nur, um dich zu ärgern.",
+    "fa": "فکر می‌کنم فقط برای اینکه عصبانی‌ات کند تحریکت می‌کند."
+   }
+  ],
+  "fam": [
+   [
+    "la provocazione",
+    "provocation",
+    "die Provokation",
+    "تحریک"
+   ],
+   [
+    "causare",
+    "to cause",
+    "verursachen",
+    "باعث شدن"
+   ],
+   [
+    "provocatorio",
+    "provocative",
+    "provokant",
+    "تحریک‌آمیز"
+   ]
+  ],
+  "tip": {
+   "en": "It has two uses: to cause something (often bad) and to provoke somebody. The tu form has an h: “tu provochi”.",
+   "de": "Zwei Verwendungen: etwas (oft Negatives) auslösen und jemanden provozieren. Die du-Form hat ein h: „tu provochi“."
+  },
+  "v": {
+   "base": "provocare",
+   "aux": "avere",
+   "pp": "provocato",
+   "ger": "provocando"
+  },
+  "de_v": [
+   [
+    "hervorrufen",
+    "er ruft hervor",
+    "er rief hervor",
+    "er hat hervorgerufen",
+    "to cause"
+   ],
+   [
+    "provozieren",
+    "er provoziert",
+    "er provozierte",
+    "er hat provoziert",
+    "to provoke a person"
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "provoke",
+    "past": "provoked",
+    "perf": "have provoked",
+    "ing": "provoking",
+    "inf": "provoke"
+   },
+   "de": {
+    "pres": "ich provoziere",
+    "past": "ich provozierte",
+    "perf": "ich habe provoziert",
+    "inf": "provozieren",
+    "sub": "dass ich provoziere",
+    "imp": "provoziere!"
+   },
+   "fa": {
+    "pres": "تحریک می‌کنم",
+    "past": "تحریک کردم",
+    "perf": "تحریک کرده‌ام",
+    "impf": "تحریک می‌کردم",
+    "fut": "تحریک خواهم کرد",
+    "sub": "تحریک کنم",
+    "imp": "تحریک کن!"
+   }
+  }
+ },
+ {
+  "id": "influenzare",
+  "lv": "B1",
+  "topic": "Thinking and opinions",
+  "w": "influenzare",
+  "say": "in·fluen·zà·re",
+  "pos": "verb",
+  "en": "to influence",
+  "de": "beeinflussen",
+  "fa": "تأثیر گذاشتن",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Il tempo [influenza] il mio umore.",
+    "en": "The weather influences my mood.",
+    "de": "Das Wetter beeinflusst meine Stimmung.",
+    "fa": "هوا روی حال و روحیه‌ی من تأثیر می‌گذارد."
+   },
+   {
+    "lv": "A2",
+    "it": "La musica americana [ha influenzato] molti cantanti italiani.",
+    "en": "American music influenced many Italian singers.",
+    "de": "Die amerikanische Musik hat viele italienische Sänger beeinflusst.",
+    "fa": "موسیقی آمریکایی روی خیلی از خواننده‌های ایتالیایی تأثیر گذاشته است."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Non vorrei che le mie parole ti [influenzassero] troppo.",
+    "en": "I wouldn't want my words to influence you too much.",
+    "de": "Ich möchte nicht, dass meine Worte dich zu sehr beeinflussen.",
+    "fa": "نمی‌خواهم حرف‌هایم زیادی روی تو تأثیر بگذارد."
+   },
+   {
+    "lv": "B1",
+    "it": "Non lasciarti [influenzare] da chi non ti conosce.",
+    "en": "Don't let yourself be influenced by people who don't know you.",
+    "de": "Lass dich nicht von Leuten beeinflussen, die dich nicht kennen.",
+    "fa": "نگذار کسانی که تو را نمی‌شناسند رویت تأثیر بگذارند."
+   }
+  ],
+  "fam": [
+   [
+    "l'influenza",
+    "influence; flu",
+    "der Einfluss; die Grippe",
+    "تأثیر؛ آنفولانزا"
+   ],
+   [
+    "influenzato",
+    "influenced; ill with flu",
+    "beeinflusst; an Grippe erkrankt",
+    "تحت تأثیر؛ مبتلا به آنفولانزا"
+   ],
+   [
+    "influente",
+    "influential",
+    "einflussreich",
+    "بانفوذ"
+   ]
+  ],
+  "tip": {
+   "en": "Funny trap: “sono influenzato” usually means “I have the flu”, not “I am influenced”.",
+   "de": "Lustige Falle: „sono influenzato“ heißt meistens „ich habe die Grippe“, nicht „ich bin beeinflusst“."
+  },
+  "v": {
+   "base": "influenzare",
+   "aux": "avere",
+   "pp": "influenzato",
+   "ger": "influenzando"
+  },
+  "de_v": [
+   [
+    "beeinflussen",
+    "er beeinflusst",
+    "er beeinflusste",
+    "er hat beeinflusst",
+    ""
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "influence",
+    "past": "influenced",
+    "perf": "have influenced",
+    "ing": "influencing",
+    "inf": "influence"
+   },
+   "de": {
+    "pres": "ich beeinflusse",
+    "past": "ich beeinflusste",
+    "perf": "ich habe beeinflusst",
+    "inf": "beeinflussen",
+    "sub": "dass ich beeinflusse",
+    "imp": "beeinflusse!"
+   },
+   "fa": {
+    "pres": "تأثیر می‌گذارم",
+    "past": "تأثیر گذاشتم",
+    "perf": "تأثیر گذاشته‌ام",
+    "impf": "تأثیر می‌گذاشتم",
+    "fut": "تأثیر خواهم گذاشت",
+    "sub": "تأثیر بگذارم",
+    "imp": "تأثیر بگذار!"
+   }
+  }
+ },
+ {
+  "id": "dimostrare",
+  "lv": "B1",
+  "topic": "Thinking and opinions",
+  "w": "dimostrare",
+  "say": "di·mo·strà·re",
+  "pos": "verb",
+  "en": "to prove, to show",
+  "de": "beweisen, zeigen",
+  "fa": "ثابت کردن، نشان دادن",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Tua nonna non [dimostra] la sua età.",
+    "en": "Your grandmother doesn't look her age.",
+    "de": "Man sieht deiner Oma ihr Alter nicht an.",
+    "fa": "مادربزرگت به سنش نمی‌خورد."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "L'avvocato [ha dimostrato] che lui era innocente.",
+    "en": "The lawyer proved that he was innocent.",
+    "de": "Der Anwalt hat bewiesen, dass er unschuldig war.",
+    "fa": "وکیل ثابت کرد که او بی‌گناه بود."
+   },
+   {
+    "lv": "B1",
+    "it": "Vorrei che lui mi [dimostrasse] il suo affetto più spesso.",
+    "en": "I wish he showed me his affection more often.",
+    "de": "Ich wünschte, er würde mir seine Zuneigung öfter zeigen.",
+    "fa": "دلم می‌خواهد محبتش را بیشتر به من نشان بدهد."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Questo [dimostra] quanto sia difficile cambiare le abitudini.",
+    "en": "This shows how difficult it is to change habits.",
+    "de": "Das zeigt, wie schwer es ist, Gewohnheiten zu ändern.",
+    "fa": "این نشان می‌دهد که تغییر عادت‌ها چقدر سخت است."
+   }
+  ],
+  "fam": [
+   [
+    "la dimostrazione",
+    "proof, demonstration",
+    "der Beweis, die Vorführung",
+    "اثبات، نمایش"
+   ],
+   [
+    "la prova",
+    "proof, evidence",
+    "der Beweis",
+    "مدرک، دلیل"
+   ],
+   [
+    "mostrare",
+    "to show",
+    "zeigen",
+    "نشان دادن"
+   ]
+  ],
+  "tip": {
+   "en": "For age: “dimostra trent'anni” = she looks thirty. A street demonstration is not “dimostrazione” but “manifestazione”.",
+   "de": "Beim Alter: „dimostra trent'anni“ = sie sieht aus wie dreißig. Eine Demonstration auf der Straße heißt „manifestazione“."
+  },
+  "v": {
+   "base": "dimostrare",
+   "aux": "avere",
+   "pp": "dimostrato",
+   "ger": "dimostrando"
+  },
+  "de_v": [
+   [
+    "beweisen",
+    "er beweist",
+    "er bewies",
+    "er hat bewiesen",
+    ""
+   ],
+   [
+    "zeigen",
+    "er zeigt",
+    "er zeigte",
+    "er hat gezeigt",
+    "to show a feeling or quality"
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "prove",
+    "past": "proved",
+    "perf": "have proved",
+    "ing": "proving",
+    "inf": "prove"
+   },
+   "de": {
+    "pres": "ich beweise",
+    "past": "ich bewies",
+    "perf": "ich habe bewiesen",
+    "inf": "beweisen",
+    "sub": "dass ich beweise",
+    "imp": "beweise!"
+   },
+   "fa": {
+    "pres": "ثابت می‌کنم",
+    "past": "ثابت کردم",
+    "perf": "ثابت کرده‌ام",
+    "impf": "ثابت می‌کردم",
+    "fut": "ثابت خواهم کرد",
+    "sub": "ثابت کنم",
+    "imp": "ثابت کن!"
+   }
+  }
+ },
+ {
+  "id": "teoria",
+  "lv": "B1",
+  "topic": "Thinking and opinions",
+  "w": "la teoria",
+  "say": "te·o·rì·a",
+  "pos": "noun",
+  "en": "theory",
+  "de": "die Theorie",
+  "fa": "نظریه، تئوری",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "In [teoria] è facile.",
+    "en": "In theory it's easy.",
+    "de": "In der Theorie ist es einfach.",
+    "fa": "در تئوری آسان است."
+   },
+   {
+    "lv": "A2",
+    "it": "Per la patente ho studiato prima la [teoria].",
+    "en": "For my driving licence I studied the theory first.",
+    "de": "Für den Führerschein habe ich zuerst die Theorie gelernt.",
+    "fa": "برای گواهی‌نامه اول تئوری را خواندم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Secondo una [teoria] recente, dormire poco danneggerebbe la memoria.",
+    "en": "According to a recent theory, sleeping too little damages the memory.",
+    "de": "Nach einer neueren Theorie schadet zu wenig Schlaf dem Gedächtnis.",
+    "fa": "طبق نظریه‌ای جدید، کم‌خوابی به حافظه آسیب می‌زند."
+   }
+  ],
+  "fam": [
+   [
+    "teorico",
+    "theoretical",
+    "theoretisch",
+    "نظری"
+   ],
+   [
+    "in teoria",
+    "in theory",
+    "theoretisch",
+    "در تئوری"
+   ],
+   [
+    "la pratica",
+    "practice",
+    "die Praxis",
+    "عمل، تمرین"
+   ]
+  ],
+  "tip": {
+   "en": "Stress on the i: te-o-RI-a. “Tra la teoria e la pratica…” is a common way to say that things are harder in real life.",
+   "de": "Betont wird das i: te-o-RI-a. „Tra la teoria e la pratica …“ sagt man, wenn etwas in Wirklichkeit schwerer ist."
+  },
+  "it": [
+   [
+    "f",
+    "la teoria",
+    "le teorie",
+    "una teoria"
+   ]
+  ],
+  "de_f": [
+   [
+    "f",
+    "die Theorie",
+    "die Theorien",
+    "eine Theorie"
+   ]
+  ]
+ },
+ {
+  "id": "realta",
+  "lv": "B1",
+  "topic": "Thinking and opinions",
+  "w": "la realtà",
+  "say": "re·al·tà",
+  "pos": "noun",
+  "en": "reality",
+  "de": "die Realität, die Wirklichkeit",
+  "fa": "واقعیت",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "La [realtà] è diversa dai sogni.",
+    "en": "Reality is different from dreams.",
+    "de": "Die Realität ist anders als die Träume.",
+    "fa": "واقعیت با رؤیا فرق دارد."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Sembrava antipatico, ma in [realtà] era solo timido.",
+    "en": "He seemed unfriendly, but in reality he was just shy.",
+    "de": "Er wirkte unsympathisch, aber in Wirklichkeit war er nur schüchtern.",
+    "fa": "بداخلاق به نظر می‌رسید، ولی در واقع فقط خجالتی بود."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Bisogna accettare la [realtà], anche quando non è come vorremmo.",
+    "en": "We have to accept reality, even when it isn't as we would like.",
+    "de": "Man muss die Realität akzeptieren, auch wenn sie nicht so ist, wie wir es gern hätten.",
+    "fa": "باید واقعیت را پذیرفت، حتی وقتی آن‌طور که می‌خواهیم نیست."
+   }
+  ],
+  "fam": [
+   [
+    "reale",
+    "real; royal",
+    "real; königlich",
+    "واقعی؛ سلطنتی"
+   ],
+   [
+    "realizzare",
+    "to carry out, to make come true",
+    "verwirklichen",
+    "تحقق بخشیدن"
+   ],
+   [
+    "in realtà",
+    "actually, in fact",
+    "in Wirklichkeit, eigentlich",
+    "در واقع"
+   ]
+  ],
+  "tip": {
+   "en": "“In realtà” corrects an impression: it is the best translation of “actually” or “eigentlich”.",
+   "de": "„In realtà“ korrigiert einen Eindruck: Es ist die beste Übersetzung für „eigentlich“ oder „in Wirklichkeit“."
+  },
+  "it": [
+   [
+    "f",
+    "la realtà",
+    "le realtà",
+    "una realtà"
+   ]
+  ],
+  "de_f": [
+   [
+    "f",
+    "die Realität",
+    "die Realitäten",
+    "eine Realität"
+   ],
+   [
+    "f",
+    "die Wirklichkeit",
+    "die Wirklichkeiten",
+    "eine Wirklichkeit"
+   ]
+  ]
+ },
+ {
+  "id": "atteggiamento",
+  "lv": "B1",
+  "topic": "Thinking and opinions",
+  "w": "l'atteggiamento",
+  "say": "at·teg·gia·mén·to",
+  "pos": "noun",
+  "en": "attitude, behaviour",
+  "de": "die Haltung, die Einstellung",
+  "fa": "رفتار، نگرش",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Non mi piace il suo [atteggiamento].",
+    "en": "I don't like his attitude.",
+    "de": "Mir gefällt seine Haltung nicht.",
+    "fa": "از رفتارش خوشم نمی‌آید."
+   },
+   {
+    "lv": "A2",
+    "it": "Da quando ha cambiato [atteggiamento], tutto va meglio.",
+    "en": "Since he changed his attitude, everything has been going better.",
+    "de": "Seit er seine Einstellung geändert hat, läuft alles besser.",
+    "fa": "از وقتی رفتارش را عوض کرده، همه‌چیز بهتر شده است."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Con un [atteggiamento] positivo si affrontano meglio anche i problemi più seri.",
+    "en": "With a positive attitude you cope better with even the most serious problems.",
+    "de": "Mit einer positiven Einstellung bewältigt man auch ernstere Probleme besser.",
+    "fa": "با نگرش مثبت، با جدی‌ترین مشکلات هم بهتر می‌شود روبه‌رو شد."
+   }
+  ],
+  "fam": [
+   [
+    "il comportamento",
+    "behaviour",
+    "das Verhalten",
+    "رفتار"
+   ],
+   [
+    "l'attitudine",
+    "aptitude, talent",
+    "die Begabung, die Neigung",
+    "استعداد"
+   ],
+   [
+    "la mentalità",
+    "mentality",
+    "die Mentalität",
+    "طرز فکر"
+   ]
+  ],
+  "tip": {
+   "en": "False friend: “attitudine” is mainly a talent. For “attitude” use “atteggiamento”.",
+   "de": "Falscher Freund: „attitudine“ ist vor allem eine Begabung. „Einstellung, Haltung“ heißt „atteggiamento“."
+  },
+  "it": [
+   [
+    "m",
+    "l'atteggiamento",
+    "gli atteggiamenti",
+    "un atteggiamento"
+   ]
+  ],
+  "de_f": [
+   [
+    "f",
+    "die Haltung",
+    "die Haltungen",
+    "eine Haltung"
+   ],
+   [
+    "f",
+    "die Einstellung",
+    "die Einstellungen",
+    "eine Einstellung"
+   ]
+  ]
+ },
+ {
+  "id": "mentalita",
+  "lv": "B1",
+  "topic": "Thinking and opinions",
+  "w": "la mentalità",
+  "say": "men·ta·li·tà",
+  "pos": "noun",
+  "en": "mentality, mindset",
+  "de": "die Mentalität, die Denkweise",
+  "fa": "طرز فکر، ذهنیت",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "I miei zii hanno una [mentalità] aperta.",
+    "en": "My aunt and uncle are open-minded.",
+    "de": "Meine Tante und mein Onkel sind aufgeschlossen.",
+    "fa": "عمو و زن‌عمویم ذهن بازی دارند."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Vivendo all'estero ho conosciuto [mentalità] diverse.",
+    "en": "Living abroad I got to know different mentalities.",
+    "de": "Im Ausland habe ich verschiedene Mentalitäten kennengelernt.",
+    "fa": "در زندگی خارج از کشور با طرز فکرهای متفاوتی آشنا شدم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Ci vuole tempo perché la [mentalità] della gente cambi.",
+    "en": "It takes time for people's mindset to change.",
+    "de": "Es braucht Zeit, bis sich die Denkweise der Menschen ändert.",
+    "fa": "زمان می‌برد تا طرز فکر مردم عوض شود."
+   }
+  ],
+  "fam": [
+   [
+    "la mente",
+    "mind",
+    "der Geist, der Verstand",
+    "ذهن"
+   ],
+   [
+    "mentale",
+    "mental",
+    "mental, geistig",
+    "ذهنی"
+   ],
+   [
+    "di mentalità aperta",
+    "open-minded",
+    "aufgeschlossen",
+    "روشنفکر، با ذهن باز"
+   ]
+  ],
+  "tip": {
+   "en": "“Avere una mentalità aperta” is to be open-minded; the opposite is “una mentalità chiusa”. No change in the plural.",
+   "de": "„Avere una mentalità aperta“ heißt aufgeschlossen sein; das Gegenteil ist „una mentalità chiusa“. Im Plural unverändert."
+  },
+  "it": [
+   [
+    "f",
+    "la mentalità",
+    "le mentalità",
+    "una mentalità"
+   ]
+  ],
+  "de_f": [
+   [
+    "f",
+    "die Mentalität",
+    "die Mentalitäten",
+    "eine Mentalität"
+   ],
+   [
+    "f",
+    "die Denkweise",
+    "die Denkweisen",
+    "eine Denkweise"
+   ]
+  ]
+ },
+ {
+  "id": "preferenza",
+  "lv": "B1",
+  "topic": "Thinking and opinions",
+  "w": "la preferenza",
+  "say": "pre·fe·rèn·za",
+  "pos": "noun",
+  "en": "preference",
+  "de": "die Vorliebe, die Präferenz",
+  "fa": "ترجیح، اولویت",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Rosso o bianco? Hai una [preferenza]?",
+    "en": "Red or white? Do you have a preference?",
+    "de": "Rot oder weiß? Hast du eine Vorliebe?",
+    "fa": "قرمز یا سفید؟ کدام را ترجیح می‌دهی؟"
+   },
+   {
+    "lv": "A2",
+    "it": "La maestra non ha mai fatto [preferenze] tra gli alunni.",
+    "en": "The teacher never had favourites among the pupils.",
+    "de": "Die Lehrerin hat nie einen Schüler bevorzugt.",
+    "fa": "معلم هیچ‌وقت بین شاگردها فرق نگذاشت."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Mi dica se ha [preferenze] di orario, così prenoto il tavolo.",
+    "en": "Let me know if you have a preferred time, so I can book the table.",
+    "de": "Sagen Sie mir, ob Sie eine bestimmte Uhrzeit bevorzugen, dann reserviere ich den Tisch.",
+    "fa": "بفرمایید چه ساعتی را ترجیح می‌دهید تا میز را رزرو کنم."
+   }
+  ],
+  "fam": [
+   [
+    "preferire",
+    "to prefer",
+    "vorziehen, lieber mögen",
+    "ترجیح دادن"
+   ],
+   [
+    "preferito",
+    "favourite",
+    "Lieblings-",
+    "مورد علاقه"
+   ],
+   [
+    "di preferenza",
+    "preferably",
+    "vorzugsweise",
+    "ترجیحاً"
+   ]
+  ],
+  "tip": {
+   "en": "“Fare preferenze” means to treat some people better than others. For your favourite thing use “preferito”: “il mio film preferito”.",
+   "de": "„Fare preferenze“ heißt jemanden bevorzugen. Für Lieblingsdinge sagt man „preferito“: „il mio film preferito“."
+  },
+  "it": [
+   [
+    "f",
+    "la preferenza",
+    "le preferenze",
+    "una preferenza"
+   ]
+  ],
+  "de_f": [
+   [
+    "f",
+    "die Vorliebe",
+    "die Vorlieben",
+    "eine Vorliebe"
+   ],
+   [
+    "f",
+    "die Präferenz",
+    "die Präferenzen",
+    "eine Präferenz"
+   ]
+  ]
+ },
+ {
+  "id": "proposta",
+  "lv": "B1",
+  "topic": "Thinking and opinions",
+  "w": "la proposta",
+  "say": "pro·pó·sta",
+  "pos": "noun",
+  "en": "proposal, suggestion",
+  "de": "der Vorschlag, das Angebot",
+  "fa": "پیشنهاد",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Ho una [proposta]: andiamo al lago!",
+    "en": "I have a suggestion: let's go to the lake!",
+    "de": "Ich habe einen Vorschlag: Fahren wir an den See!",
+    "fa": "یک پیشنهاد دارم: برویم کنار دریاچه!"
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Hanno accettato subito la nostra [proposta].",
+    "en": "They accepted our proposal at once.",
+    "de": "Sie haben unseren Vorschlag sofort angenommen.",
+    "fa": "فوراً پیشنهاد ما را قبول کردند."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Se mi arrivasse una [proposta] di lavoro all'estero, la valuterei seriamente.",
+    "en": "If I got a job offer abroad, I would consider it seriously.",
+    "de": "Wenn ich ein Jobangebot aus dem Ausland bekäme, würde ich es ernsthaft prüfen.",
+    "fa": "اگر پیشنهاد کاری از خارج به من می‌رسید، جدی به آن فکر می‌کردم."
+   }
+  ],
+  "fam": [
+   [
+    "proporre",
+    "to propose, to suggest",
+    "vorschlagen",
+    "پیشنهاد کردن"
+   ],
+   [
+    "la proposta di matrimonio",
+    "marriage proposal",
+    "der Heiratsantrag",
+    "پیشنهاد ازدواج، خواستگاری"
+   ],
+   [
+    "il suggerimento",
+    "suggestion, tip",
+    "der Vorschlag, der Tipp",
+    "پیشنهاد، توصیه"
+   ]
+  ],
+  "tip": {
+   "en": "The verb is “proporre”: “ti propongo una cosa”. You “make” a proposal with “fare”: “fare una proposta”.",
+   "de": "Das Verb ist „proporre“: „ti propongo una cosa“. Einen Vorschlag „macht“ man auch im Italienischen: „fare una proposta“."
+  },
+  "it": [
+   [
+    "f",
+    "la proposta",
+    "le proposte",
+    "una proposta"
+   ]
+  ],
+  "de_f": [
+   [
+    "m",
+    "der Vorschlag",
+    "die Vorschläge",
+    "ein Vorschlag"
+   ],
+   [
+    "n",
+    "das Angebot",
+    "die Angebote",
+    "ein Angebot"
+   ]
+  ]
+ },
+ {
+  "id": "proporre",
+  "lv": "B1",
+  "topic": "Thinking and opinions",
+  "w": "proporre",
+  "say": "pro·pór·re",
+  "pos": "verb",
+  "en": "to propose, to suggest",
+  "de": "vorschlagen",
+  "fa": "پیشنهاد کردن",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "[Propongo] una pausa: chi vuole un caffè?",
+    "en": "I suggest a break: who wants a coffee?",
+    "de": "Ich schlage eine Pause vor: Wer möchte einen Kaffee?",
+    "fa": "پیشنهاد می‌کنم استراحت کنیم: کی قهوه می‌خواهد؟"
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Karim [ha proposto] di andare a teatro sabato.",
+    "en": "Karim suggested going to the theatre on Saturday.",
+    "de": "Karim hat vorgeschlagen, am Samstag ins Theater zu gehen.",
+    "fa": "کریم پیشنهاد کرد شنبه به تئاتر برویم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "[Proporrei] che ognuno portasse qualcosa da mangiare.",
+    "en": "I would suggest that everyone bring something to eat.",
+    "de": "Ich würde vorschlagen, dass jeder etwas zu essen mitbringt.",
+    "fa": "پیشنهاد می‌کنم هرکس چیزی برای خوردن بیاورد."
+   },
+   {
+    "lv": "A2",
+    "it": "Che cosa mi [proponi] per cena?",
+    "en": "What do you suggest for dinner?",
+    "de": "Was schlägst du mir zum Abendessen vor?",
+    "fa": "برای شام چه پیشنهادی داری؟"
+   }
+  ],
+  "fam": [
+   [
+    "la proposta",
+    "proposal",
+    "der Vorschlag",
+    "پیشنهاد"
+   ],
+   [
+    "suggerire",
+    "to suggest",
+    "vorschlagen, raten",
+    "پیشنهاد کردن"
+   ],
+   [
+    "il proposito",
+    "intention, resolution",
+    "der Vorsatz",
+    "قصد، تصمیم"
+   ]
+  ],
+  "tip": {
+   "en": "Conjugated like “porre”: propongo, proponi, propone, proposto. Say “proporre di” + infinitive.",
+   "de": "Konjugiert wie „porre“: propongo, proponi, propone, proposto. Man sagt „proporre di“ + Infinitiv."
+  },
+  "v": {
+   "base": "proporre",
+   "aux": "avere",
+   "pp": "proposto",
+   "ger": "proponendo"
+  },
+  "de_v": [
+   [
+    "vorschlagen",
+    "er schlägt vor",
+    "er schlug vor",
+    "er hat vorgeschlagen",
+    ""
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "suggest",
+    "past": "suggested",
+    "perf": "have suggested",
+    "ing": "suggesting",
+    "inf": "suggest"
+   },
+   "de": {
+    "pres": "ich schlage vor",
+    "past": "ich schlug vor",
+    "perf": "ich habe vorgeschlagen",
+    "inf": "vorschlagen",
+    "sub": "dass ich vorschlage",
+    "imp": "schlag vor!"
+   },
+   "fa": {
+    "pres": "پیشنهاد می‌کنم",
+    "past": "پیشنهاد کردم",
+    "perf": "پیشنهاد کرده‌ام",
+    "impf": "پیشنهاد می‌کردم",
+    "fut": "پیشنهاد خواهم کرد",
+    "sub": "پیشنهاد کنم",
+    "imp": "پیشنهاد کن!"
+   }
+  }
+ },
+ {
+  "id": "suggerire",
+  "lv": "B1",
+  "topic": "Thinking and opinions",
+  "w": "suggerire",
+  "say": "sug·ge·rì·re",
+  "pos": "verb",
+  "en": "to suggest, to recommend; to prompt",
+  "de": "vorschlagen, raten; vorsagen",
+  "fa": "پیشنهاد کردن، توصیه کردن؛ رساندن جواب",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Che vino mi [suggerisce]?",
+    "en": "Which wine do you recommend, please?",
+    "de": "Welchen Wein empfehlen Sie mir?",
+    "fa": "چه شرابی پیشنهاد می‌کنید؟"
+   },
+   {
+    "lv": "A2",
+    "it": "Durante il compito Sara mi [ha suggerito] la risposta.",
+    "en": "During the test Sara whispered the answer to me.",
+    "de": "Bei der Klassenarbeit hat Sara mir die Antwort vorgesagt.",
+    "fa": "سر امتحان سارا جواب را به من رساند."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Ti [suggerirei] di prenotare con almeno un mese di anticipo.",
+    "en": "I would suggest booking at least a month in advance.",
+    "de": "Ich würde dir raten, mindestens einen Monat im Voraus zu buchen.",
+    "fa": "پیشنهاد می‌کنم دست‌کم یک ماه زودتر رزرو کنی."
+   },
+   {
+    "lv": "A2",
+    "it": "Il medico mi [ha suggerito] di camminare ogni giorno.",
+    "en": "The doctor suggested that I walk every day.",
+    "de": "Der Arzt hat mir geraten, jeden Tag spazieren zu gehen.",
+    "fa": "دکتر به من توصیه کرد هر روز پیاده‌روی کنم."
+   }
+  ],
+  "fam": [
+   [
+    "il suggerimento",
+    "suggestion, tip",
+    "der Vorschlag, der Tipp",
+    "پیشنهاد، توصیه"
+   ],
+   [
+    "consigliare",
+    "to advise",
+    "raten, empfehlen",
+    "توصیه کردن"
+   ],
+   [
+    "proporre",
+    "to propose",
+    "vorschlagen",
+    "پیشنهاد کردن"
+   ]
+  ],
+  "tip": {
+   "en": "Pattern: “suggerire a qualcuno di fare qualcosa”. At school “suggerire” means whispering the answer to a classmate.",
+   "de": "Muster: „suggerire a qualcuno di fare qualcosa“. In der Schule heißt „suggerire“ vorsagen."
+  },
+  "v": {
+   "base": "suggerire",
+   "aux": "avere",
+   "pp": "suggerito",
+   "ger": "suggerendo",
+   "isc": true
+  },
+  "de_v": [
+   [
+    "vorschlagen",
+    "er schlägt vor",
+    "er schlug vor",
+    "er hat vorgeschlagen",
+    ""
+   ],
+   [
+    "vorsagen",
+    "er sagt vor",
+    "er sagte vor",
+    "er hat vorgesagt",
+    "to whisper the answer"
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "suggest",
+    "past": "suggested",
+    "perf": "have suggested",
+    "ing": "suggesting",
+    "inf": "suggest"
+   },
+   "de": {
+    "pres": "ich schlage vor",
+    "past": "ich schlug vor",
+    "perf": "ich habe vorgeschlagen",
+    "inf": "vorschlagen",
+    "sub": "dass ich vorschlage",
+    "imp": "schlag vor!"
+   },
+   "fa": {
+    "pres": "پیشنهاد می‌کنم",
+    "past": "پیشنهاد کردم",
+    "perf": "پیشنهاد کرده‌ام",
+    "impf": "پیشنهاد می‌کردم",
+    "fut": "پیشنهاد خواهم کرد",
+    "sub": "پیشنهاد کنم",
+    "imp": "پیشنهاد کن!"
+   }
+  }
+ },
+ {
+  "id": "suggerimento",
+  "lv": "B1",
+  "topic": "Thinking and opinions",
+  "w": "il suggerimento",
+  "say": "sug·ge·ri·mén·to",
+  "pos": "noun",
+  "en": "suggestion, tip",
+  "de": "der Vorschlag, der Tipp",
+  "fa": "پیشنهاد، توصیه",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Hai un [suggerimento] per il regalo?",
+    "en": "Do you have a suggestion for the present?",
+    "de": "Hast du einen Tipp für das Geschenk?",
+    "fa": "برای هدیه پیشنهادی داری؟"
+   },
+   {
+    "lv": "A2",
+    "it": "Grazie al tuo [suggerimento] abbiamo trovato un ristorante ottimo.",
+    "en": "Thanks to your tip we found an excellent restaurant.",
+    "de": "Dank deines Tipps haben wir ein ausgezeichnetes Restaurant gefunden.",
+    "fa": "به لطف پیشنهاد تو یک رستوران عالی پیدا کردیم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Sono aperto a qualsiasi [suggerimento] che possa migliorare il nostro servizio.",
+    "en": "I'm open to any suggestion that could improve our service.",
+    "de": "Ich bin offen für jeden Vorschlag, der unseren Service verbessern könnte.",
+    "fa": "از هر پیشنهادی که خدماتمان را بهتر کند استقبال می‌کنم."
+   }
+  ],
+  "fam": [
+   [
+    "suggerire",
+    "to suggest",
+    "vorschlagen",
+    "پیشنهاد کردن"
+   ],
+   [
+    "il consiglio",
+    "advice",
+    "der Rat",
+    "توصیه، نصیحت"
+   ],
+   [
+    "la proposta",
+    "proposal",
+    "der Vorschlag",
+    "پیشنهاد"
+   ]
+  ],
+  "tip": {
+   "en": "Softer than “consiglio”: it is an idea you are free to ignore. In quizzes and apps it can also mean a hint.",
+   "de": "Sanfter als „consiglio“: eine Idee, die man auch ablehnen kann. In Quizspielen und Apps ist es auch ein Hinweis."
+  },
+  "it": [
+   [
+    "m",
+    "il suggerimento",
+    "i suggerimenti",
+    "un suggerimento"
+   ]
+  ],
+  "de_f": [
+   [
+    "m",
+    "der Vorschlag",
+    "die Vorschläge",
+    "ein Vorschlag"
+   ],
+   [
+    "m",
+    "der Tipp",
+    "die Tipps",
+    "ein Tipp"
+   ]
+  ]
+ },
+ {
+  "id": "raccomandare",
+  "lv": "B1",
+  "topic": "Thinking and opinions",
+  "w": "raccomandare",
+  "say": "rac·co·man·dà·re",
+  "pos": "verb",
+  "en": "to recommend, to urge",
+  "de": "empfehlen, ans Herz legen",
+  "fa": "توصیه کردن، سفارش کردن",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Vi [raccomando] il pesce, è freschissimo.",
+    "en": "I recommend the fish, it's very fresh.",
+    "de": "Ich empfehle euch den Fisch, er ist ganz frisch.",
+    "fa": "ماهی را توصیه می‌کنم، خیلی تازه است."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Mia madre mi [ha raccomandato] di non fare tardi.",
+    "en": "My mother urged me not to be late.",
+    "de": "Meine Mutter hat mir ans Herz gelegt, nicht zu spät zu kommen.",
+    "fa": "مادرم سفارش کرد که دیر نکنم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "È il dentista che mi [ha raccomandato] una collega di mia moglie.",
+    "en": "He's the dentist that a colleague of my wife's recommended to me.",
+    "de": "Das ist der Zahnarzt, den mir eine Kollegin meiner Frau empfohlen hat.",
+    "fa": "این همان دندانپزشکی است که یکی از همکاران همسرم به من توصیه کرد."
+   },
+   {
+    "lv": "B1",
+    "it": "Si [raccomanda] ai passeggeri di arrivare due ore prima della partenza.",
+    "en": "Passengers are advised to arrive two hours before departure.",
+    "de": "Den Passagieren wird empfohlen, zwei Stunden vor dem Abflug da zu sein.",
+    "fa": "به مسافران توصیه می‌شود دو ساعت قبل از حرکت حاضر باشند."
+   }
+  ],
+  "fam": [
+   [
+    "la raccomandazione",
+    "recommendation",
+    "die Empfehlung",
+    "توصیه، سفارش"
+   ],
+   [
+    "mi raccomando!",
+    "please, be sure to!",
+    "denk bitte daran!",
+    "سفارش نکنم ها! یادت نرود!"
+   ],
+   [
+    "consigliare",
+    "to advise, to recommend",
+    "raten, empfehlen",
+    "توصیه کردن"
+   ]
+  ],
+  "tip": {
+   "en": "For films and restaurants Italians usually say “consigliare”. “Mi raccomando!” is a warm warning: please don't forget!",
+   "de": "Bei Filmen und Restaurants sagt man meist „consigliare“. „Mi raccomando!“ ist eine liebevolle Mahnung: Vergiss es bitte nicht!"
+  },
+  "v": {
+   "base": "raccomandare",
+   "aux": "avere",
+   "pp": "raccomandato",
+   "ger": "raccomandando"
+  },
+  "de_v": [
+   [
+    "empfehlen",
+    "er empfiehlt",
+    "er empfahl",
+    "er hat empfohlen",
+    ""
+   ],
+   [
+    "ans Herz legen",
+    "er legt ans Herz",
+    "er legte ans Herz",
+    "er hat ans Herz gelegt",
+    "to urge someone to do something"
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "recommend",
+    "past": "recommended",
+    "perf": "have recommended",
+    "ing": "recommending",
+    "inf": "recommend"
+   },
+   "de": {
+    "pres": "ich empfehle",
+    "past": "ich empfahl",
+    "perf": "ich habe empfohlen",
+    "inf": "empfehlen",
+    "sub": "dass ich empfehle",
+    "imp": "empfiehl!"
+   },
+   "fa": {
+    "pres": "توصیه می‌کنم",
+    "past": "توصیه کردم",
+    "perf": "توصیه کرده‌ام",
+    "impf": "توصیه می‌کردم",
+    "fut": "توصیه خواهم کرد",
+    "sub": "توصیه کنم",
+    "imp": "توصیه کن!"
+   }
+  }
+ },
+ {
+  "id": "raccomandazione",
+  "lv": "B1",
+  "topic": "Thinking and opinions",
+  "w": "la raccomandazione",
+  "say": "rac·co·man·da·zió·ne",
+  "pos": "noun",
+  "en": "recommendation, advice",
+  "de": "die Empfehlung, die Ermahnung",
+  "fa": "توصیه، سفارش",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Segui le [raccomandazioni] del medico!",
+    "en": "Follow the doctor's recommendations!",
+    "de": "Folge den Empfehlungen des Arztes!",
+    "fa": "به توصیه‌های دکتر عمل کن!"
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Prima del viaggio mia madre mi ha fatto mille [raccomandazioni].",
+    "en": "Before the trip my mother gave me endless advice.",
+    "de": "Vor der Reise hat meine Mutter mich tausendmal ermahnt.",
+    "fa": "قبل از سفر مادرم هزار جور سفارش کرد."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Ha trovato lavoro per merito suo, senza nessuna [raccomandazione].",
+    "en": "He found a job on his own merit, without anyone pulling strings.",
+    "de": "Er hat die Stelle aus eigener Kraft bekommen, ganz ohne Beziehungen.",
+    "fa": "با لیاقت خودش کار پیدا کرد، بدون هیچ پارتی‌بازی."
+   }
+  ],
+  "fam": [
+   [
+    "raccomandare",
+    "to recommend",
+    "empfehlen",
+    "توصیه کردن"
+   ],
+   [
+    "la lettera di raccomandazione",
+    "letter of recommendation",
+    "das Empfehlungsschreiben",
+    "توصیه‌نامه"
+   ],
+   [
+    "la raccomandata",
+    "registered letter",
+    "das Einschreiben",
+    "نامه‌ی سفارشی"
+   ]
+  ],
+  "tip": {
+   "en": "Careful: in the world of work “una raccomandazione” often means using contacts to get a job, which is not a compliment.",
+   "de": "Vorsicht: In der Arbeitswelt heißt „una raccomandazione“ oft, eine Stelle durch Beziehungen zu bekommen. Das ist kein Kompliment."
+  },
+  "it": [
+   [
+    "f",
+    "la raccomandazione",
+    "le raccomandazioni",
+    "una raccomandazione"
+   ]
+  ],
+  "de_f": [
+   [
+    "f",
+    "die Empfehlung",
+    "die Empfehlungen",
+    "eine Empfehlung"
+   ],
+   [
+    "f",
+    "die Ermahnung",
+    "die Ermahnungen",
+    "eine Ermahnung"
+   ]
+  ]
+ },
+ {
+  "id": "decisione",
+  "lv": "B1",
+  "topic": "Thinking and opinions",
+  "w": "la decisione",
+  "say": "de·ci·sió·ne",
+  "pos": "noun",
+  "en": "decision",
+  "de": "die Entscheidung",
+  "fa": "تصمیم",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "È una [decisione] difficile.",
+    "en": "It's a difficult decision.",
+    "de": "Das ist eine schwierige Entscheidung.",
+    "fa": "تصمیم سختی است."
+   },
+   {
+    "lv": "A2",
+    "it": "Ieri abbiamo preso una [decisione] importante.",
+    "en": "Yesterday we made an important decision.",
+    "de": "Gestern haben wir eine wichtige Entscheidung getroffen.",
+    "fa": "دیروز تصمیم مهمی گرفتیم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Qualunque [decisione] tu prenda, avrai il mio appoggio.",
+    "en": "Whatever decision you make, you'll have my support.",
+    "de": "Welche Entscheidung du auch triffst, ich unterstütze dich.",
+    "fa": "هر تصمیمی بگیری، از تو حمایت می‌کنم."
+   }
+  ],
+  "fam": [
+   [
+    "decidere",
+    "to decide",
+    "entscheiden",
+    "تصمیم گرفتن"
+   ],
+   [
+    "prendere una decisione",
+    "to make a decision",
+    "eine Entscheidung treffen",
+    "تصمیم گرفتن"
+   ],
+   [
+    "deciso",
+    "determined",
+    "entschlossen",
+    "مصمم"
+   ]
+  ],
+  "tip": {
+   "en": "In Italian you “take” a decision: “prendere una decisione”, not “fare”. In German you “meet” it: treffen.",
+   "de": "Im Italienischen „nimmt“ man eine Entscheidung: „prendere una decisione“, nicht „fare“."
+  },
+  "it": [
+   [
+    "f",
+    "la decisione",
+    "le decisioni",
+    "una decisione"
+   ]
+  ],
+  "de_f": [
+   [
+    "f",
+    "die Entscheidung",
+    "die Entscheidungen",
+    "eine Entscheidung"
+   ]
+  ]
+ },
+ {
+  "id": "indeciso",
+  "lv": "B1",
+  "topic": "Thinking and opinions",
+  "w": "indeciso",
+  "w2": "indecisa",
+  "say": "in·de·cì·so",
+  "pos": "adjective",
+  "en": "undecided, indecisive",
+  "de": "unentschlossen, unschlüssig",
+  "fa": "مردد، دودل",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Sono [indecisa] tra il vestito rosso e quello blu.",
+    "en": "I can't decide between the red dress and the blue one.",
+    "de": "Ich bin unschlüssig zwischen dem roten und dem blauen Kleid.",
+    "fa": "بین لباس قرمز و آبی مردد هستم."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Eravamo [indecisi] e alla fine non siamo partiti.",
+    "en": "We were undecided and in the end we didn't leave.",
+    "de": "Wir waren unentschlossen und sind am Ende nicht gefahren.",
+    "fa": "مردد بودیم و آخرش نرفتیم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Chi è ancora [indeciso] potrebbe chiedere consiglio a un esperto.",
+    "en": "Anyone who is still undecided could ask an expert for advice.",
+    "de": "Wer noch unentschlossen ist, könnte einen Experten um Rat fragen.",
+    "fa": "کسی که هنوز مردد است می‌تواند از یک کارشناس مشورت بگیرد."
+   }
+  ],
+  "fam": [
+   [
+    "decidere",
+    "to decide",
+    "entscheiden",
+    "تصمیم گرفتن"
+   ],
+   [
+    "l'indecisione",
+    "indecision",
+    "die Unentschlossenheit",
+    "دودلی، تردید"
+   ],
+   [
+    "deciso",
+    "determined",
+    "entschlossen",
+    "مصمم"
+   ]
+  ],
+  "tip": {
+   "en": "For two choices use “indeciso tra… e…”. For a yes-or-no question: “sono indeciso se partire o no”.",
+   "de": "Bei zwei Möglichkeiten sagt man „indeciso tra … e …“, bei Ja oder Nein: „sono indeciso se partire o no“."
+  },
+  "adj": [
+   [
+    "m",
+    "indeciso",
+    "indecisi"
+   ],
+   [
+    "f",
+    "indecisa",
+    "indecise"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein unentschlossener Kunde"
+   ],
+   [
+    "f",
+    "eine unentschlossene Kundin"
+   ],
+   [
+    "n",
+    "ein unentschlossenes Kind"
+   ]
+  ],
+  "de_comp": "unentschlossen, unentschlossener, am unentschlossensten"
+ },
+ {
+  "id": "esitare",
+  "lv": "B1",
+  "topic": "Thinking and opinions",
+  "w": "esitare",
+  "say": "e·si·tà·re",
+  "pos": "verb",
+  "en": "to hesitate",
+  "de": "zögern",
+  "fa": "تردید کردن، درنگ کردن",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Perché [esiti]? Vieni con noi!",
+    "en": "Why are you hesitating? Come with us!",
+    "de": "Warum zögerst du? Komm mit uns!",
+    "fa": "چرا تردید می‌کنی؟ با ما بیا!"
+   },
+   {
+    "lv": "A2",
+    "it": "[Ho esitato] un momento prima di rispondere.",
+    "en": "I hesitated for a moment before answering.",
+    "de": "Ich habe einen Moment gezögert, bevor ich geantwortet habe.",
+    "fa": "قبل از جواب دادن یک لحظه تردید کردم."
+   },
+   {
+    "lv": "B1",
+    "it": "Se avete bisogno di qualcosa, non [esitate] a contattarci.",
+    "en": "If you need anything, don't hesitate to contact us.",
+    "de": "Wenn Sie etwas brauchen, zögern Sie nicht, uns zu kontaktieren.",
+    "fa": "اگر به چیزی نیاز داشتید، بی‌تعارف با ما تماس بگیرید."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Al suo posto non [esiterei] ad accettare.",
+    "en": "In his place I wouldn't hesitate to accept.",
+    "de": "An seiner Stelle würde ich nicht zögern anzunehmen.",
+    "fa": "اگر جای او بودم، در قبول کردن تردید نمی‌کردم."
+   }
+  ],
+  "fam": [
+   [
+    "l'esitazione",
+    "hesitation",
+    "das Zögern",
+    "تردید، درنگ"
+   ],
+   [
+    "senza esitare",
+    "without hesitating",
+    "ohne zu zögern",
+    "بی‌درنگ"
+   ],
+   [
+    "indeciso",
+    "undecided",
+    "unentschlossen",
+    "مردد"
+   ]
+  ],
+  "tip": {
+   "en": "“Non esiti a contattarmi” is the standard closing in formal emails. Before an infinitive it takes “a”.",
+   "de": "„Non esiti a contattarmi“ ist der Standardsatz am Ende formeller E-Mails. Vor dem Infinitiv steht „a“."
+  },
+  "v": {
+   "base": "esitare",
+   "aux": "avere",
+   "pp": "esitato",
+   "ger": "esitando"
+  },
+  "de_v": [
+   [
+    "zögern",
+    "er zögert",
+    "er zögerte",
+    "er hat gezögert",
+    ""
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "hesitate",
+    "past": "hesitated",
+    "perf": "have hesitated",
+    "ing": "hesitating",
+    "inf": "hesitate"
+   },
+   "de": {
+    "pres": "ich zögere",
+    "past": "ich zögerte",
+    "perf": "ich habe gezögert",
+    "inf": "zögern",
+    "sub": "dass ich zögere",
+    "imp": "zögere!"
+   },
+   "fa": {
+    "pres": "تردید می‌کنم",
+    "past": "تردید کردم",
+    "perf": "تردید کرده‌ام",
+    "impf": "تردید می‌کردم",
+    "fut": "تردید خواهم کرد",
+    "sub": "تردید کنم",
+    "imp": "تردید کن!"
+   }
+  }
+ },
+ {
+  "id": "argomentare",
+  "lv": "B1",
+  "topic": "Thinking and opinions",
+  "w": "argomentare",
+  "say": "ar·go·men·tà·re",
+  "pos": "verb",
+  "en": "to argue (a point), to give reasons",
+  "de": "argumentieren, begründen",
+  "fa": "استدلال کردن",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Lei [argomenta] sempre molto bene.",
+    "en": "She always argues her points very well.",
+    "de": "Sie argumentiert immer sehr gut.",
+    "fa": "او همیشه خیلی خوب استدلال می‌کند."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Nel tema [ho argomentato] la mia opinione con tre esempi.",
+    "en": "In the essay I supported my opinion with three examples.",
+    "de": "Im Aufsatz habe ich meine Meinung mit drei Beispielen begründet.",
+    "fa": "در انشا نظرم را با سه مثال توضیح و استدلال کردم."
+   },
+   {
+    "lv": "B1",
+    "it": "Non basta dire che non sei d'accordo, dovresti [argomentare].",
+    "en": "It's not enough to say that you disagree, you should give your reasons.",
+    "de": "Es reicht nicht zu sagen, dass du nicht einverstanden bist, du solltest es begründen.",
+    "fa": "کافی نیست بگویی موافق نیستی، باید دلیل بیاوری."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "L'avvocato [ha argomentato] che la prova non era valida.",
+    "en": "The lawyer argued that the evidence was not valid.",
+    "de": "Der Anwalt argumentierte, dass der Beweis nicht gültig sei.",
+    "fa": "وکیل استدلال کرد که مدرک معتبر نیست."
+   }
+  ],
+  "fam": [
+   [
+    "l'argomento",
+    "topic; argument",
+    "das Thema; das Argument",
+    "موضوع؛ استدلال"
+   ],
+   [
+    "l'argomentazione",
+    "line of argument",
+    "die Argumentation",
+    "استدلال"
+   ],
+   [
+    "discutere",
+    "to discuss, to argue",
+    "diskutieren, streiten",
+    "بحث کردن"
+   ]
+  ],
+  "tip": {
+   "en": "It never means to quarrel: that is “litigare”. And “l'argomento” is most often simply the topic.",
+   "de": "Es heißt nie streiten, das ist „litigare“. Und „l'argomento“ ist meistens einfach das Thema."
+  },
+  "v": {
+   "base": "argomentare",
+   "aux": "avere",
+   "pp": "argomentato",
+   "ger": "argomentando"
+  },
+  "de_v": [
+   [
+    "argumentieren",
+    "er argumentiert",
+    "er argumentierte",
+    "er hat argumentiert",
+    ""
+   ],
+   [
+    "begründen",
+    "er begründet",
+    "er begründete",
+    "er hat begründet",
+    "to back up an opinion"
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "argue",
+    "past": "argued",
+    "perf": "have argued",
+    "ing": "arguing",
+    "inf": "argue"
+   },
+   "de": {
+    "pres": "ich argumentiere",
+    "past": "ich argumentierte",
+    "perf": "ich habe argumentiert",
+    "inf": "argumentieren",
+    "sub": "dass ich argumentiere",
+    "imp": "argumentiere!"
+   },
+   "fa": {
+    "pres": "استدلال می‌کنم",
+    "past": "استدلال کردم",
+    "perf": "استدلال کرده‌ام",
+    "impf": "استدلال می‌کردم",
+    "fut": "استدلال خواهم کرد",
+    "sub": "استدلال کنم",
+    "imp": "استدلال کن!"
+   }
+  }
+ },
+ {
+  "id": "convinto",
+  "lv": "B1",
+  "topic": "Thinking and opinions",
+  "w": "convinto",
+  "w2": "convinta",
+  "say": "con·vìn·to",
+  "pos": "adjective",
+  "en": "convinced, sure",
+  "de": "überzeugt",
+  "fa": "مطمئن، قانع",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Non sono [convinto] di questo colore.",
+    "en": "I'm not convinced about this colour.",
+    "de": "Ich bin von dieser Farbe nicht überzeugt.",
+    "fa": "از این رنگ مطمئن نیستم."
+   },
+   {
+    "lv": "A2",
+    "it": "Ero [convinta] di avere spento il forno.",
+    "en": "I was convinced I had turned off the oven.",
+    "de": "Ich war überzeugt, dass ich den Ofen ausgeschaltet hatte.",
+    "fa": "مطمئن بودم که فر را خاموش کرده‌ام."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "I miei genitori sono [convinti] che io abbia fatto la scelta giusta.",
+    "en": "My parents are convinced that I made the right choice.",
+    "de": "Meine Eltern sind überzeugt, dass ich die richtige Entscheidung getroffen habe.",
+    "fa": "پدر و مادرم مطمئن‌اند که انتخاب درستی کرده‌ام."
+   }
+  ],
+  "fam": [
+   [
+    "convincere",
+    "to convince",
+    "überzeugen",
+    "قانع کردن"
+   ],
+   [
+    "convincente",
+    "convincing",
+    "überzeugend",
+    "قانع‌کننده"
+   ],
+   [
+    "la convinzione",
+    "conviction, belief",
+    "die Überzeugung",
+    "باور، اعتقاد"
+   ]
+  ],
+  "tip": {
+   "en": "“Convinto di” + noun or infinitive, “convinto che” + subjunctive. It comes from “convincere”.",
+   "de": "„Convinto di“ + Nomen oder Infinitiv, „convinto che“ + Congiuntivo. Es kommt von „convincere“."
+  },
+  "adj": [
+   [
+    "m",
+    "convinto",
+    "convinti"
+   ],
+   [
+    "f",
+    "convinta",
+    "convinte"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein überzeugter Vegetarier"
+   ],
+   [
+    "f",
+    "eine überzeugte Vegetarierin"
+   ],
+   [
+    "n",
+    "ein überzeugtes Publikum"
+   ]
+  ],
+  "de_comp": "überzeugt, überzeugter, am überzeugtesten"
+ },
+ {
+  "id": "convinzione",
+  "lv": "B1",
+  "topic": "Thinking and opinions",
+  "w": "la convinzione",
+  "say": "con·vin·zió·ne",
+  "pos": "noun",
+  "en": "conviction, belief",
+  "de": "die Überzeugung",
+  "fa": "باور، اعتقاد",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Lui parla con [convinzione].",
+    "en": "He speaks with conviction.",
+    "de": "Er spricht mit Überzeugung.",
+    "fa": "او با اطمینان حرف می‌زند."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Mio nonno non ha mai cambiato le sue [convinzioni].",
+    "en": "My grandfather never changed his beliefs.",
+    "de": "Mein Großvater hat seine Überzeugungen nie geändert.",
+    "fa": "پدربزرگم هیچ‌وقت باورهایش را عوض نکرد."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Ho la [convinzione] che viaggiare renda le persone più tolleranti.",
+    "en": "It is my firm belief that travelling makes people more tolerant.",
+    "de": "Ich bin der Überzeugung, dass Reisen die Menschen toleranter macht.",
+    "fa": "باور دارم که سفر آدم‌ها را بردبارتر می‌کند."
+   }
+  ],
+  "fam": [
+   [
+    "convincere",
+    "to convince",
+    "überzeugen",
+    "قانع کردن"
+   ],
+   [
+    "convinto",
+    "convinced",
+    "überzeugt",
+    "مطمئن، قانع"
+   ],
+   [
+    "la fede",
+    "faith",
+    "der Glaube",
+    "ایمان"
+   ]
+  ],
+  "tip": {
+   "en": "In the plural, “convinzioni” are a person's beliefs and values: “convinzioni politiche, religiose”.",
+   "de": "Im Plural sind „convinzioni“ die Ansichten und Werte eines Menschen: „convinzioni politiche, religiose“."
+  },
+  "it": [
+   [
+    "f",
+    "la convinzione",
+    "le convinzioni",
+    "una convinzione"
+   ]
+  ],
+  "de_f": [
+   [
+    "f",
+    "die Überzeugung",
+    "die Überzeugungen",
+    "eine Überzeugung"
+   ]
+  ]
+ },
+ {
+  "id": "equivoco",
+  "lv": "B1",
+  "topic": "Thinking and opinions",
+  "w": "l'equivoco",
+  "say": "e·quì·vo·co",
+  "pos": "noun",
+  "en": "misunderstanding",
+  "de": "das Missverständnis",
+  "fa": "سوءتفاهم",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Scusami, è solo un [equivoco]!",
+    "en": "Sorry, it's just a misunderstanding!",
+    "de": "Entschuldige, das ist nur ein Missverständnis!",
+    "fa": "ببخشید، فقط یک سوءتفاهم است!"
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Abbiamo litigato per un [equivoco] sull'orario.",
+    "en": "We argued because of a misunderstanding about the time.",
+    "de": "Wir haben uns wegen eines Missverständnisses über die Uhrzeit gestritten.",
+    "fa": "به خاطر یک سوءتفاهم سر ساعت دعوایمان شد."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Per evitare [equivoci], sarebbe meglio che tu glielo scrivessi.",
+    "en": "To avoid misunderstandings, it would be better if you wrote to him about it.",
+    "de": "Um Missverständnisse zu vermeiden, wäre es besser, wenn du es ihm schreibst.",
+    "fa": "برای جلوگیری از سوءتفاهم، بهتر است برایش بنویسی."
+   }
+  ],
+  "fam": [
+   [
+    "il malinteso",
+    "misunderstanding",
+    "das Missverständnis",
+    "سوءتفاهم"
+   ],
+   [
+    "chiarire un equivoco",
+    "to clear up a misunderstanding",
+    "ein Missverständnis aufklären",
+    "برطرف کردن سوءتفاهم"
+   ],
+   [
+    "equivocare",
+    "to misunderstand",
+    "missverstehen",
+    "اشتباه برداشت کردن"
+   ]
+  ],
+  "tip": {
+   "en": "Stress on the second syllable: e-QUI-vo-co, plural “equivoci” with a soft c. “Malinteso” means the same.",
+   "de": "Betont wird die zweite Silbe: e-QUI-vo-co, Plural „equivoci“ mit weichem c. „Malinteso“ bedeutet dasselbe."
+  },
+  "it": [
+   [
+    "m",
+    "l'equivoco",
+    "gli equivoci",
+    "un equivoco"
+   ]
+  ],
+  "de_f": [
+   [
+    "n",
+    "das Missverständnis",
+    "die Missverständnisse",
+    "ein Missverständnis"
+   ]
+  ]
+ },
+ {
+  "id": "fraintendere",
+  "lv": "B1",
+  "topic": "Thinking and opinions",
+  "w": "fraintendere",
+  "say": "fra·in·tèn·de·re",
+  "pos": "verb",
+  "en": "to misunderstand",
+  "de": "missverstehen, falsch verstehen",
+  "fa": "بد فهمیدن، اشتباه برداشت کردن",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Non mi [fraintendere], mi piace la tua idea!",
+    "en": "Don't misunderstand me, I like your idea!",
+    "de": "Versteh mich nicht falsch, mir gefällt deine Idee!",
+    "fa": "بد برداشت نکن، از فکرت خوشم می‌آید!"
+   },
+   {
+    "lv": "A2",
+    "it": "Scusa, [ho frainteso] il tuo messaggio.",
+    "en": "Sorry, I misunderstood your message.",
+    "de": "Entschuldige, ich habe deine Nachricht missverstanden.",
+    "fa": "ببخشید، پیامت را اشتباه فهمیدم."
+   },
+   {
+    "lv": "B1",
+    "it": "Temo che lui [abbia frainteso] le mie intenzioni.",
+    "en": "I'm afraid he has misunderstood my intentions.",
+    "de": "Ich fürchte, er hat meine Absichten missverstanden.",
+    "fa": "می‌ترسم منظورم را بد فهمیده باشد."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Le sue parole [sono state fraintese] da molti lettori.",
+    "en": "Her words were misunderstood by many readers.",
+    "de": "Ihre Worte wurden von vielen Lesern missverstanden.",
+    "fa": "حرف‌هایش را خیلی از خواننده‌ها بد فهمیدند."
+   }
+  ],
+  "fam": [
+   [
+    "il fraintendimento",
+    "misunderstanding",
+    "das Missverständnis",
+    "سوءبرداشت"
+   ],
+   [
+    "capire male",
+    "to get wrong",
+    "falsch verstehen",
+    "اشتباه فهمیدن"
+   ],
+   [
+    "intendere",
+    "to mean, to understand",
+    "meinen, verstehen",
+    "منظور داشتن، فهمیدن"
+   ]
+  ],
+  "tip": {
+   "en": "“Non fraintendermi” is as common as “Don't get me wrong”. The participle is “frainteso”.",
+   "de": "„Non fraintendermi“ ist so üblich wie „Versteh mich nicht falsch“. Das Partizip heißt „frainteso“."
+  },
+  "v": {
+   "base": "fraintendere",
+   "aux": "avere",
+   "pp": "frainteso",
+   "ger": "fraintendendo"
+  },
+  "de_v": [
+   [
+    "missverstehen",
+    "er missversteht",
+    "er missverstand",
+    "er hat missverstanden",
+    ""
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "misunderstand",
+    "past": "misunderstood",
+    "perf": "have misunderstood",
+    "ing": "misunderstanding",
+    "inf": "misunderstand"
+   },
+   "de": {
+    "pres": "ich missverstehe",
+    "past": "ich missverstand",
+    "perf": "ich habe missverstanden",
+    "inf": "missverstehen",
+    "sub": "dass ich missverstehe",
+    "imp": ""
+   },
+   "fa": {
+    "pres": "بد می‌فهمم",
+    "past": "بد فهمیدم",
+    "perf": "بد فهمیده‌ام",
+    "impf": "بد می‌فهمیدم",
+    "fut": "بد خواهم فهمید",
+    "sub": "بد بفهمم",
+    "imp": ""
+   }
+  }
+ },
+ {
+  "id": "malinteso",
+  "lv": "B1",
+  "topic": "Thinking and opinions",
+  "w": "il malinteso",
+  "say": "ma·lin·té·so",
+  "pos": "noun",
+  "en": "misunderstanding",
+  "de": "das Missverständnis",
+  "fa": "سوءتفاهم",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "C'è un [malinteso]: io non sono il cameriere!",
+    "en": "There's a misunderstanding: I'm not the waiter!",
+    "de": "Da liegt ein Missverständnis vor: Ich bin nicht der Kellner!",
+    "fa": "سوءتفاهم شده: من گارسون نیستم!"
+   },
+   {
+    "lv": "A2",
+    "it": "Dopo quel [malinteso] non ci siamo parlate per mesi.",
+    "en": "After that misunderstanding we didn't speak for months.",
+    "de": "Nach diesem Missverständnis haben wir monatelang nicht miteinander geredet.",
+    "fa": "بعد از آن سوءتفاهم ماه‌ها با هم حرف نزدیم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Credo che si tratti di un [malinteso] che possiamo chiarire subito.",
+    "en": "I think it's a misunderstanding that we can clear up right away.",
+    "de": "Ich glaube, es handelt sich um ein Missverständnis, das wir sofort klären können.",
+    "fa": "فکر می‌کنم سوءتفاهمی است که می‌توانیم همین حالا برطرفش کنیم."
+   }
+  ],
+  "fam": [
+   [
+    "l'equivoco",
+    "misunderstanding",
+    "das Missverständnis",
+    "سوءتفاهم"
+   ],
+   [
+    "chiarire",
+    "to clear up",
+    "klären",
+    "روشن کردن، برطرف کردن"
+   ],
+   [
+    "fraintendere",
+    "to misunderstand",
+    "missverstehen",
+    "بد فهمیدن"
+   ]
+  ],
+  "tip": {
+   "en": "From “male” (badly) + “inteso” (understood), just like German “miss-verstanden”.",
+   "de": "Aus „male“ (schlecht) + „inteso“ (verstanden), genau wie „miss-verstanden“."
+  },
+  "it": [
+   [
+    "m",
+    "il malinteso",
+    "i malintesi",
+    "un malinteso"
+   ]
+  ],
+  "de_f": [
+   [
+    "n",
+    "das Missverständnis",
+    "die Missverständnisse",
+    "ein Missverständnis"
+   ]
+  ]
+ },
+ {
+  "id": "consapevole",
+  "lv": "B1",
+  "topic": "Thinking and opinions",
+  "w": "consapevole",
+  "say": "con·sa·pé·vo·le",
+  "pos": "adjective",
+  "en": "aware, conscious",
+  "de": "bewusst",
+  "fa": "آگاه",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Sei [consapevole] del rischio?",
+    "en": "Are you aware of the risk?",
+    "de": "Bist du dir des Risikos bewusst?",
+    "fa": "از خطرش آگاهی؟"
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Non ero [consapevole] di avere fatto un errore.",
+    "en": "I wasn't aware that I had made a mistake.",
+    "de": "Mir war nicht bewusst, dass ich einen Fehler gemacht hatte.",
+    "fa": "متوجه نبودم که اشتباه کرده‌ام."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Oggi i consumatori sono più [consapevoli] di quello che comprano.",
+    "en": "Today consumers are more aware of what they buy.",
+    "de": "Heute sind sich die Verbraucher stärker bewusst, was sie kaufen.",
+    "fa": "امروز مصرف‌کننده‌ها از چیزی که می‌خرند آگاه‌ترند."
+   }
+  ],
+  "fam": [
+   [
+    "la consapevolezza",
+    "awareness",
+    "das Bewusstsein",
+    "آگاهی"
+   ],
+   [
+    "inconsapevole",
+    "unaware",
+    "ahnungslos, unbewusst",
+    "ناآگاه"
+   ],
+   [
+    "rendersi conto di",
+    "to realise",
+    "sich bewusst werden",
+    "متوجه شدن"
+   ]
+  ],
+  "tip": {
+   "en": "It takes “di”: “consapevole del problema”. It is related to “sapere”: you know something and keep it in mind.",
+   "de": "Es steht mit „di“: „consapevole del problema“. Verwandt mit „sapere“: Man weiß etwas und behält es im Kopf."
+  },
+  "adj": [
+   [
+    "mf",
+    "consapevole",
+    "consapevoli"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein bewusster Schritt"
+   ],
+   [
+    "f",
+    "eine bewusste Entscheidung"
+   ],
+   [
+    "n",
+    "ein bewusstes Risiko"
+   ]
+  ],
+  "de_comp": "bewusst, bewusster, am bewusstesten"
+ },
+ {
+  "id": "consapevolezza",
+  "lv": "B1",
+  "topic": "Thinking and opinions",
+  "w": "la consapevolezza",
+  "say": "con·sa·pe·vo·léz·za",
+  "pos": "noun",
+  "en": "awareness",
+  "de": "das Bewusstsein",
+  "fa": "آگاهی",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "La [consapevolezza] è il primo passo.",
+    "en": "Awareness is the first step.",
+    "de": "Bewusstsein ist der erste Schritt.",
+    "fa": "آگاهی اولین قدم است."
+   },
+   {
+    "lv": "A2",
+    "it": "Con gli anni ho acquistato più [consapevolezza] di me stessa.",
+    "en": "Over the years I have become more self-aware.",
+    "de": "Mit den Jahren bin ich mir meiner selbst bewusster geworden.",
+    "fa": "با گذشت سال‌ها خودم را بهتر شناخته‌ام."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Servirebbe una maggiore [consapevolezza] dei problemi legati al clima.",
+    "en": "Greater awareness of climate-related problems is needed.",
+    "de": "Es bräuchte ein größeres Bewusstsein für die Probleme rund um das Klima.",
+    "fa": "آگاهی بیشتری درباره‌ی مشکلات اقلیمی لازم است."
+   }
+  ],
+  "fam": [
+   [
+    "consapevole",
+    "aware",
+    "bewusst",
+    "آگاه"
+   ],
+   [
+    "la coscienza",
+    "conscience, consciousness",
+    "das Gewissen, das Bewusstsein",
+    "وجدان، هوشیاری"
+   ],
+   [
+    "prendere consapevolezza di",
+    "to become aware of",
+    "sich bewusst werden",
+    "آگاه شدن از"
+   ]
+  ],
+  "tip": {
+   "en": "Normally singular. Do not confuse it with “coscienza”: “avere la coscienza pulita” is to have a clear conscience.",
+   "de": "Normalerweise Singular. Nicht mit „coscienza“ verwechseln: „avere la coscienza pulita“ heißt ein reines Gewissen haben."
+  },
+  "it": [
+   [
+    "f",
+    "la consapevolezza",
+    "",
+    "una consapevolezza"
+   ]
+  ],
+  "de_f": [
+   [
+    "n",
+    "das Bewusstsein",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "intuizione",
+  "lv": "B1",
+  "topic": "Thinking and opinions",
+  "w": "l'intuizione",
+  "say": "in·tui·zió·ne",
+  "pos": "noun",
+  "en": "intuition, insight",
+  "de": "die Intuition, die Eingebung",
+  "fa": "شهود، الهام",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Seguo sempre la mia [intuizione].",
+    "en": "I always follow my intuition.",
+    "de": "Ich folge immer meiner Intuition.",
+    "fa": "همیشه به حس درونی‌ام گوش می‌دهم."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Hai avuto una buona [intuizione]: la strada giusta era questa.",
+    "en": "You had a good hunch: this was the right road.",
+    "de": "Du hattest eine gute Eingebung: Das war der richtige Weg.",
+    "fa": "حدست درست بود: راه درست همین بود."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "È stata un'[intuizione] geniale che ha cambiato la medicina.",
+    "en": "It was a brilliant insight that changed medicine.",
+    "de": "Es war eine geniale Eingebung, die die Medizin verändert hat.",
+    "fa": "بینش نبوغ‌آمیزی بود که پزشکی را دگرگون کرد."
+   }
+  ],
+  "fam": [
+   [
+    "intuire",
+    "to sense, to guess",
+    "ahnen, erahnen",
+    "حدس زدن، حس کردن"
+   ],
+   [
+    "intuitivo",
+    "intuitive",
+    "intuitiv",
+    "شهودی"
+   ],
+   [
+    "l'intuito",
+    "intuition, instinct",
+    "das Gespür",
+    "شم، حس ششم"
+   ]
+  ],
+  "tip": {
+   "en": "“L'intuito” is the gift of sensing things, “un'intuizione” is a single flash of insight.",
+   "de": "„L'intuito“ ist das Gespür als Gabe, „un'intuizione“ ist ein einzelner Geistesblitz."
+  },
+  "it": [
+   [
+    "f",
+    "l'intuizione",
+    "le intuizioni",
+    "un'intuizione"
+   ]
+  ],
+  "de_f": [
+   [
+    "f",
+    "die Intuition",
+    "die Intuitionen",
+    "eine Intuition"
+   ],
+   [
+    "f",
+    "die Eingebung",
+    "die Eingebungen",
+    "eine Eingebung"
+   ]
+  ]
+ },
+ {
+  "id": "valere-la-pena",
+  "lv": "B1",
+  "topic": "Thinking and opinions",
+  "w": "valere la pena",
+  "say": "va·lé·re la pé·na",
+  "pos": "verb",
+  "en": "to be worth it",
+  "de": "sich lohnen, der Mühe wert sein",
+  "fa": "ارزشش را داشتن",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "[Vale la pena] visitare questo museo.",
+    "en": "It's worth visiting this museum.",
+    "de": "Es lohnt sich, dieses Museum zu besuchen.",
+    "fa": "دیدن این موزه ارزشش را دارد."
+   },
+   {
+    "lv": "A2",
+    "it": "È stato faticoso, ma ne [è valsa la pena].",
+    "en": "It was tiring, but it was worth it.",
+    "de": "Es war anstrengend, aber es hat sich gelohnt.",
+    "fa": "خسته‌کننده بود، ولی ارزشش را داشت."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Non credo che [valga la pena] di arrabbiarsi per così poco.",
+    "en": "I don't think it's worth getting angry over so little.",
+    "de": "Ich glaube nicht, dass es sich lohnt, sich wegen so etwas aufzuregen.",
+    "fa": "فکر نمی‌کنم ارزشش را داشته باشد برای چیزی به این کوچکی عصبانی شویم."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Abbiamo aspettato un'ora, ma non ne [valeva la pena].",
+    "en": "We waited an hour, but it wasn't worth it.",
+    "de": "Wir haben eine Stunde gewartet, aber es hat sich nicht gelohnt.",
+    "fa": "یک ساعت صبر کردیم، ولی ارزشش را نداشت."
+   }
+  ],
+  "fam": [
+   [
+    "valere",
+    "to be worth",
+    "wert sein, gelten",
+    "ارزیدن، ارزش داشتن"
+   ],
+   [
+    "il valore",
+    "value",
+    "der Wert",
+    "ارزش"
+   ],
+   [
+    "ne vale la pena",
+    "it's worth it",
+    "es lohnt sich",
+    "ارزشش را دارد"
+   ]
+  ],
+  "tip": {
+   "en": "With a verb: “vale la pena vedere” or “di vedere”. Without one, add “ne”: “ne vale la pena”. In the past: “ne è valsa la pena”.",
+   "de": "Mit Verb: „vale la pena vedere“ oder „di vedere“. Ohne Verb mit „ne“: „ne vale la pena“. In der Vergangenheit: „ne è valsa la pena“."
+  },
+  "v": {
+   "base": "valere",
+   "aux": "essere",
+   "pp": "valso",
+   "ger": "valendo",
+   "tail": "la pena",
+   "persons": "3s"
+  },
+  "de_v": [
+   [
+    "sich lohnen",
+    "es lohnt sich",
+    "es lohnte sich",
+    "es hat sich gelohnt",
+    ""
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "it",
+    "be": "is",
+    "pres": "is worth it",
+    "past": "was worth it",
+    "perf": "has been worth it",
+    "ing": "being worth it",
+    "inf": "be worth it"
+   },
+   "de": {
+    "pres": "es lohnt sich",
+    "past": "es lohnte sich",
+    "perf": "es hat sich gelohnt",
+    "inf": "sich lohnen",
+    "sub": "dass es sich lohnt",
+    "imp": ""
+   },
+   "fa": {
+    "pres": "ارزشش را دارد",
+    "past": "ارزشش را داشت",
+    "perf": "ارزشش را داشته است",
+    "impf": "ارزشش را داشت",
+    "fut": "ارزشش را خواهد داشت",
+    "sub": "ارزشش را داشته باشد",
+    "imp": ""
+   }
+  }
+ },
+ {
+  "id": "cambiare-idea",
+  "lv": "B1",
+  "topic": "Thinking and opinions",
+  "w": "cambiare idea",
+  "say": "cam·bià·re i·dè·a",
+  "pos": "verb",
+  "en": "to change one's mind",
+  "de": "seine Meinung ändern, es sich anders überlegen",
+  "fa": "تغییر عقیده دادن، پشیمان شدن",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Mia figlia [cambia idea] ogni cinque minuti!",
+    "en": "My daughter changes her mind every five minutes!",
+    "de": "Meine Tochter überlegt es sich alle fünf Minuten anders!",
+    "fa": "دخترم هر پنج دقیقه نظرش را عوض می‌کند!"
+   },
+   {
+    "lv": "A2",
+    "it": "Volevo ordinare il pesce, ma [ho cambiato idea].",
+    "en": "I wanted to order the fish, but I've changed my mind.",
+    "de": "Ich wollte den Fisch bestellen, aber ich habe es mir anders überlegt.",
+    "fa": "می‌خواستم ماهی سفارش بدهم، ولی نظرم عوض شد."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Che cosa ti farebbe [cambiare idea] su di lui?",
+    "en": "What would make you change your mind about him?",
+    "de": "Was würde deine Meinung über ihn ändern?",
+    "fa": "چه چیزی نظرت را درباره‌ی او عوض می‌کند؟"
+   },
+   {
+    "lv": "B1",
+    "it": "Se loro [cambiassero idea], fammelo sapere subito.",
+    "en": "If they should change their minds, let me know at once.",
+    "de": "Falls sie es sich anders überlegen, gib mir sofort Bescheid.",
+    "fa": "اگر نظرشان عوض شد، فوراً به من خبر بده."
+   }
+  ],
+  "fam": [
+   [
+    "il cambiamento",
+    "change",
+    "die Veränderung",
+    "تغییر"
+   ],
+   [
+    "l'idea",
+    "idea",
+    "die Idee",
+    "فکر، ایده"
+   ],
+   [
+    "ripensarci",
+    "to have second thoughts",
+    "es sich noch einmal überlegen",
+    "تجدید نظر کردن"
+   ]
+  ],
+  "tip": {
+   "en": "No article and no possessive in Italian: “ho cambiato idea”, not “la mia idea”.",
+   "de": "Im Italienischen ohne Artikel und ohne Possessiv: „ho cambiato idea“, nicht „la mia idea“."
+  },
+  "v": {
+   "base": "cambiare",
+   "aux": "avere",
+   "pp": "cambiato",
+   "ger": "cambiando",
+   "tail": "idea"
+  },
+  "de_v": [
+   [
+    "seine Meinung ändern",
+    "er ändert seine Meinung",
+    "er änderte seine Meinung",
+    "er hat seine Meinung geändert",
+    ""
+   ],
+   [
+    "es sich anders überlegen",
+    "er überlegt es sich anders",
+    "er überlegte es sich anders",
+    "er hat es sich anders überlegt",
+    "about a plan"
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "change my mind",
+    "past": "changed my mind",
+    "perf": "have changed my mind",
+    "ing": "changing my mind",
+    "inf": "change my mind"
+   },
+   "de": {
+    "pres": "ich ändere meine Meinung",
+    "past": "ich änderte meine Meinung",
+    "perf": "ich habe meine Meinung geändert",
+    "inf": "meine Meinung ändern",
+    "sub": "dass ich meine Meinung ändere",
+    "imp": "ändere deine Meinung!"
+   },
+   "fa": {
+    "pres": "نظرم را عوض می‌کنم",
+    "past": "نظرم را عوض کردم",
+    "perf": "نظرم را عوض کرده‌ام",
+    "impf": "نظرم را عوض می‌کردم",
+    "fut": "نظرم را عوض خواهم کرد",
+    "sub": "نظرم را عوض کنم",
+    "imp": "نظرت را عوض کن!"
+   }
+  }
+ },
+ {
+  "id": "rendere",
+  "lv": "B1",
+  "topic": "Thinking and opinions",
+  "w": "rendere",
+  "say": "rèn·de·re",
+  "pos": "verb",
+  "en": "to make (+ adjective), to give back",
+  "de": "machen (+ Adjektiv), zurückgeben",
+  "fa": "کردن (+ صفت)، پس دادن",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "La musica mi [rende] felice.",
+    "en": "Music makes me happy.",
+    "de": "Musik macht mich glücklich.",
+    "fa": "موسیقی خوشحالم می‌کند."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Ieri gli [ho reso] i soldi che mi aveva prestato.",
+    "en": "Yesterday I gave him back the money he had lent me.",
+    "de": "Gestern habe ich ihm das Geld zurückgegeben, das er mir geliehen hatte.",
+    "fa": "دیروز پولی را که به من قرض داده بود پس دادم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "La pioggia [ha reso] la strada così scivolosa che abbiamo rallentato.",
+    "en": "The rain made the road so slippery that we slowed down.",
+    "de": "Der Regen hat die Straße so rutschig gemacht, dass wir langsamer gefahren sind.",
+    "fa": "باران جاده را آن‌قدر لغزنده کرد که سرعتمان را کم کردیم."
+   },
+   {
+    "lv": "B1",
+    "it": "Che cosa [renderebbe] la tua vita più semplice?",
+    "en": "What would make your life easier?",
+    "de": "Was würde dein Leben einfacher machen?",
+    "fa": "چه چیزی زندگی‌ات را ساده‌تر می‌کند؟"
+   }
+  ],
+  "fam": [
+   [
+    "rendersi conto di",
+    "to realise",
+    "merken, sich bewusst werden",
+    "متوجه شدن"
+   ],
+   [
+    "il rendimento",
+    "performance, yield",
+    "die Leistung, der Ertrag",
+    "بازده، عملکرد"
+   ],
+   [
+    "restituire",
+    "to give back",
+    "zurückgeben",
+    "پس دادن"
+   ]
+  ],
+  "tip": {
+   "en": "“Make” + adjective is “rendere”, not “fare”: “mi rende triste”. “Rendersi conto” means to realise.",
+   "de": "„Machen“ + Adjektiv heißt „rendere“, nicht „fare“: „mi rende triste“. „Rendersi conto“ heißt merken, begreifen."
+  },
+  "v": {
+   "base": "rendere",
+   "aux": "avere",
+   "pp": "reso",
+   "ger": "rendendo"
+  },
+  "de_v": [
+   [
+    "machen",
+    "er macht",
+    "er machte",
+    "er hat gemacht",
+    "with an adjective: glücklich machen"
+   ],
+   [
+    "zurückgeben",
+    "er gibt zurück",
+    "er gab zurück",
+    "er hat zurückgegeben",
+    "to give back"
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "give back",
+    "past": "gave back",
+    "perf": "have given back",
+    "ing": "giving back",
+    "inf": "give back"
+   },
+   "de": {
+    "pres": "ich gebe zurück",
+    "past": "ich gab zurück",
+    "perf": "ich habe zurückgegeben",
+    "inf": "zurückgeben",
+    "sub": "dass ich zurückgebe",
+    "imp": "gib zurück!"
+   },
+   "fa": {
+    "pres": "پس می‌دهم",
+    "past": "پس دادم",
+    "perf": "پس داده‌ام",
+    "impf": "پس می‌دادم",
+    "fut": "پس خواهم داد",
+    "sub": "پس بدهم",
+    "imp": "پس بده!"
+   }
+  }
+ },
+ {
+  "id": "significare",
+  "lv": "B1",
+  "topic": "Thinking and opinions",
+  "w": "significare",
+  "say": "si·gni·fi·cà·re",
+  "pos": "verb",
+  "en": "to mean",
+  "de": "bedeuten",
+  "fa": "معنی دادن، به معنای ... بودن",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Che cosa [significa] questa parola?",
+    "en": "What does this word mean?",
+    "de": "Was bedeutet dieses Wort?",
+    "fa": "این کلمه یعنی چه؟"
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Non sapevo che cosa [significassero] quei cartelli.",
+    "en": "I didn't know what those signs meant.",
+    "de": "Ich wusste nicht, was diese Schilder bedeuteten.",
+    "fa": "نمی‌دانستم آن تابلوها چه معنایی دارند."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Per me vivere bene [significa] avere tempo per gli altri.",
+    "en": "For me, living well means having time for others.",
+    "de": "Gut zu leben bedeutet für mich, Zeit für andere zu haben.",
+    "fa": "برای من خوب زندگی کردن یعنی برای دیگران وقت داشتن."
+   },
+   {
+    "lv": "B1",
+    "it": "Se non risponde, non [significa] che sia arrabbiato con te.",
+    "en": "If he doesn't answer, it doesn't mean he's angry with you.",
+    "de": "Wenn er nicht antwortet, heißt das nicht, dass er böse auf dich ist.",
+    "fa": "اگر جواب نمی‌دهد، معنی‌اش این نیست که از دستت عصبانی است."
+   }
+  ],
+  "fam": [
+   [
+    "il significato",
+    "meaning",
+    "die Bedeutung",
+    "معنی"
+   ],
+   [
+    "voler dire",
+    "to mean",
+    "heißen, bedeuten",
+    "معنی دادن، منظور داشتن"
+   ],
+   [
+    "significativo",
+    "significant",
+    "bedeutsam",
+    "معنادار، مهم"
+   ]
+  ],
+  "tip": {
+   "en": "In conversation Italians usually ask “Che vuol dire?”. For what a person means, use “voler dire” or “intendere”: “che cosa vuoi dire?”.",
+   "de": "Im Gespräch fragt man meist „Che vuol dire?“. Für „was meinst du?“ sagt man „voler dire“ oder „intendere“: „che cosa vuoi dire?“."
+  },
+  "v": {
+   "base": "significare",
+   "aux": "avere",
+   "pp": "significato",
+   "ger": "significando",
+   "persons": "3"
+  },
+  "de_v": [
+   [
+    "bedeuten",
+    "es bedeutet",
+    "es bedeutete",
+    "es hat bedeutet",
+    ""
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "it",
+    "be": "is",
+    "pres": "means",
+    "past": "meant",
+    "perf": "has meant",
+    "ing": "meaning",
+    "inf": "mean"
+   },
+   "de": {
+    "pres": "es bedeutet",
+    "past": "es bedeutete",
+    "perf": "es hat bedeutet",
+    "inf": "bedeuten",
+    "sub": "dass es bedeutet",
+    "imp": ""
+   },
+   "fa": {
+    "pres": "معنی می‌دهد",
+    "past": "معنی داد",
+    "perf": "معنی داده است",
+    "impf": "معنی می‌داد",
+    "fut": "معنی خواهد داد",
+    "sub": "معنی بدهد",
+    "imp": ""
+   }
+  }
+ },
+ {
+  "id": "aiuto",
+  "lv": "A1",
+  "topic": "Problems and emergencies",
+  "w": "l'aiuto",
+  "say": "a·iù·to",
+  "pos": "noun",
+  "en": "help",
+  "de": "die Hilfe",
+  "fa": "کمک",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Ho bisogno di [aiuto] con la valigia.",
+    "en": "I need help with my suitcase.",
+    "de": "Ich brauche Hilfe mit dem Koffer.",
+    "fa": "برای چمدان کمک لازم دارم."
+   },
+   {
+    "lv": "A2",
+    "it": "Grazie al tuo [aiuto] ho passato l'esame.",
+    "en": "Thanks to your help I passed the exam.",
+    "de": "Dank deiner Hilfe habe ich die Prüfung bestanden.",
+    "fa": "به لطف کمک تو در امتحان قبول شدم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Se avessi avuto bisogno di [aiuto], te l'avrei chiesto.",
+    "en": "If I had needed help, I would have asked you.",
+    "de": "Wenn ich Hilfe gebraucht hätte, hätte ich dich gefragt.",
+    "fa": "اگر کمک لازم داشتم، از تو می‌خواستم."
+   }
+  ],
+  "fam": [
+   [
+    "aiutare",
+    "to help",
+    "helfen",
+    "کمک کردن"
+   ],
+   [
+    "aiuto!",
+    "help!",
+    "Hilfe!",
+    "کمک!"
+   ],
+   [
+    "chiedere aiuto",
+    "to ask for help",
+    "um Hilfe bitten",
+    "کمک خواستن"
+   ]
+  ],
+  "tip": {
+   "en": "In an emergency shout “Aiuto!”. The verb “aiutare” takes a direct object: “aiuto mia madre”. German “helfen” has the dative.",
+   "de": "Im Notfall ruft man „Aiuto!“. Das Verb „aiutare“ hat ein direktes Objekt: „aiuto mia madre“, anders als „helfen“ mit Dativ."
+  },
+  "it": [
+   [
+    "m",
+    "l'aiuto",
+    "gli aiuti",
+    "un aiuto"
+   ]
+  ],
+  "de_f": [
+   [
+    "f",
+    "die Hilfe",
+    "die Hilfen",
+    "eine Hilfe"
+   ]
+  ]
+ },
+ {
+  "id": "attenzione",
+  "lv": "A1",
+  "topic": "Problems and emergencies",
+  "w": "l'attenzione",
+  "say": "at·ten·zió·ne",
+  "pos": "noun",
+  "en": "attention, care",
+  "de": "die Aufmerksamkeit, die Vorsicht",
+  "fa": "توجه، احتیاط",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "[Attenzione], il piatto è caldo!",
+    "en": "Careful, the plate is hot!",
+    "de": "Vorsicht, der Teller ist heiß!",
+    "fa": "مواظب باش، بشقاب داغ است!"
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Non ho fatto [attenzione] e sono caduto.",
+    "en": "I wasn't careful and I fell.",
+    "de": "Ich habe nicht aufgepasst und bin hingefallen.",
+    "fa": "حواسم نبود و زمین خوردم."
+   },
+   {
+    "lv": "B1",
+    "it": "Vorrei che tutti prestassero [attenzione] a quello che sto per dire.",
+    "en": "I'd like everybody to pay attention to what I'm about to say.",
+    "de": "Ich möchte, dass alle gut zuhören, was ich gleich sage.",
+    "fa": "می‌خواهم همه به آنچه می‌خواهم بگویم توجه کنند."
+   }
+  ],
+  "fam": [
+   [
+    "attento",
+    "careful, attentive",
+    "aufmerksam, vorsichtig",
+    "بادقت، مواظب"
+   ],
+   [
+    "fare attenzione",
+    "to be careful, to pay attention",
+    "aufpassen",
+    "مواظب بودن، توجه کردن"
+   ],
+   [
+    "la disattenzione",
+    "carelessness",
+    "die Unaufmerksamkeit",
+    "بی‌دقتی"
+   ]
+  ],
+  "tip": {
+   "en": "Shout “Attenzione!” to warn anyone, or “Attento!” / “Attenta!” to one person. On signs it means “Warning”.",
+   "de": "„Attenzione!“ ruft man allen zu, „Attento!“ oder „Attenta!“ einer Person. Auf Schildern heißt es „Achtung“."
+  },
+  "it": [
+   [
+    "f",
+    "l'attenzione",
+    "le attenzioni",
+    "un'attenzione"
+   ]
+  ],
+  "de_f": [
+   [
+    "f",
+    "die Aufmerksamkeit",
+    "die Aufmerksamkeiten",
+    "eine Aufmerksamkeit"
+   ],
+   [
+    "f",
+    "die Vorsicht",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "incidente",
+  "lv": "A1",
+  "topic": "Problems and emergencies",
+  "w": "l'incidente",
+  "say": "in·ci·dèn·te",
+  "pos": "noun",
+  "en": "accident",
+  "de": "der Unfall",
+  "fa": "تصادف، حادثه",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "C'è un [incidente] in autostrada.",
+    "en": "There's been an accident on the motorway.",
+    "de": "Auf der Autobahn gibt es einen Unfall.",
+    "fa": "در اتوبان تصادف شده است."
+   },
+   {
+    "lv": "A2",
+    "it": "Mio cugino ha avuto un [incidente] in bicicletta.",
+    "en": "My cousin had a bicycle accident.",
+    "de": "Mein Cousin hatte einen Fahrradunfall.",
+    "fa": "پسرعمویم با دوچرخه تصادف کرد."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Se tutti guidassero con prudenza, ci sarebbero meno [incidenti].",
+    "en": "If everyone drove carefully, there would be fewer accidents.",
+    "de": "Wenn alle vorsichtig fahren würden, gäbe es weniger Unfälle.",
+    "fa": "اگر همه با احتیاط رانندگی می‌کردند، تصادف کمتر می‌شد."
+   }
+  ],
+  "fam": [
+   [
+    "l'incidente stradale",
+    "road accident",
+    "der Verkehrsunfall",
+    "تصادف رانندگی"
+   ],
+   [
+    "avere un incidente",
+    "to have an accident",
+    "einen Unfall haben",
+    "تصادف کردن"
+   ],
+   [
+    "l'infortunio",
+    "injury, accident at work",
+    "der Arbeitsunfall, die Verletzung",
+    "آسیب‌دیدگی، حادثه‌ی کاری"
+   ]
+  ],
+  "tip": {
+   "en": "It is an accident, not just an incident. German “Unfall”. An injury at work or in sport is “un infortunio”.",
+   "de": "Es ist ein Unfall, nicht nur ein Zwischenfall. Eine Verletzung bei der Arbeit oder beim Sport ist „un infortunio“."
+  },
+  "it": [
+   [
+    "m",
+    "l'incidente",
+    "gli incidenti",
+    "un incidente"
+   ]
+  ],
+  "de_f": [
+   [
+    "m",
+    "der Unfall",
+    "die Unfälle",
+    "ein Unfall"
+   ]
+  ]
+ },
+ {
+  "id": "perso",
+  "lv": "A1",
+  "topic": "Problems and emergencies",
+  "w": "perso",
+  "w2": "persa",
+  "say": "pèr·so",
+  "pos": "adjective",
+  "en": "lost",
+  "de": "verloren, verirrt",
+  "fa": "گم‌شده، ازدست‌رفته",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Scusi, mi sono [persa]!",
+    "en": "Excuse me, I'm lost, can you help?",
+    "de": "Entschuldigung, ich habe mich verlaufen!",
+    "fa": "ببخشید، گم شده‌ام!"
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Senza telefono ero [perso] in quella città.",
+    "en": "Without my phone I was lost in that city.",
+    "de": "Ohne Handy war ich in dieser Stadt verloren.",
+    "fa": "بدون تلفن در آن شهر سردرگم بودم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Non pensare al tempo [perso], pensa a quello che farai adesso.",
+    "en": "Don't think about the lost time, think about what you'll do now.",
+    "de": "Denk nicht an die verlorene Zeit, sondern daran, was du jetzt tun wirst.",
+    "fa": "به زمانِ ازدست‌رفته فکر نکن، به کاری که حالا می‌کنی فکر کن."
+   }
+  ],
+  "fam": [
+   [
+    "perdere",
+    "to lose, to miss",
+    "verlieren, verpassen",
+    "گم کردن، از دست دادن"
+   ],
+   [
+    "perdersi",
+    "to get lost",
+    "sich verlaufen, sich verirren",
+    "گم شدن"
+   ],
+   [
+    "il tempo perso",
+    "wasted time",
+    "die verlorene Zeit",
+    "وقت تلف‌شده"
+   ]
+  ],
+  "tip": {
+   "en": "It is the participle of “perdere”. A useful sentence: “Mi sono perso” (man) or “Mi sono persa” (woman) = I'm lost.",
+   "de": "Es ist das Partizip von „perdere“. Nützlicher Satz: „Mi sono perso“ (Mann) oder „Mi sono persa“ (Frau) = ich habe mich verlaufen."
+  },
+  "adj": [
+   [
+    "m",
+    "perso",
+    "persi"
+   ],
+   [
+    "f",
+    "persa",
+    "perse"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein verlorener Schlüssel"
+   ],
+   [
+    "f",
+    "eine verlorene Tasche"
+   ],
+   [
+    "n",
+    "ein verlorenes Spiel"
+   ]
+  ],
+  "de_comp": ""
+ }
+]
