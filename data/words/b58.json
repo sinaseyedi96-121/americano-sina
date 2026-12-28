@@ -1,0 +1,3703 @@
+[
+ {
+  "id": "emergenza",
+  "lv": "A2",
+  "topic": "Problems and emergencies",
+  "w": "l'emergenza",
+  "say": "e·mer·gèn·za",
+  "pos": "noun",
+  "en": "emergency",
+  "de": "der Notfall",
+  "fa": "وضعیت اضطراری، مورد اورژانسی",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "È un'[emergenza], chiami un medico!",
+    "en": "It's an emergency, call a doctor!",
+    "de": "Das ist ein Notfall, rufen Sie einen Arzt!",
+    "fa": "یک مورد اورژانسی است، دکتر خبر کنید!"
+   },
+   {
+    "lv": "A2",
+    "it": "In valigia ho messo delle medicine per le [emergenze].",
+    "en": "I packed some medicines for emergencies.",
+    "de": "Ich habe ein paar Medikamente für Notfälle in den Koffer gelegt.",
+    "fa": "چند دارو برای مواقع اضطراری در چمدان گذاشتم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "In caso di [emergenza], bisogna mantenere la calma e chiamare il 112.",
+    "en": "In an emergency, you must stay calm and call 112.",
+    "de": "Im Notfall muss man Ruhe bewahren und die 112 anrufen.",
+    "fa": "در مواقع اضطراری باید خونسرد بود و با ۱۱۲ تماس گرفت."
+   }
+  ],
+  "fam": [
+   [
+    "in caso di emergenza",
+    "in an emergency",
+    "im Notfall",
+    "در مواقع اضطراری"
+   ],
+   [
+    "il pronto soccorso",
+    "accident and emergency",
+    "die Notaufnahme",
+    "اورژانس بیمارستان"
+   ],
+   [
+    "l'uscita di emergenza",
+    "emergency exit",
+    "der Notausgang",
+    "خروج اضطراری"
+   ]
+  ],
+  "tip": {
+   "en": "112 is the emergency number in Italy and all over the EU. The hospital emergency department is “il pronto soccorso”.",
+   "de": "112 ist die Notrufnummer in Italien und in der ganzen EU. Die Notaufnahme im Krankenhaus heißt „il pronto soccorso“."
+  },
+  "it": [
+   [
+    "f",
+    "l'emergenza",
+    "le emergenze",
+    "un'emergenza"
+   ]
+  ],
+  "de_f": [
+   [
+    "m",
+    "der Notfall",
+    "die Notfälle",
+    "ein Notfall"
+   ]
+  ]
+ },
+ {
+  "id": "pericolo",
+  "lv": "A2",
+  "topic": "Problems and emergencies",
+  "w": "il pericolo",
+  "say": "pe·rì·co·lo",
+  "pos": "noun",
+  "en": "danger",
+  "de": "die Gefahr",
+  "fa": "خطر",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Il gattino sull'albero è in [pericolo]!",
+    "en": "The kitten in the tree is in danger!",
+    "de": "Das Kätzchen auf dem Baum ist in Gefahr!",
+    "fa": "بچه‌گربه‌ی روی درخت در خطر است!"
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "I medici hanno detto che lui è fuori [pericolo].",
+    "en": "The doctors said that he is out of danger.",
+    "de": "Die Ärzte haben gesagt, dass er außer Gefahr ist.",
+    "fa": "دکترها گفتند که خطر از سرش گذشته است."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Chi va in montagna da solo dovrebbe conoscere i [pericoli].",
+    "en": "Anyone who goes to the mountains alone should know the dangers.",
+    "de": "Wer allein in die Berge geht, sollte die Gefahren kennen.",
+    "fa": "کسی که تنها به کوه می‌رود باید خطرها را بشناسد."
+   }
+  ],
+  "fam": [
+   [
+    "pericoloso",
+    "dangerous",
+    "gefährlich",
+    "خطرناک"
+   ],
+   [
+    "essere in pericolo",
+    "to be in danger",
+    "in Gefahr sein",
+    "در خطر بودن"
+   ],
+   [
+    "il rischio",
+    "risk",
+    "das Risiko",
+    "خطر، ریسک"
+   ]
+  ],
+  "tip": {
+   "en": "The stress falls on the i: pe-RI-co-lo. The adjective moves it: pe-ri-co-LO-so.",
+   "de": "Betont wird das i: pe-RI-co-lo. Beim Adjektiv wandert der Akzent: pe-ri-co-LO-so."
+  },
+  "it": [
+   [
+    "m",
+    "il pericolo",
+    "i pericoli",
+    "un pericolo"
+   ]
+  ],
+  "de_f": [
+   [
+    "f",
+    "die Gefahr",
+    "die Gefahren",
+    "eine Gefahr"
+   ]
+  ]
+ },
+ {
+  "id": "imprevisto",
+  "lv": "A2",
+  "topic": "Problems and emergencies",
+  "w": "l'imprevisto",
+  "say": "im·pre·vì·sto",
+  "pos": "noun",
+  "en": "unexpected event, hitch",
+  "de": "das unvorhergesehene Ereignis, der Zwischenfall",
+  "fa": "اتفاق پیش‌بینی‌نشده",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Scusa, arrivo tardi: ho un [imprevisto].",
+    "en": "Sorry, I'll be late: something has come up.",
+    "de": "Entschuldige, ich komme später: Mir ist etwas dazwischengekommen.",
+    "fa": "ببخشید، دیر می‌رسم: کاری برایم پیش آمده."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Il viaggio è andato bene, senza [imprevisti].",
+    "en": "The trip went well, without any hitches.",
+    "de": "Die Reise ist gut verlaufen, ohne Zwischenfälle.",
+    "fa": "سفر خوب پیش رفت، بدون هیچ اتفاق غیرمنتظره‌ای."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Conviene mettere da parte dei soldi per gli [imprevisti].",
+    "en": "It's a good idea to put some money aside for unexpected events.",
+    "de": "Es ist sinnvoll, etwas Geld für Unvorhergesehenes zurückzulegen.",
+    "fa": "بهتر است برای اتفاق‌های پیش‌بینی‌نشده کمی پول کنار گذاشت."
+   }
+  ],
+  "fam": [
+   [
+    "prevedere",
+    "to foresee",
+    "vorhersehen",
+    "پیش‌بینی کردن"
+   ],
+   [
+    "salvo imprevisti",
+    "if all goes to plan",
+    "wenn nichts dazwischenkommt",
+    "اگر اتفاقی پیش نیاید"
+   ],
+   [
+    "il contrattempo",
+    "setback, hitch",
+    "die unerwartete Verzögerung",
+    "گرفتاری ناگهانی"
+   ]
+  ],
+  "tip": {
+   "en": "A polite excuse that needs no details: “Ho avuto un imprevisto”. German says “mir ist etwas dazwischengekommen”.",
+   "de": "Eine höfliche Entschuldigung ohne Einzelheiten: „Ho avuto un imprevisto“ = mir ist etwas dazwischengekommen."
+  },
+  "it": [
+   [
+    "m",
+    "l'imprevisto",
+    "gli imprevisti",
+    "un imprevisto"
+   ]
+  ],
+  "de_f": [
+   [
+    "n",
+    "das unvorhergesehene Ereignis",
+    "die unvorhergesehenen Ereignisse",
+    "ein unvorhergesehenes Ereignis"
+   ],
+   [
+    "m",
+    "der Zwischenfall",
+    "die Zwischenfälle",
+    "ein Zwischenfall"
+   ]
+  ]
+ },
+ {
+  "id": "riparazione",
+  "lv": "A2",
+  "topic": "Problems and emergencies",
+  "w": "la riparazione",
+  "say": "ri·pa·ra·zió·ne",
+  "pos": "noun",
+  "en": "repair",
+  "de": "die Reparatur",
+  "fa": "تعمیر",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Quanto costa la [riparazione] della bici?",
+    "en": "How much does the bike repair cost?",
+    "de": "Wie viel kostet die Reparatur des Fahrrads?",
+    "fa": "تعمیر دوچرخه چقدر می‌شود؟"
+   },
+   {
+    "lv": "A2",
+    "it": "La [riparazione] del tetto è durata due settimane.",
+    "en": "The roof repair took two weeks.",
+    "de": "Die Reparatur des Dachs hat zwei Wochen gedauert.",
+    "fa": "تعمیر سقف دو هفته طول کشید."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Se la [riparazione] costasse troppo, comprerei un telefono nuovo.",
+    "en": "If the repair cost too much, I would buy a new phone.",
+    "de": "Wenn die Reparatur zu teuer wäre, würde ich ein neues Handy kaufen.",
+    "fa": "اگر تعمیرش خیلی گران می‌شد، یک گوشی نو می‌خریدم."
+   }
+  ],
+  "fam": [
+   [
+    "riparare",
+    "to repair",
+    "reparieren",
+    "تعمیر کردن"
+   ],
+   [
+    "aggiustare",
+    "to fix, to mend",
+    "reparieren, in Ordnung bringen",
+    "درست کردن"
+   ],
+   [
+    "il pezzo di ricambio",
+    "spare part",
+    "das Ersatzteil",
+    "قطعه‌ی یدکی"
+   ]
+  ],
+  "tip": {
+   "en": "In everyday speech people prefer the verb: “devo far riparare la macchina” = I need to have the car repaired.",
+   "de": "Im Alltag nimmt man lieber das Verb: „devo far riparare la macchina“ = ich muss das Auto reparieren lassen."
+  },
+  "it": [
+   [
+    "f",
+    "la riparazione",
+    "le riparazioni",
+    "una riparazione"
+   ]
+  ],
+  "de_f": [
+   [
+    "f",
+    "die Reparatur",
+    "die Reparaturen",
+    "eine Reparatur"
+   ]
+  ]
+ },
+ {
+  "id": "smarrire",
+  "lv": "A2",
+  "topic": "Problems and emergencies",
+  "w": "smarrire",
+  "say": "smar·rì·re",
+  "pos": "verb",
+  "en": "to lose, to mislay",
+  "de": "verlieren, verlegen",
+  "fa": "گم کردن",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Mio padre [smarrisce] sempre gli occhiali.",
+    "en": "My father is always losing his glasses.",
+    "de": "Mein Vater verliert ständig seine Brille.",
+    "fa": "پدرم همیشه عینکش را گم می‌کند."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "In aeroporto [hanno smarrito] la mia valigia.",
+    "en": "They lost my suitcase at the airport.",
+    "de": "Am Flughafen haben sie meinen Koffer verloren.",
+    "fa": "در فرودگاه چمدانم را گم کردند."
+   },
+   {
+    "lv": "A2",
+    "it": "[Ho smarrito] il passaporto e sono andata al consolato.",
+    "en": "I lost my passport and went to the consulate.",
+    "de": "Ich habe meinen Reisepass verloren und bin zum Konsulat gegangen.",
+    "fa": "پاسپورتم را گم کردم و به کنسولگری رفتم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Se Lei [smarrisse] la tessera, dovrebbe avvisarci subito.",
+    "en": "If you lost your card, you would have to let us know at once.",
+    "de": "Wenn Sie Ihre Karte verlieren sollten, müssten Sie uns sofort Bescheid geben.",
+    "fa": "اگر کارتتان را گم کردید، باید فوراً به ما اطلاع بدهید."
+   }
+  ],
+  "fam": [
+   [
+    "lo smarrimento",
+    "loss; bewilderment",
+    "der Verlust; die Verwirrung",
+    "گم شدن؛ سردرگمی"
+   ],
+   [
+    "gli oggetti smarriti",
+    "lost property",
+    "die Fundsachen",
+    "اشیای گم‌شده"
+   ],
+   [
+    "ritrovare",
+    "to find again",
+    "wiederfinden",
+    "دوباره پیدا کردن"
+   ]
+  ],
+  "tip": {
+   "en": "More formal than “perdere”: you meet it on notices and forms. In conversation just say “ho perso le chiavi”.",
+   "de": "Formeller als „perdere“: Man liest es auf Aushängen und Formularen. Im Gespräch sagt man einfach „ho perso le chiavi“."
+  },
+  "v": {
+   "base": "smarrire",
+   "aux": "avere",
+   "pp": "smarrito",
+   "ger": "smarrendo",
+   "isc": true
+  },
+  "de_v": [
+   [
+    "verlieren",
+    "er verliert",
+    "er verlor",
+    "er hat verloren",
+    ""
+   ],
+   [
+    "verlegen",
+    "er verlegt",
+    "er verlegte",
+    "er hat verlegt",
+    "to put something down and not find it again"
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "lose",
+    "past": "lost",
+    "perf": "have lost",
+    "ing": "losing",
+    "inf": "lose"
+   },
+   "de": {
+    "pres": "ich verliere",
+    "past": "ich verlor",
+    "perf": "ich habe verloren",
+    "inf": "verlieren",
+    "sub": "dass ich verliere",
+    "imp": "verlier!"
+   },
+   "fa": {
+    "pres": "گم می‌کنم",
+    "past": "گم کردم",
+    "perf": "گم کرده‌ام",
+    "impf": "گم می‌کردم",
+    "fut": "گم خواهم کرد",
+    "sub": "گم کنم",
+    "imp": "گم کن!"
+   }
+  }
+ },
+ {
+  "id": "oggetti-smarriti",
+  "lv": "A2",
+  "topic": "Problems and emergencies",
+  "w": "gli oggetti smarriti",
+  "say": "og·gèt·ti smar·rì·ti",
+  "pos": "noun",
+  "en": "lost property, lost and found",
+  "de": "die Fundsachen",
+  "fa": "اشیای گم‌شده",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Scusi, dov'è l'ufficio [oggetti smarriti]?",
+    "en": "Excuse me, where is the lost property office?",
+    "de": "Entschuldigung, wo ist das Fundbüro?",
+    "fa": "ببخشید، دفتر اشیای گم‌شده کجاست؟"
+   },
+   {
+    "lv": "A2",
+    "it": "Ho ritrovato la mia sciarpa tra gli [oggetti smarriti].",
+    "en": "I found my scarf again among the lost property.",
+    "de": "Ich habe meinen Schal bei den Fundsachen wiedergefunden.",
+    "fa": "شال‌گردنم را بین اشیای گم‌شده پیدا کردم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Gli [oggetti smarriti] che nessuno ritira vengono dati in beneficenza.",
+    "en": "Lost items that nobody collects are given to charity.",
+    "de": "Fundsachen, die niemand abholt, werden für wohltätige Zwecke gespendet.",
+    "fa": "اشیای گم‌شده‌ای که کسی تحویل نگیرد به خیریه داده می‌شود."
+   }
+  ],
+  "fam": [
+   [
+    "smarrire",
+    "to lose, to mislay",
+    "verlieren",
+    "گم کردن"
+   ],
+   [
+    "l'oggetto",
+    "object, item",
+    "der Gegenstand",
+    "شیء"
+   ],
+   [
+    "l'ufficio oggetti smarriti",
+    "lost property office",
+    "das Fundbüro",
+    "دفتر اشیای گم‌شده"
+   ]
+  ],
+  "tip": {
+   "en": "Italian speaks of “lost” things, German of “found” ones (Fundsachen). Look for this sign at stations and airports.",
+   "de": "Das Italienische spricht von „verlorenen“ Dingen, das Deutsche von „gefundenen“. Das Schild sieht man an Bahnhöfen und Flughäfen."
+  },
+  "it": [
+   [
+    "m",
+    "l'oggetto smarrito",
+    "gli oggetti smarriti",
+    "un oggetto smarrito"
+   ]
+  ],
+  "de_f": [
+   [
+    "f",
+    "die Fundsache",
+    "die Fundsachen",
+    "eine Fundsache"
+   ]
+  ]
+ },
+ {
+  "id": "incendio",
+  "lv": "A2",
+  "topic": "Problems and emergencies",
+  "w": "l'incendio",
+  "say": "in·cèn·dio",
+  "pos": "noun",
+  "en": "fire, blaze",
+  "de": "der Brand, das Feuer",
+  "fa": "آتش‌سوزی، حریق",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "C'è un [incendio] nel bosco!",
+    "en": "There's a fire in the forest!",
+    "de": "Im Wald brennt es!",
+    "fa": "در جنگل آتش‌سوزی شده!"
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "I pompieri hanno spento l'[incendio] in poche ore.",
+    "en": "The firefighters put out the fire in a few hours.",
+    "de": "Die Feuerwehr hat den Brand in wenigen Stunden gelöscht.",
+    "fa": "آتش‌نشان‌ها آتش‌سوزی را در چند ساعت خاموش کردند."
+   },
+   {
+    "lv": "B1",
+    "it": "Si pensa che l'[incendio] sia partito dalla cucina del ristorante.",
+    "en": "It is thought that the fire started in the restaurant's kitchen.",
+    "de": "Man nimmt an, dass der Brand in der Küche des Restaurants ausgebrochen ist.",
+    "fa": "گمان می‌رود آتش‌سوزی از آشپزخانه‌ی رستوران شروع شده باشد."
+   }
+  ],
+  "fam": [
+   [
+    "incendiare",
+    "to set on fire",
+    "in Brand setzen",
+    "به آتش کشیدن"
+   ],
+   [
+    "il fuoco",
+    "fire (the element)",
+    "das Feuer",
+    "آتش"
+   ],
+   [
+    "i vigili del fuoco",
+    "fire brigade",
+    "die Feuerwehr",
+    "آتش‌نشانی"
+   ]
+  ],
+  "tip": {
+   "en": "“Il fuoco” is fire in general, for example in a fireplace. “L'incendio” is a fire that destroys things.",
+   "de": "„Il fuoco“ ist Feuer allgemein, zum Beispiel im Kamin. „L'incendio“ ist ein Brand, der etwas zerstört."
+  },
+  "it": [
+   [
+    "m",
+    "l'incendio",
+    "gli incendi",
+    "un incendio"
+   ]
+  ],
+  "de_f": [
+   [
+    "m",
+    "der Brand",
+    "die Brände",
+    "ein Brand"
+   ],
+   [
+    "n",
+    "das Feuer",
+    "die Feuer",
+    "ein Feuer"
+   ]
+  ]
+ },
+ {
+  "id": "soccorso",
+  "lv": "A2",
+  "topic": "Problems and emergencies",
+  "w": "il soccorso",
+  "say": "soc·cór·so",
+  "pos": "noun",
+  "en": "help, rescue, aid",
+  "de": "die Hilfe, die Rettung",
+  "fa": "امداد، کمک",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Il numero del [soccorso] stradale è qui.",
+    "en": "The number of the breakdown service is here.",
+    "de": "Die Nummer der Pannenhilfe steht hier.",
+    "fa": "شماره‌ی امداد جاده‌ای اینجاست."
+   },
+   {
+    "lv": "A2",
+    "it": "Dopo l'incidente i [soccorsi] sono arrivati subito.",
+    "en": "After the accident the rescue services arrived at once.",
+    "de": "Nach dem Unfall waren die Rettungskräfte sofort da.",
+    "fa": "بعد از تصادف نیروهای امدادی فوراً رسیدند."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Ho seguito un corso di primo [soccorso] che consiglierei a tutti.",
+    "en": "I took a first-aid course that I would recommend to everyone.",
+    "de": "Ich habe einen Erste-Hilfe-Kurs gemacht, den ich allen empfehlen würde.",
+    "fa": "یک دوره‌ی کمک‌های اولیه گذراندم که به همه توصیه می‌کنم."
+   }
+  ],
+  "fam": [
+   [
+    "soccorrere",
+    "to help, to rescue",
+    "helfen, retten",
+    "کمک کردن، نجات دادن"
+   ],
+   [
+    "il pronto soccorso",
+    "accident and emergency",
+    "die Notaufnahme",
+    "اورژانس بیمارستان"
+   ],
+   [
+    "il primo soccorso",
+    "first aid",
+    "die Erste Hilfe",
+    "کمک‌های اولیه"
+   ]
+  ],
+  "tip": {
+   "en": "Do not mix them up: “pronto soccorso” is the hospital department, “primo soccorso” is first aid. “I soccorsi” are the rescue teams.",
+   "de": "Nicht verwechseln: „pronto soccorso“ ist die Notaufnahme, „primo soccorso“ die Erste Hilfe. „I soccorsi“ sind die Rettungskräfte."
+  },
+  "it": [
+   [
+    "m",
+    "il soccorso",
+    "i soccorsi",
+    "un soccorso"
+   ]
+  ],
+  "de_f": [
+   [
+    "f",
+    "die Hilfe",
+    "die Hilfen",
+    "eine Hilfe"
+   ],
+   [
+    "f",
+    "die Rettung",
+    "die Rettungen",
+    "eine Rettung"
+   ]
+  ]
+ },
+ {
+  "id": "uscita-di-sicurezza",
+  "lv": "A2",
+  "topic": "Problems and emergencies",
+  "w": "l'uscita di sicurezza",
+  "say": "u·scì·ta di si·cu·réz·za",
+  "pos": "noun",
+  "en": "emergency exit",
+  "de": "der Notausgang",
+  "fa": "خروج اضطراری",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "L'[uscita di sicurezza] è in fondo al corridoio.",
+    "en": "The emergency exit is at the end of the corridor.",
+    "de": "Der Notausgang ist am Ende des Flurs.",
+    "fa": "خروج اضطراری ته راهرو است."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Quando è suonato l'allarme, siamo usciti dall'[uscita di sicurezza].",
+    "en": "When the alarm went off, we left through the emergency exit.",
+    "de": "Als der Alarm losging, sind wir durch den Notausgang hinausgegangen.",
+    "fa": "وقتی زنگ خطر به صدا درآمد، از خروج اضطراری بیرون رفتیم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "È vietato lasciare scatole davanti alle [uscite di sicurezza].",
+    "en": "It is forbidden to leave boxes in front of the emergency exits.",
+    "de": "Es ist verboten, Kartons vor den Notausgängen abzustellen.",
+    "fa": "گذاشتن جعبه جلوی خروج‌های اضطراری ممنوع است."
+   }
+  ],
+  "fam": [
+   [
+    "l'uscita",
+    "exit",
+    "der Ausgang",
+    "خروجی"
+   ],
+   [
+    "la sicurezza",
+    "safety, security",
+    "die Sicherheit",
+    "ایمنی، امنیت"
+   ],
+   [
+    "la scala antincendio",
+    "fire escape",
+    "die Feuertreppe",
+    "پله‌ی فرار"
+   ]
+  ],
+  "tip": {
+   "en": "In the plural only the first word changes: “le uscite di sicurezza”. You will also see “uscita di emergenza”.",
+   "de": "Im Plural ändert sich nur das erste Wort: „le uscite di sicurezza“. Man liest auch „uscita di emergenza“."
+  },
+  "it": [
+   [
+    "f",
+    "l'uscita di sicurezza",
+    "le uscite di sicurezza",
+    "un'uscita di sicurezza"
+   ]
+  ],
+  "de_f": [
+   [
+    "m",
+    "der Notausgang",
+    "die Notausgänge",
+    "ein Notausgang"
+   ]
+  ]
+ },
+ {
+  "id": "farsi-male",
+  "lv": "A2",
+  "topic": "Problems and emergencies",
+  "w": "farsi male",
+  "say": "fàr·si mà·le",
+  "pos": "verb",
+  "en": "to hurt oneself, to get hurt",
+  "de": "sich wehtun, sich verletzen",
+  "fa": "آسیب دیدن، خود را زخمی کردن",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Attento, così [ti fai male]!",
+    "en": "Careful, you'll hurt yourself like that!",
+    "de": "Vorsicht, so tust du dir weh!",
+    "fa": "مواظب باش، این‌طوری به خودت آسیب می‌زنی!"
+   },
+   {
+    "lv": "A2",
+    "it": "[Mi sono fatta male] al ginocchio giocando a tennis.",
+    "en": "I hurt my knee playing tennis.",
+    "de": "Ich habe mir beim Tennisspielen am Knie wehgetan.",
+    "fa": "موقع تنیس بازی کردن زانویم آسیب دید."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Il bambino è caduto, ma non [si è fatto male].",
+    "en": "The child fell, but he didn't hurt himself.",
+    "de": "Das Kind ist hingefallen, hat sich aber nicht wehgetan.",
+    "fa": "بچه زمین خورد، ولی چیزیش نشد."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Metti il casco, non vorrei che tu [ti facessi male].",
+    "en": "Put your helmet on, I wouldn't want you to get hurt.",
+    "de": "Setz den Helm auf, ich möchte nicht, dass du dich verletzt.",
+    "fa": "کلاه ایمنی بگذار، نمی‌خواهم آسیب ببینی."
+   }
+  ],
+  "fam": [
+   [
+    "fare male",
+    "to hurt, to ache",
+    "wehtun",
+    "درد کردن، آسیب زدن"
+   ],
+   [
+    "ferirsi",
+    "to injure oneself",
+    "sich verletzen",
+    "زخمی شدن"
+   ],
+   [
+    "mi fa male il piede",
+    "my foot hurts",
+    "mir tut der Fuß weh",
+    "پایم درد می‌کند"
+   ]
+  ],
+  "tip": {
+   "en": "“Mi fa male la mano” = my hand hurts; “mi sono fatto male alla mano” = I have hurt my hand. The body part takes “a”.",
+   "de": "„Mi fa male la mano“ = mir tut die Hand weh; „mi sono fatto male alla mano“ = ich habe mir an der Hand wehgetan. Der Körperteil steht mit „a“."
+  },
+  "v": {
+   "base": "fare",
+   "aux": "essere",
+   "pp": "fatto",
+   "ger": "facendo",
+   "refl": true,
+   "tail": "male"
+  },
+  "de_v": [
+   [
+    "sich wehtun",
+    "er tut sich weh",
+    "er tat sich weh",
+    "er hat sich wehgetan",
+    ""
+   ],
+   [
+    "sich verletzen",
+    "er verletzt sich",
+    "er verletzte sich",
+    "er hat sich verletzt",
+    "more serious or formal"
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "hurt myself",
+    "past": "hurt myself",
+    "perf": "have hurt myself",
+    "ing": "hurting myself",
+    "inf": "hurt myself"
+   },
+   "de": {
+    "pres": "ich tue mir weh",
+    "past": "ich tat mir weh",
+    "perf": "ich habe mir wehgetan",
+    "inf": "mir wehtun",
+    "sub": "dass ich mir wehtue",
+    "imp": ""
+   },
+   "fa": {
+    "pres": "آسیب می‌بینم",
+    "past": "آسیب دیدم",
+    "perf": "آسیب دیده‌ام",
+    "impf": "آسیب می‌دیدم",
+    "fut": "آسیب خواهم دید",
+    "sub": "آسیب ببینم",
+    "imp": ""
+   }
+  }
+ },
+ {
+  "id": "tagliarsi",
+  "lv": "A2",
+  "topic": "Problems and emergencies",
+  "w": "tagliarsi",
+  "say": "ta·gliàr·si",
+  "pos": "verb",
+  "en": "to cut oneself",
+  "de": "sich schneiden",
+  "fa": "خود را بریدن",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Attenta al coltello, [ti tagli]!",
+    "en": "Be careful with the knife, you'll cut yourself!",
+    "de": "Pass mit dem Messer auf, du schneidest dich!",
+    "fa": "مواظب چاقو باش، دستت را می‌بری!"
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "[Mi sono tagliato] un dito mentre cucinavo.",
+    "en": "I cut my finger while I was cooking.",
+    "de": "Ich habe mir beim Kochen in den Finger geschnitten.",
+    "fa": "موقع آشپزی انگشتم را بریدم."
+   },
+   {
+    "lv": "A2",
+    "it": "Laura [si è tagliata] i capelli da sola.",
+    "en": "Laura cut her own hair.",
+    "de": "Laura hat sich selbst die Haare geschnitten.",
+    "fa": "لائورا خودش موهایش را کوتاه کرد."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Raccogli i vetri con la scopa, prima che qualcuno [si tagli].",
+    "en": "Sweep up the glass before somebody cuts themselves.",
+    "de": "Feg die Scherben zusammen, bevor sich jemand schneidet.",
+    "fa": "قبل از اینکه کسی دستش را ببرد، خرده‌شیشه‌ها را با جارو جمع کن."
+   }
+  ],
+  "fam": [
+   [
+    "il taglio",
+    "cut",
+    "der Schnitt",
+    "بریدگی، برش"
+   ],
+   [
+    "tagliare",
+    "to cut",
+    "schneiden",
+    "بریدن"
+   ],
+   [
+    "il cerotto",
+    "plaster",
+    "das Pflaster",
+    "چسب زخم"
+   ]
+  ],
+  "tip": {
+   "en": "With a body part use the article, not the possessive: “mi sono tagliato il dito”. “Tagliarsi i capelli” can also mean to have a haircut.",
+   "de": "Beim Körperteil steht der Artikel, kein Possessiv: „mi sono tagliato il dito“. „Tagliarsi i capelli“ kann auch heißen, dass man sich die Haare schneiden lässt."
+  },
+  "v": {
+   "base": "tagliare",
+   "aux": "essere",
+   "pp": "tagliato",
+   "ger": "tagliando",
+   "refl": true
+  },
+  "de_v": [
+   [
+    "sich schneiden",
+    "er schneidet sich",
+    "er schnitt sich",
+    "er hat sich geschnitten",
+    ""
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "cut myself",
+    "past": "cut myself",
+    "perf": "have cut myself",
+    "ing": "cutting myself",
+    "inf": "cut myself"
+   },
+   "de": {
+    "pres": "ich schneide mich",
+    "past": "ich schnitt mich",
+    "perf": "ich habe mich geschnitten",
+    "inf": "mich schneiden",
+    "sub": "dass ich mich schneide",
+    "imp": ""
+   },
+   "fa": {
+    "pres": "دستم را می‌برم",
+    "past": "دستم را بریدم",
+    "perf": "دستم را بریده‌ام",
+    "impf": "دستم را می‌بریدم",
+    "fut": "دستم را خواهم برید",
+    "sub": "دستم را ببرم",
+    "imp": ""
+   }
+  }
+ },
+ {
+  "id": "bruciarsi",
+  "lv": "A2",
+  "topic": "Problems and emergencies",
+  "w": "bruciarsi",
+  "say": "bru·ciàr·si",
+  "pos": "verb",
+  "en": "to burn oneself, to get burnt",
+  "de": "sich verbrennen",
+  "fa": "سوختن (دست و بدن)",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Non toccare la pentola, [ti bruci]!",
+    "en": "Don't touch the pot, you'll burn yourself!",
+    "de": "Fass den Topf nicht an, du verbrennst dich!",
+    "fa": "به قابلمه دست نزن، می‌سوزی!"
+   },
+   {
+    "lv": "A2",
+    "it": "[Mi sono bruciata] la lingua con il tè.",
+    "en": "I burnt my tongue on the tea.",
+    "de": "Ich habe mir am Tee die Zunge verbrannt.",
+    "fa": "زبانم با چای سوخت."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Al mare [ci siamo bruciati] tutti le spalle.",
+    "en": "At the seaside we all got sunburnt shoulders.",
+    "de": "Am Meer haben wir uns alle die Schultern verbrannt.",
+    "fa": "کنار دریا شانه‌های همه‌مان آفتاب‌سوخته شد."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Usa un guanto da forno, se non vuoi [bruciarti].",
+    "en": "Use an oven glove if you don't want to burn yourself.",
+    "de": "Nimm einen Ofenhandschuh, wenn du dich nicht verbrennen willst.",
+    "fa": "اگر نمی‌خواهی بسوزی، از دستکش فر استفاده کن."
+   }
+  ],
+  "fam": [
+   [
+    "bruciare",
+    "to burn",
+    "brennen, verbrennen",
+    "سوزاندن، سوختن"
+   ],
+   [
+    "la bruciatura",
+    "burn",
+    "die Brandwunde",
+    "سوختگی"
+   ],
+   [
+    "la scottatura",
+    "burn, sunburn",
+    "der Sonnenbrand, die Verbrennung",
+    "آفتاب‌سوختگی"
+   ]
+  ],
+  "tip": {
+   "en": "For hot liquids and the sun Italians also say “scottarsi”: “mi sono scottato al sole” = I got sunburnt.",
+   "de": "Bei heißen Flüssigkeiten und bei der Sonne sagt man auch „scottarsi“: „mi sono scottato al sole“ = ich habe einen Sonnenbrand."
+  },
+  "v": {
+   "base": "bruciare",
+   "aux": "essere",
+   "pp": "bruciato",
+   "ger": "bruciando",
+   "refl": true
+  },
+  "de_v": [
+   [
+    "sich verbrennen",
+    "er verbrennt sich",
+    "er verbrannte sich",
+    "er hat sich verbrannt",
+    ""
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "burn myself",
+    "past": "burnt myself",
+    "perf": "have burnt myself",
+    "ing": "burning myself",
+    "inf": "burn myself"
+   },
+   "de": {
+    "pres": "ich verbrenne mich",
+    "past": "ich verbrannte mich",
+    "perf": "ich habe mich verbrannt",
+    "inf": "mich verbrennen",
+    "sub": "dass ich mich verbrenne",
+    "imp": ""
+   },
+   "fa": {
+    "pres": "می‌سوزم",
+    "past": "سوختم",
+    "perf": "سوخته‌ام",
+    "impf": "می‌سوختم",
+    "fut": "خواهم سوخت",
+    "sub": "بسوزم",
+    "imp": ""
+   }
+  }
+ },
+ {
+  "id": "spaventarsi",
+  "lv": "A2",
+  "topic": "Problems and emergencies",
+  "w": "spaventarsi",
+  "say": "spa·ven·tàr·si",
+  "pos": "verb",
+  "en": "to get frightened, to get a fright",
+  "de": "erschrecken, Angst bekommen",
+  "fa": "ترسیدن، وحشت کردن",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Il mio gatto [si spaventa] per ogni rumore.",
+    "en": "My cat gets frightened by every noise.",
+    "de": "Meine Katze erschrickt bei jedem Geräusch.",
+    "fa": "گربه‌ام از هر صدایی می‌ترسد."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "[Mi sono spaventato] quando si è spenta la luce.",
+    "en": "I got a fright when the light went out.",
+    "de": "Ich bin erschrocken, als das Licht ausging.",
+    "fa": "وقتی برق رفت ترسیدم."
+   },
+   {
+    "lv": "A2",
+    "it": "Da piccole [ci spaventavamo] sempre con i temporali.",
+    "en": "When we were little we always got scared in thunderstorms.",
+    "de": "Als Kinder haben wir uns bei Gewitter immer erschreckt.",
+    "fa": "بچه که بودیم همیشه از رعدوبرق می‌ترسیدیم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Parlale con calma, così non [si spaventa] più del necessario.",
+    "en": "Speak to her calmly, so that she doesn't get more frightened than necessary.",
+    "de": "Sprich ruhig mit ihr, damit sie nicht mehr Angst bekommt als nötig.",
+    "fa": "آرام با او حرف بزن تا بیش از حد نترسد."
+   }
+  ],
+  "fam": [
+   [
+    "lo spavento",
+    "fright, scare",
+    "der Schreck",
+    "ترس ناگهانی"
+   ],
+   [
+    "spaventare",
+    "to frighten",
+    "erschrecken (jemanden)",
+    "ترساندن"
+   ],
+   [
+    "spaventoso",
+    "frightening",
+    "erschreckend",
+    "ترسناک"
+   ]
+  ],
+  "tip": {
+   "en": "“Spaventarsi” is a sudden scare; “avere paura” is being afraid in general: “ho paura dei cani”.",
+   "de": "„Spaventarsi“ ist ein plötzlicher Schreck, „avere paura“ heißt allgemein Angst haben: „ho paura dei cani“."
+  },
+  "v": {
+   "base": "spaventare",
+   "aux": "essere",
+   "pp": "spaventato",
+   "ger": "spaventando",
+   "refl": true
+  },
+  "de_v": [
+   [
+    "erschrecken",
+    "er erschrickt",
+    "er erschrak",
+    "er ist erschrocken",
+    ""
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "get frightened",
+    "past": "got frightened",
+    "perf": "have got frightened",
+    "ing": "getting frightened",
+    "inf": "get frightened"
+   },
+   "de": {
+    "pres": "ich erschrecke",
+    "past": "ich erschrak",
+    "perf": "ich bin erschrocken",
+    "inf": "erschrecken",
+    "sub": "dass ich erschrecke",
+    "imp": "erschrick nicht!"
+   },
+   "fa": {
+    "pres": "می‌ترسم",
+    "past": "ترسیدم",
+    "perf": "ترسیده‌ام",
+    "impf": "می‌ترسیدم",
+    "fut": "خواهم ترسید",
+    "sub": "بترسم",
+    "imp": "نترس!"
+   }
+  }
+ },
+ {
+  "id": "difficolta",
+  "lv": "A2",
+  "topic": "Problems and emergencies",
+  "w": "la difficoltà",
+  "say": "dif·fi·col·tà",
+  "pos": "noun",
+  "en": "difficulty, trouble",
+  "de": "die Schwierigkeit",
+  "fa": "سختی، دشواری",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Ho qualche [difficoltà] con i verbi.",
+    "en": "I have some difficulty with verbs.",
+    "de": "Ich habe ein paar Schwierigkeiten mit den Verben.",
+    "fa": "با فعل‌ها کمی مشکل دارم."
+   },
+   {
+    "lv": "A2",
+    "it": "All'inizio abbiamo avuto molte [difficoltà], poi è andata meglio.",
+    "en": "At first we had a lot of difficulties, then things got better.",
+    "de": "Am Anfang hatten wir viele Schwierigkeiten, dann lief es besser.",
+    "fa": "اولش سختی‌های زیادی داشتیم، بعد بهتر شد."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Quando un amico è in [difficoltà], cerco di stargli vicino.",
+    "en": "When a friend is in trouble, I try to be there for him.",
+    "de": "Wenn ein Freund in Schwierigkeiten ist, versuche ich, für ihn da zu sein.",
+    "fa": "وقتی دوستی در سختی است، سعی می‌کنم کنارش باشم."
+   }
+  ],
+  "fam": [
+   [
+    "difficile",
+    "difficult",
+    "schwierig",
+    "سخت"
+   ],
+   [
+    "senza difficoltà",
+    "easily, without difficulty",
+    "ohne Schwierigkeiten",
+    "به‌آسانی"
+   ],
+   [
+    "la facilità",
+    "ease",
+    "die Leichtigkeit",
+    "آسانی"
+   ]
+  ],
+  "tip": {
+   "en": "It never changes in the plural: “una difficoltà, molte difficoltà”. “Avere difficoltà a” + infinitive: “ho difficoltà a dormire”.",
+   "de": "Im Plural unverändert: „una difficoltà, molte difficoltà“. „Avere difficoltà a“ + Infinitiv: „ho difficoltà a dormire“."
+  },
+  "it": [
+   [
+    "f",
+    "la difficoltà",
+    "le difficoltà",
+    "una difficoltà"
+   ]
+  ],
+  "de_f": [
+   [
+    "f",
+    "die Schwierigkeit",
+    "die Schwierigkeiten",
+    "eine Schwierigkeit"
+   ]
+  ]
+ },
+ {
+  "id": "lamentarsi",
+  "lv": "A2",
+  "topic": "Problems and emergencies",
+  "w": "lamentarsi",
+  "say": "la·men·tàr·si",
+  "pos": "verb",
+  "en": "to complain",
+  "de": "sich beschweren, klagen",
+  "fa": "شکایت کردن، غر زدن",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Il mio collega [si lamenta] sempre del capo.",
+    "en": "My colleague is always complaining about the boss.",
+    "de": "Mein Kollege beschwert sich ständig über den Chef.",
+    "fa": "همکارم همیشه از رئیس شکایت می‌کند."
+   },
+   {
+    "lv": "A2",
+    "it": "[Ci siamo lamentate] con il direttore dell'albergo.",
+    "en": "We complained to the hotel manager.",
+    "de": "Wir haben uns beim Hoteldirektor beschwert.",
+    "fa": "به مدیر هتل شکایت کردیم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Invece di [lamentarsi], potrebbero cercare una soluzione.",
+    "en": "Instead of complaining, they could look for a solution.",
+    "de": "Anstatt sich zu beschweren, könnten sie eine Lösung suchen.",
+    "fa": "به جای غر زدن می‌توانستند دنبال راه‌حل بگردند."
+   },
+   {
+    "lv": "A1",
+    "it": "Come va? Non [mi lamento], grazie!",
+    "en": "How are things? I can't complain, thanks!",
+    "de": "Wie geht's? Ich kann nicht klagen, danke!",
+    "fa": "اوضاع چطور است؟ شکر خدا بد نیست، ممنون!"
+   }
+  ],
+  "fam": [
+   [
+    "il lamento",
+    "moan, lament",
+    "das Klagen, das Jammern",
+    "ناله"
+   ],
+   [
+    "la lamentela",
+    "complaint",
+    "die Beschwerde",
+    "گله، شکایت"
+   ],
+   [
+    "il reclamo",
+    "formal complaint",
+    "die Reklamation",
+    "شکایت رسمی"
+   ]
+  ],
+  "tip": {
+   "en": "Complain about something: “di”; to somebody: “con”. “Non mi lamento” is a typical reply to “Come va?”.",
+   "de": "Über etwas: „di“; bei jemandem: „con“. „Non mi lamento“ ist eine typische Antwort auf „Come va?“."
+  },
+  "v": {
+   "base": "lamentare",
+   "aux": "essere",
+   "pp": "lamentato",
+   "ger": "lamentando",
+   "refl": true
+  },
+  "de_v": [
+   [
+    "sich beschweren",
+    "er beschwert sich",
+    "er beschwerte sich",
+    "er hat sich beschwert",
+    ""
+   ],
+   [
+    "klagen",
+    "er klagt",
+    "er klagte",
+    "er hat geklagt",
+    "about pain or life"
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "complain",
+    "past": "complained",
+    "perf": "have complained",
+    "ing": "complaining",
+    "inf": "complain"
+   },
+   "de": {
+    "pres": "ich beschwere mich",
+    "past": "ich beschwerte mich",
+    "perf": "ich habe mich beschwert",
+    "inf": "mich beschweren",
+    "sub": "dass ich mich beschwere",
+    "imp": "beschwer dich!"
+   },
+   "fa": {
+    "pres": "شکایت می‌کنم",
+    "past": "شکایت کردم",
+    "perf": "شکایت کرده‌ام",
+    "impf": "شکایت می‌کردم",
+    "fut": "شکایت خواهم کرد",
+    "sub": "شکایت کنم",
+    "imp": "شکایت کن!"
+   }
+  }
+ },
+ {
+  "id": "disturbare",
+  "lv": "A2",
+  "topic": "Problems and emergencies",
+  "w": "disturbare",
+  "say": "di·stur·bà·re",
+  "pos": "verb",
+  "en": "to disturb, to bother",
+  "de": "stören",
+  "fa": "مزاحم شدن",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Buongiorno signora, La [disturbo]?",
+    "en": "Good morning, madam, am I disturbing you?",
+    "de": "Guten Tag, störe ich Sie?",
+    "fa": "سلام خانم، مزاحمتان هستم؟"
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Il telefono mi [ha disturbato] tutta la mattina.",
+    "en": "The phone disturbed me all morning.",
+    "de": "Das Telefon hat mich den ganzen Vormittag gestört.",
+    "fa": "تلفن تمام صبح مزاحمم شد."
+   },
+   {
+    "lv": "B1",
+    "it": "Se la musica La [disturbasse], me lo dica pure.",
+    "en": "If the music should bother you, please do tell me.",
+    "de": "Falls die Musik Sie stören sollte, sagen Sie es mir ruhig.",
+    "fa": "اگر موسیقی مزاحمتان بود، لطفاً به من بگویید."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Non [disturbate] il nonno, sta ancora dormendo.",
+    "en": "Don't disturb Grandpa, he's still sleeping.",
+    "de": "Stört Opa nicht, er schläft noch.",
+    "fa": "مزاحم پدربزرگ نشوید، هنوز خواب است."
+   }
+  ],
+  "fam": [
+   [
+    "il disturbo",
+    "bother; disorder",
+    "die Störung",
+    "مزاحمت؛ اختلال"
+   ],
+   [
+    "si prega di non disturbare",
+    "please do not disturb",
+    "bitte nicht stören",
+    "لطفاً مزاحم نشوید"
+   ],
+   [
+    "dare fastidio a",
+    "to annoy",
+    "stören, ärgern",
+    "اذیت کردن"
+   ]
+  ],
+  "tip": {
+   "en": "“Disturbo?” is a polite question when you knock or phone. It takes a direct object: “lo disturbo”, like German “stören”.",
+   "de": "„Disturbo?“ ist eine höfliche Frage, wenn man anklopft oder anruft. Es steht wie „stören“ mit direktem Objekt: „lo disturbo“."
+  },
+  "v": {
+   "base": "disturbare",
+   "aux": "avere",
+   "pp": "disturbato",
+   "ger": "disturbando"
+  },
+  "de_v": [
+   [
+    "stören",
+    "er stört",
+    "er störte",
+    "er hat gestört",
+    ""
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "disturb",
+    "past": "disturbed",
+    "perf": "have disturbed",
+    "ing": "disturbing",
+    "inf": "disturb"
+   },
+   "de": {
+    "pres": "ich störe",
+    "past": "ich störte",
+    "perf": "ich habe gestört",
+    "inf": "stören",
+    "sub": "dass ich störe",
+    "imp": "stör nicht!"
+   },
+   "fa": {
+    "pres": "مزاحم می‌شوم",
+    "past": "مزاحم شدم",
+    "perf": "مزاحم شده‌ام",
+    "impf": "مزاحم می‌شدم",
+    "fut": "مزاحم خواهم شد",
+    "sub": "مزاحم شوم",
+    "imp": "مزاحم نشو!"
+   }
+  }
+ },
+ {
+  "id": "confusione",
+  "lv": "A2",
+  "topic": "Problems and emergencies",
+  "w": "la confusione",
+  "say": "con·fu·sió·ne",
+  "pos": "noun",
+  "en": "confusion, mess, chaos",
+  "de": "das Durcheinander, die Verwirrung",
+  "fa": "شلوغی، سردرگمی",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Che [confusione] in questa stanza!",
+    "en": "What a mess in this room!",
+    "de": "Was für ein Durcheinander in diesem Zimmer!",
+    "fa": "چه به‌هم‌ریختگی‌ای در این اتاق!"
+   },
+   {
+    "lv": "A2",
+    "it": "Al mercato c'era molta [confusione] e siamo andate via.",
+    "en": "The market was very crowded and noisy, so we left.",
+    "de": "Auf dem Markt herrschte großes Gedränge, und wir sind gegangen.",
+    "fa": "بازار خیلی شلوغ بود و ما رفتیم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Le nuove regole hanno creato [confusione] tra i viaggiatori.",
+    "en": "The new rules caused confusion among travellers.",
+    "de": "Die neuen Regeln haben bei den Reisenden für Verwirrung gesorgt.",
+    "fa": "قوانین جدید باعث سردرگمی مسافرها شد."
+   }
+  ],
+  "fam": [
+   [
+    "confondere",
+    "to confuse, to mix up",
+    "verwechseln, verwirren",
+    "قاطی کردن، گیج کردن"
+   ],
+   [
+    "confuso",
+    "confused",
+    "verwirrt",
+    "گیج، سردرگم"
+   ],
+   [
+    "fare confusione",
+    "to make a mess; to mix things up",
+    "Durcheinander machen; etwas verwechseln",
+    "شلوغ کردن؛ اشتباه گرفتن"
+   ]
+  ],
+  "tip": {
+   "en": "Besides mental confusion it very often means noise and crowds: “c'è troppa confusione qui”.",
+   "de": "Außer Verwirrung bedeutet es sehr oft Lärm und Gedränge: „c'è troppa confusione qui“."
+  },
+  "it": [
+   [
+    "f",
+    "la confusione",
+    "le confusioni",
+    "una confusione"
+   ]
+  ],
+  "de_f": [
+   [
+    "n",
+    "das Durcheinander",
+    "",
+    "ein Durcheinander"
+   ],
+   [
+    "f",
+    "die Verwirrung",
+    "die Verwirrungen",
+    "eine Verwirrung"
+   ]
+  ]
+ },
+ {
+  "id": "disastro",
+  "lv": "A2",
+  "topic": "Problems and emergencies",
+  "w": "il disastro",
+  "say": "di·sà·stro",
+  "pos": "noun",
+  "en": "disaster",
+  "de": "die Katastrophe, das Desaster",
+  "fa": "فاجعه",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "In cucina sono un [disastro]!",
+    "en": "I'm a disaster in the kitchen!",
+    "de": "In der Küche bin ich eine Katastrophe!",
+    "fa": "من در آشپزی افتضاحم!"
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "La prima lezione di guida è stata un [disastro].",
+    "en": "My first driving lesson was a disaster.",
+    "de": "Die erste Fahrstunde war eine Katastrophe.",
+    "fa": "اولین جلسه‌ی رانندگی فاجعه بود."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Dopo il [disastro], gente da tutto il Paese è venuta ad aiutare.",
+    "en": "After the disaster, people from all over the country came to help.",
+    "de": "Nach der Katastrophe kamen Menschen aus dem ganzen Land, um zu helfen.",
+    "fa": "بعد از فاجعه، مردم از سراسر کشور برای کمک آمدند."
+   }
+  ],
+  "fam": [
+   [
+    "disastroso",
+    "disastrous",
+    "katastrophal",
+    "فاجعه‌بار"
+   ],
+   [
+    "il disastro naturale",
+    "natural disaster",
+    "die Naturkatastrophe",
+    "فاجعه‌ی طبیعی"
+   ],
+   [
+    "la catastrofe",
+    "catastrophe",
+    "die Katastrophe",
+    "فاجعه"
+   ]
+  ],
+  "tip": {
+   "en": "Italians use it with humour for small things too: a burnt cake, a messy room, or themselves: “sono un disastro!”.",
+   "de": "Man benutzt es auch scherzhaft für Kleines: ein verbrannter Kuchen, ein unordentliches Zimmer oder man selbst: „sono un disastro!“."
+  },
+  "it": [
+   [
+    "m",
+    "il disastro",
+    "i disastri",
+    "un disastro"
+   ]
+  ],
+  "de_f": [
+   [
+    "f",
+    "die Katastrophe",
+    "die Katastrophen",
+    "eine Katastrophe"
+   ],
+   [
+    "n",
+    "das Desaster",
+    "die Desaster",
+    "ein Desaster"
+   ]
+  ]
+ },
+ {
+  "id": "danno",
+  "lv": "B1",
+  "topic": "Problems and emergencies",
+  "w": "il danno",
+  "say": "dàn·no",
+  "pos": "noun",
+  "en": "damage, harm",
+  "de": "der Schaden",
+  "fa": "خسارت، آسیب",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Il [danno] alla macchina è piccolo.",
+    "en": "The damage to the car is small.",
+    "de": "Der Schaden am Auto ist klein.",
+    "fa": "خسارت ماشین کم است."
+   },
+   {
+    "lv": "A2",
+    "it": "La grandine ha fatto molti [danni] in campagna.",
+    "en": "The hail did a lot of damage in the countryside.",
+    "de": "Der Hagel hat auf dem Land viele Schäden angerichtet.",
+    "fa": "تگرگ در روستا خسارت زیادی زد."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "L'assicurazione dovrebbe coprire tutti i [danni] causati dall'acqua.",
+    "en": "The insurance should cover all the damage caused by the water.",
+    "de": "Die Versicherung müsste alle durch das Wasser verursachten Schäden decken.",
+    "fa": "بیمه باید تمام خسارت‌های ناشی از آب را پوشش بدهد."
+   }
+  ],
+  "fam": [
+   [
+    "danneggiare",
+    "to damage",
+    "beschädigen",
+    "آسیب زدن"
+   ],
+   [
+    "dannoso",
+    "harmful",
+    "schädlich",
+    "مضر، زیان‌آور"
+   ],
+   [
+    "risarcire i danni",
+    "to pay damages",
+    "Schadenersatz leisten",
+    "جبران خسارت کردن"
+   ]
+  ],
+  "tip": {
+   "en": "Do not confuse “danno” with “danno” from “dare” (they give): same spelling, same sound. Context helps.",
+   "de": "„Il danno“ (Schaden) und „danno“ von „dare“ (sie geben) schreibt und spricht man gleich. Der Kontext hilft."
+  },
+  "it": [
+   [
+    "m",
+    "il danno",
+    "i danni",
+    "un danno"
+   ]
+  ],
+  "de_f": [
+   [
+    "m",
+    "der Schaden",
+    "die Schäden",
+    "ein Schaden"
+   ]
+  ]
+ },
+ {
+  "id": "danneggiare",
+  "lv": "B1",
+  "topic": "Problems and emergencies",
+  "w": "danneggiare",
+  "say": "dan·neg·già·re",
+  "pos": "verb",
+  "en": "to damage, to harm",
+  "de": "beschädigen, schaden",
+  "fa": "آسیب زدن، خسارت زدن",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Troppo sole [danneggia] la pelle.",
+    "en": "Too much sun damages your skin.",
+    "de": "Zu viel Sonne schadet der Haut.",
+    "fa": "آفتاب زیاد به پوست آسیب می‌زند."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Il camion [ha danneggiato] il cancello della scuola.",
+    "en": "The lorry damaged the school gate.",
+    "de": "Der Lastwagen hat das Schultor beschädigt.",
+    "fa": "کامیون به دروازه‌ی مدرسه خسارت زد."
+   },
+   {
+    "lv": "B1",
+    "it": "Molti monumenti [sono stati danneggiati] dal terremoto.",
+    "en": "Many monuments were damaged by the earthquake.",
+    "de": "Viele Denkmäler wurden durch das Erdbeben beschädigt.",
+    "fa": "بناهای تاریخی زیادی در زلزله آسیب دیدند."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Ho paura che questa storia [danneggi] la sua carriera.",
+    "en": "I'm afraid this story will harm her career.",
+    "de": "Ich habe Angst, dass diese Geschichte ihrer Karriere schadet.",
+    "fa": "می‌ترسم این ماجرا به شغلش لطمه بزند."
+   }
+  ],
+  "fam": [
+   [
+    "il danno",
+    "damage",
+    "der Schaden",
+    "خسارت"
+   ],
+   [
+    "danneggiato",
+    "damaged",
+    "beschädigt",
+    "آسیب‌دیده"
+   ],
+   [
+    "rovinare",
+    "to ruin, to spoil",
+    "ruinieren, verderben",
+    "خراب کردن"
+   ]
+  ],
+  "tip": {
+   "en": "In conversation “rovinare” is more common: “ho rovinato la giacca”. “Danneggiare” is used in reports and insurance papers.",
+   "de": "Im Gespräch ist „rovinare“ häufiger: „ho rovinato la giacca“. „Danneggiare“ steht in Berichten und Versicherungspapieren."
+  },
+  "v": {
+   "base": "danneggiare",
+   "aux": "avere",
+   "pp": "danneggiato",
+   "ger": "danneggiando"
+  },
+  "de_v": [
+   [
+    "beschädigen",
+    "er beschädigt",
+    "er beschädigte",
+    "er hat beschädigt",
+    "objects"
+   ],
+   [
+    "schaden",
+    "er schadet",
+    "er schadete",
+    "er hat geschadet",
+    "people, health (with dative)"
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "damage",
+    "past": "damaged",
+    "perf": "have damaged",
+    "ing": "damaging",
+    "inf": "damage"
+   },
+   "de": {
+    "pres": "ich beschädige",
+    "past": "ich beschädigte",
+    "perf": "ich habe beschädigt",
+    "inf": "beschädigen",
+    "sub": "dass ich beschädige",
+    "imp": ""
+   },
+   "fa": {
+    "pres": "آسیب می‌زنم",
+    "past": "آسیب زدم",
+    "perf": "آسیب زده‌ام",
+    "impf": "آسیب می‌زدم",
+    "fut": "آسیب خواهم زد",
+    "sub": "آسیب بزنم",
+    "imp": ""
+   }
+  }
+ },
+ {
+  "id": "risarcimento",
+  "lv": "B1",
+  "topic": "Problems and emergencies",
+  "w": "il risarcimento",
+  "say": "ri·sar·ci·mén·to",
+  "pos": "noun",
+  "en": "compensation, damages",
+  "de": "die Entschädigung, der Schadenersatz",
+  "fa": "غرامت، جبران خسارت",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Voglio un [risarcimento] per la valigia rotta.",
+    "en": "I want compensation for the broken suitcase.",
+    "de": "Ich möchte eine Entschädigung für den kaputten Koffer.",
+    "fa": "برای چمدان شکسته غرامت می‌خواهم."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "La compagnia ci ha dato un [risarcimento] per il ritardo.",
+    "en": "The company gave us compensation for the delay.",
+    "de": "Die Gesellschaft hat uns eine Entschädigung für die Verspätung gezahlt.",
+    "fa": "شرکت بابت تأخیر به ما غرامت داد."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Se il volo venisse cancellato, avreste diritto a un [risarcimento].",
+    "en": "If the flight were cancelled, you would be entitled to compensation.",
+    "de": "Wenn der Flug gestrichen würde, hättet ihr Anspruch auf eine Entschädigung.",
+    "fa": "اگر پرواز لغو می‌شد، حق دریافت غرامت داشتید."
+   }
+  ],
+  "fam": [
+   [
+    "risarcire",
+    "to compensate",
+    "entschädigen",
+    "غرامت دادن، جبران کردن"
+   ],
+   [
+    "chiedere un risarcimento",
+    "to claim compensation",
+    "eine Entschädigung fordern",
+    "غرامت خواستن"
+   ],
+   [
+    "il rimborso",
+    "refund",
+    "die Rückerstattung",
+    "بازپرداخت"
+   ]
+  ],
+  "tip": {
+   "en": "“Rimborso” gives you back what you paid; “risarcimento” makes up for a damage you suffered.",
+   "de": "„Rimborso“ ist die Rückzahlung dessen, was man bezahlt hat; „risarcimento“ gleicht einen erlittenen Schaden aus."
+  },
+  "it": [
+   [
+    "m",
+    "il risarcimento",
+    "i risarcimenti",
+    "un risarcimento"
+   ]
+  ],
+  "de_f": [
+   [
+    "f",
+    "die Entschädigung",
+    "die Entschädigungen",
+    "eine Entschädigung"
+   ],
+   [
+    "m",
+    "der Schadenersatz",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "rottura",
+  "lv": "B1",
+  "topic": "Problems and emergencies",
+  "w": "la rottura",
+  "say": "rot·tù·ra",
+  "pos": "noun",
+  "en": "break, breakage; break-up",
+  "de": "der Bruch, die Trennung",
+  "fa": "شکستگی؛ جدایی",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "C'è una [rottura] nel tubo dell'acqua.",
+    "en": "There's a break in the water pipe.",
+    "de": "Die Wasserleitung hat einen Bruch.",
+    "fa": "لوله‌ی آب شکستگی دارد."
+   },
+   {
+    "lv": "A2",
+    "it": "Dopo la [rottura] con Andrea ho cambiato città.",
+    "en": "After the break-up with Andrea I moved to another city.",
+    "de": "Nach der Trennung von Andrea bin ich in eine andere Stadt gezogen.",
+    "fa": "بعد از جدایی از آندره‌آ به شهر دیگری رفتم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Non so quale sia stata la causa della [rottura] tra i due fratelli.",
+    "en": "I don't know what caused the rift between the two brothers.",
+    "de": "Ich weiß nicht, was der Grund für den Bruch zwischen den beiden Brüdern war.",
+    "fa": "نمی‌دانم علت قطع رابطه‌ی دو برادر چه بود."
+   }
+  ],
+  "fam": [
+   [
+    "rompere",
+    "to break",
+    "brechen, kaputt machen",
+    "شکستن"
+   ],
+   [
+    "rotto",
+    "broken",
+    "kaputt, gebrochen",
+    "شکسته، خراب"
+   ],
+   [
+    "la frattura",
+    "fracture",
+    "der Knochenbruch",
+    "شکستگی استخوان"
+   ]
+  ],
+  "tip": {
+   "en": "For a broken bone the medical word is “frattura”. In slang “che rottura!” means “what a pain!”.",
+   "de": "Beim Knochen heißt es medizinisch „frattura“. Umgangssprachlich bedeutet „che rottura!“ „wie nervig!“."
+  },
+  "it": [
+   [
+    "f",
+    "la rottura",
+    "le rotture",
+    "una rottura"
+   ]
+  ],
+  "de_f": [
+   [
+    "m",
+    "der Bruch",
+    "die Brüche",
+    "ein Bruch"
+   ],
+   [
+    "f",
+    "die Trennung",
+    "die Trennungen",
+    "eine Trennung"
+   ]
+  ]
+ },
+ {
+  "id": "blackout",
+  "lv": "B1",
+  "topic": "Problems and emergencies",
+  "w": "il blackout",
+  "say": "blè·kaut",
+  "pos": "noun",
+  "en": "power cut, blackout",
+  "de": "der Stromausfall, der Blackout",
+  "fa": "قطعی برق، خاموشی",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "C'è un [blackout], dove sono le candele?",
+    "en": "There's a power cut, where are the candles?",
+    "de": "Es ist Stromausfall, wo sind die Kerzen?",
+    "fa": "برق رفته، شمع‌ها کجاست؟"
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Durante il [blackout] abbiamo cenato al buio.",
+    "en": "During the power cut we had dinner in the dark.",
+    "de": "Während des Stromausfalls haben wir im Dunkeln zu Abend gegessen.",
+    "fa": "موقع قطعی برق در تاریکی شام خوردیم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Il [blackout] che ha colpito la città è durato quasi sei ore.",
+    "en": "The power cut that hit the city lasted almost six hours.",
+    "de": "Der Stromausfall, von dem die Stadt betroffen war, dauerte fast sechs Stunden.",
+    "fa": "قطعی برقی که شهر را فراگرفت تقریباً شش ساعت طول کشید."
+   }
+  ],
+  "fam": [
+   [
+    "la corrente",
+    "electric current",
+    "der Strom",
+    "جریان برق"
+   ],
+   [
+    "è andata via la luce",
+    "the power has gone out",
+    "der Strom ist ausgefallen",
+    "برق رفت"
+   ],
+   [
+    "la candela",
+    "candle",
+    "die Kerze",
+    "شمع"
+   ]
+  ],
+  "tip": {
+   "en": "English words do not change in the Italian plural: “i blackout”. At home people usually say “è andata via la luce”.",
+   "de": "Englische Wörter bleiben im italienischen Plural gleich: „i blackout“. Zu Hause sagt man meist „è andata via la luce“."
+  },
+  "it": [
+   [
+    "m",
+    "il blackout",
+    "i blackout",
+    "un blackout"
+   ]
+  ],
+  "de_f": [
+   [
+    "m",
+    "der Stromausfall",
+    "die Stromausfälle",
+    "ein Stromausfall"
+   ],
+   [
+    "m",
+    "der Blackout",
+    "die Blackouts",
+    "ein Blackout"
+   ]
+  ]
+ },
+ {
+  "id": "allagamento",
+  "lv": "B1",
+  "topic": "Problems and emergencies",
+  "w": "l'allagamento",
+  "say": "al·la·ga·mén·to",
+  "pos": "noun",
+  "en": "flooding, flood",
+  "de": "die Überschwemmung",
+  "fa": "آب‌گرفتگی",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Attenzione, c'è un [allagamento] in cantina!",
+    "en": "Careful, the cellar is flooded!",
+    "de": "Achtung, der Keller steht unter Wasser!",
+    "fa": "مواظب باش، زیرزمین را آب گرفته!"
+   },
+   {
+    "lv": "A2",
+    "it": "La lavatrice si è rotta e ha causato un [allagamento].",
+    "en": "The washing machine broke and caused a flood.",
+    "de": "Die Waschmaschine ist kaputtgegangen und hat eine Überschwemmung verursacht.",
+    "fa": "ماشین لباسشویی خراب شد و خانه را آب گرفت."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Se continuasse a piovere così, ci sarebbero [allagamenti] in tutta la zona.",
+    "en": "If it kept raining like this, there would be flooding in the whole area.",
+    "de": "Wenn es so weiterregnen würde, gäbe es in der ganzen Gegend Überschwemmungen.",
+    "fa": "اگر باران همین‌طور ادامه پیدا کند، تمام منطقه دچار آب‌گرفتگی می‌شود."
+   }
+  ],
+  "fam": [
+   [
+    "allagare",
+    "to flood",
+    "überschwemmen, unter Wasser setzen",
+    "زیر آب بردن"
+   ],
+   [
+    "il lago",
+    "lake",
+    "der See",
+    "دریاچه"
+   ],
+   [
+    "l'alluvione",
+    "flood (natural disaster)",
+    "die Flut, das Hochwasser",
+    "سیل"
+   ]
+  ],
+  "tip": {
+   "en": "It contains “lago”: a room turned into a lake. A big flood from a river is “l'alluvione” (feminine).",
+   "de": "Darin steckt „lago“: Der Raum wird zum See. Ein großes Hochwasser heißt „l'alluvione“ (feminin)."
+  },
+  "it": [
+   [
+    "m",
+    "l'allagamento",
+    "gli allagamenti",
+    "un allagamento"
+   ]
+  ],
+  "de_f": [
+   [
+    "f",
+    "die Überschwemmung",
+    "die Überschwemmungen",
+    "eine Überschwemmung"
+   ]
+  ]
+ },
+ {
+  "id": "crollare",
+  "lv": "B1",
+  "topic": "Problems and emergencies",
+  "w": "crollare",
+  "say": "crol·là·re",
+  "pos": "verb",
+  "en": "to collapse",
+  "de": "einstürzen, zusammenbrechen",
+  "fa": "فرو ریختن، از پا افتادن",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Attenzione, il muro [crolla]!",
+    "en": "Watch out, the wall is collapsing!",
+    "de": "Vorsicht, die Mauer stürzt ein!",
+    "fa": "مواظب باشید، دیوار دارد می‌ریزد!"
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Durante il terremoto [sono crollate] tre case.",
+    "en": "Three houses collapsed during the earthquake.",
+    "de": "Bei dem Erdbeben sind drei Häuser eingestürzt.",
+    "fa": "در زلزله سه خانه فرو ریخت."
+   },
+   {
+    "lv": "A2",
+    "it": "Ieri sera [sono crollata] sul divano alle nove.",
+    "en": "Last night I crashed out on the sofa at nine.",
+    "de": "Gestern Abend bin ich um neun auf dem Sofa eingeschlafen, so müde war ich.",
+    "fa": "دیشب ساعت نه از خستگی روی مبل بیهوش شدم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Si temeva che il tetto [crollasse] sotto il peso della neve.",
+    "en": "It was feared that the roof would collapse under the weight of the snow.",
+    "de": "Man befürchtete, dass das Dach unter der Last des Schnees einstürzen könnte.",
+    "fa": "بیم آن می‌رفت که سقف زیر سنگینی برف فرو بریزد."
+   }
+  ],
+  "fam": [
+   [
+    "il crollo",
+    "collapse",
+    "der Einsturz",
+    "ریزش، فروپاشی"
+   ],
+   [
+    "crollare dal sonno",
+    "to be dead tired",
+    "zum Umfallen müde sein",
+    "از خواب بیهوش شدن"
+   ],
+   [
+    "cadere",
+    "to fall",
+    "fallen",
+    "افتادن"
+   ]
+  ],
+  "tip": {
+   "en": "It takes “essere”: “il muro è crollato”. Prices can also “crollare”, that is, drop sharply.",
+   "de": "Es bildet das Perfekt mit „essere“: „il muro è crollato“. Auch Preise können „crollare“, also stark fallen."
+  },
+  "v": {
+   "base": "crollare",
+   "aux": "essere",
+   "pp": "crollato",
+   "ger": "crollando"
+  },
+  "de_v": [
+   [
+    "einstürzen",
+    "er stürzt ein",
+    "er stürzte ein",
+    "er ist eingestürzt",
+    "buildings"
+   ],
+   [
+    "zusammenbrechen",
+    "er bricht zusammen",
+    "er brach zusammen",
+    "er ist zusammengebrochen",
+    "people, systems"
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "collapse",
+    "past": "collapsed",
+    "perf": "have collapsed",
+    "ing": "collapsing",
+    "inf": "collapse"
+   },
+   "de": {
+    "pres": "ich breche zusammen",
+    "past": "ich brach zusammen",
+    "perf": "ich bin zusammengebrochen",
+    "inf": "zusammenbrechen",
+    "sub": "dass ich zusammenbreche",
+    "imp": ""
+   },
+   "fa": {
+    "pres": "از پا می‌افتم",
+    "past": "از پا افتادم",
+    "perf": "از پا افتاده‌ام",
+    "impf": "از پا می‌افتادم",
+    "fut": "از پا خواهم افتاد",
+    "sub": "از پا بیفتم",
+    "imp": ""
+   }
+  }
+ },
+ {
+  "id": "crollo",
+  "lv": "B1",
+  "topic": "Problems and emergencies",
+  "w": "il crollo",
+  "say": "cròl·lo",
+  "pos": "noun",
+  "en": "collapse, crash",
+  "de": "der Einsturz, der Zusammenbruch",
+  "fa": "ریزش، فروپاشی، سقوط",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "La strada è chiusa per un [crollo].",
+    "en": "The road is closed because of a collapse.",
+    "de": "Die Straße ist wegen eines Einsturzes gesperrt.",
+    "fa": "جاده به علت ریزش بسته است."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Per fortuna nel [crollo] del muro nessuno si è fatto male.",
+    "en": "Luckily nobody was hurt when the wall collapsed.",
+    "de": "Zum Glück wurde beim Einsturz der Mauer niemand verletzt.",
+    "fa": "خوشبختانه در ریزش دیوار کسی آسیب ندید."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Il [crollo] dei prezzi ha messo in difficoltà molti agricoltori.",
+    "en": "The collapse in prices has put many farmers in difficulty.",
+    "de": "Der Preissturz hat viele Landwirte in Schwierigkeiten gebracht.",
+    "fa": "سقوط قیمت‌ها کشاورزان زیادی را به دردسر انداخته است."
+   }
+  ],
+  "fam": [
+   [
+    "crollare",
+    "to collapse",
+    "einstürzen",
+    "فرو ریختن"
+   ],
+   [
+    "il crollo dei prezzi",
+    "slump in prices",
+    "der Preissturz",
+    "سقوط قیمت‌ها"
+   ],
+   [
+    "il crollo nervoso",
+    "nervous breakdown",
+    "der Nervenzusammenbruch",
+    "فروپاشی عصبی"
+   ]
+  ],
+  "tip": {
+   "en": "Used for buildings, prices and nerves. The warning sign “pericolo di crollo” means the building may fall down.",
+   "de": "Für Gebäude, Preise und Nerven. Das Schild „pericolo di crollo“ heißt „Einsturzgefahr“."
+  },
+  "it": [
+   [
+    "m",
+    "il crollo",
+    "i crolli",
+    "un crollo"
+   ]
+  ],
+  "de_f": [
+   [
+    "m",
+    "der Einsturz",
+    "die Einstürze",
+    "ein Einsturz"
+   ],
+   [
+    "m",
+    "der Zusammenbruch",
+    "die Zusammenbrüche",
+    "ein Zusammenbruch"
+   ]
+  ]
+ },
+ {
+  "id": "esplosione",
+  "lv": "B1",
+  "topic": "Problems and emergencies",
+  "w": "l'esplosione",
+  "say": "e·splo·sió·ne",
+  "pos": "noun",
+  "en": "explosion",
+  "de": "die Explosion",
+  "fa": "انفجار",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Che rumore! È un'[esplosione]?",
+    "en": "What a noise! Is it an explosion?",
+    "de": "Was für ein Lärm! Ist das eine Explosion?",
+    "fa": "چه صدایی! انفجار است؟"
+   },
+   {
+    "lv": "A2",
+    "it": "Abbiamo sentito l'[esplosione] da casa nostra.",
+    "en": "We heard the explosion from our house.",
+    "de": "Wir haben die Explosion bis zu uns nach Hause gehört.",
+    "fa": "صدای انفجار را از خانه‌مان شنیدیم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Sembra che l'[esplosione] sia stata causata da una fuga di gas.",
+    "en": "It seems that the explosion was caused by a gas leak.",
+    "de": "Es scheint, dass die Explosion durch ein Gasleck verursacht wurde.",
+    "fa": "به نظر می‌رسد انفجار در اثر نشت گاز بوده باشد."
+   }
+  ],
+  "fam": [
+   [
+    "esplodere",
+    "to explode",
+    "explodieren",
+    "منفجر شدن"
+   ],
+   [
+    "lo scoppio",
+    "burst, bang",
+    "der Knall",
+    "ترکیدن، صدای ترکیدن"
+   ],
+   [
+    "un'esplosione di colori",
+    "a burst of colour",
+    "eine Farbexplosion",
+    "انفجاری از رنگ‌ها"
+   ]
+  ],
+  "tip": {
+   "en": "Where English has x, Italian often has s: esplosione, esperto, estremo.",
+   "de": "Wo im Deutschen ein x steht, hat das Italienische oft ein s: esplosione, esperto, estremo."
+  },
+  "it": [
+   [
+    "f",
+    "l'esplosione",
+    "le esplosioni",
+    "un'esplosione"
+   ]
+  ],
+  "de_f": [
+   [
+    "f",
+    "die Explosion",
+    "die Explosionen",
+    "eine Explosion"
+   ]
+  ]
+ },
+ {
+  "id": "soccorrere",
+  "lv": "B1",
+  "topic": "Problems and emergencies",
+  "w": "soccorrere",
+  "say": "soc·cór·re·re",
+  "pos": "verb",
+  "en": "to help, to rescue",
+  "de": "zu Hilfe kommen, Erste Hilfe leisten",
+  "fa": "به داد کسی رسیدن، امداد رساندن",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "I volontari [soccorrono] le persone in montagna.",
+    "en": "The volunteers rescue people in the mountains.",
+    "de": "Die Freiwilligen kommen Menschen in den Bergen zu Hilfe.",
+    "fa": "داوطلب‌ها در کوهستان به مردم امداد می‌رسانند."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Due passanti [hanno soccorso] il ciclista ferito.",
+    "en": "Two passers-by helped the injured cyclist.",
+    "de": "Zwei Passanten sind dem verletzten Radfahrer zu Hilfe gekommen.",
+    "fa": "دو رهگذر به دوچرخه‌سوار زخمی کمک کردند."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Chiunque assista a un incidente è obbligato a [soccorrere] i feriti.",
+    "en": "Anyone who witnesses an accident is obliged to help the injured.",
+    "de": "Wer Zeuge eines Unfalls wird, ist verpflichtet, den Verletzten zu helfen.",
+    "fa": "هرکس شاهد تصادفی باشد موظف است به مجروحان کمک کند."
+   },
+   {
+    "lv": "B1",
+    "it": "I marinai che ci [soccorsero] parlavano poco, ma furono gentilissimi.",
+    "en": "The sailors who rescued us didn't talk much, but they were very kind.",
+    "de": "Die Seeleute, die uns zu Hilfe kamen, redeten wenig, waren aber sehr freundlich.",
+    "fa": "ملوان‌هایی که به دادمان رسیدند کم‌حرف بودند، ولی خیلی مهربان."
+   }
+  ],
+  "fam": [
+   [
+    "il soccorso",
+    "help, rescue",
+    "die Hilfe, die Rettung",
+    "امداد، کمک"
+   ],
+   [
+    "il soccorritore",
+    "rescuer",
+    "der Retter",
+    "امدادگر"
+   ],
+   [
+    "aiutare",
+    "to help",
+    "helfen",
+    "کمک کردن"
+   ]
+  ],
+  "tip": {
+   "en": "It is for people in danger or injured; for everyday help say “aiutare”. The participle is irregular: “soccorso”, like “correre, corso”.",
+   "de": "Es gilt für Verletzte oder Menschen in Gefahr; im Alltag sagt man „aiutare“. Das Partizip ist unregelmäßig: „soccorso“, wie „correre, corso“."
+  },
+  "v": {
+   "base": "soccorrere",
+   "aux": "avere",
+   "pp": "soccorso",
+   "ger": "soccorrendo"
+  },
+  "de_v": [
+   [
+    "zu Hilfe kommen",
+    "er kommt zu Hilfe",
+    "er kam zu Hilfe",
+    "er ist zu Hilfe gekommen",
+    ""
+   ],
+   [
+    "Erste Hilfe leisten",
+    "er leistet Erste Hilfe",
+    "er leistete Erste Hilfe",
+    "er hat Erste Hilfe geleistet",
+    "to give first aid"
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "rescue",
+    "past": "rescued",
+    "perf": "have rescued",
+    "ing": "rescuing",
+    "inf": "rescue"
+   },
+   "de": {
+    "pres": "ich komme zu Hilfe",
+    "past": "ich kam zu Hilfe",
+    "perf": "ich bin zu Hilfe gekommen",
+    "inf": "zu Hilfe kommen",
+    "sub": "dass ich zu Hilfe komme",
+    "imp": "komm zu Hilfe!"
+   },
+   "fa": {
+    "pres": "امداد می‌رسانم",
+    "past": "امداد رساندم",
+    "perf": "امداد رسانده‌ام",
+    "impf": "امداد می‌رساندم",
+    "fut": "امداد خواهم رساند",
+    "sub": "امداد برسانم",
+    "imp": "امداد برسان!"
+   }
+  }
+ },
+ {
+  "id": "precauzione",
+  "lv": "B1",
+  "topic": "Problems and emergencies",
+  "w": "la precauzione",
+  "say": "pre·cau·zió·ne",
+  "pos": "noun",
+  "en": "precaution",
+  "de": "die Vorsichtsmaßnahme, die Vorsicht",
+  "fa": "احتیاط، اقدام احتیاطی",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Il casco è una [precauzione] importante.",
+    "en": "A helmet is an important precaution.",
+    "de": "Der Helm ist eine wichtige Vorsichtsmaßnahme.",
+    "fa": "کلاه ایمنی یک اقدام احتیاطی مهم است."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Per [precauzione] ho preso anche l'ombrello.",
+    "en": "I took the umbrella too, as a precaution.",
+    "de": "Vorsichtshalber habe ich auch den Regenschirm mitgenommen.",
+    "fa": "محض احتیاط چتر هم برداشتم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Se aveste preso tutte le [precauzioni], non sarebbe successo niente.",
+    "en": "If you had taken every precaution, nothing would have happened.",
+    "de": "Wenn ihr alle Vorsichtsmaßnahmen getroffen hättet, wäre nichts passiert.",
+    "fa": "اگر همه‌ی احتیاط‌های لازم را کرده بودید، هیچ اتفاقی نمی‌افتاد."
+   }
+  ],
+  "fam": [
+   [
+    "cauto",
+    "cautious",
+    "vorsichtig",
+    "محتاط"
+   ],
+   [
+    "per precauzione",
+    "as a precaution",
+    "vorsichtshalber",
+    "محض احتیاط"
+   ],
+   [
+    "prendere precauzioni",
+    "to take precautions",
+    "Vorsichtsmaßnahmen treffen",
+    "احتیاط‌های لازم را کردن"
+   ]
+  ],
+  "tip": {
+   "en": "“Per precauzione” is the handy phrase: “just in case”, “vorsichtshalber”.",
+   "de": "Besonders praktisch ist die Wendung „per precauzione“ = „vorsichtshalber“."
+  },
+  "it": [
+   [
+    "f",
+    "la precauzione",
+    "le precauzioni",
+    "una precauzione"
+   ]
+  ],
+  "de_f": [
+   [
+    "f",
+    "die Vorsichtsmaßnahme",
+    "die Vorsichtsmaßnahmen",
+    "eine Vorsichtsmaßnahme"
+   ],
+   [
+    "f",
+    "die Vorsicht",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "avvertire",
+  "lv": "B1",
+  "topic": "Problems and emergencies",
+  "w": "avvertire",
+  "say": "av·ver·tì·re",
+  "pos": "verb",
+  "en": "to warn, to let know; to feel",
+  "de": "warnen, Bescheid sagen; spüren",
+  "fa": "هشدار دادن، خبر دادن؛ حس کردن",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Ti [avverto]: il cane morde!",
+    "en": "I'm warning you: the dog bites!",
+    "de": "Ich warne dich: Der Hund beißt!",
+    "fa": "به تو هشدار می‌دهم: سگ گاز می‌گیرد!"
+   },
+   {
+    "lv": "A2",
+    "it": "Siamo partiti senza [avvertire] nessuno.",
+    "en": "We left without letting anybody know.",
+    "de": "Wir sind abgefahren, ohne jemandem Bescheid zu sagen.",
+    "fa": "بدون اینکه به کسی خبر بدهیم رفتیم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Se mi [avessi avvertito], sarei venuto a prenderti alla stazione.",
+    "en": "If you had let me know, I would have picked you up at the station.",
+    "de": "Wenn du mir Bescheid gesagt hättest, hätte ich dich vom Bahnhof abgeholt.",
+    "fa": "اگر به من خبر داده بودی، می‌آمدم ایستگاه دنبالت."
+   },
+   {
+    "lv": "B1",
+    "it": "All'improvviso [ho avvertito] un forte dolore alla schiena.",
+    "en": "Suddenly I felt a sharp pain in my back.",
+    "de": "Plötzlich spürte ich einen starken Schmerz im Rücken.",
+    "fa": "ناگهان درد شدیدی در کمرم حس کردم."
+   }
+  ],
+  "fam": [
+   [
+    "l'avvertimento",
+    "warning",
+    "die Warnung",
+    "هشدار"
+   ],
+   [
+    "l'avvertenza",
+    "notice, instruction",
+    "der Hinweis",
+    "تذکر، نکته‌ی احتیاطی"
+   ],
+   [
+    "avvisare",
+    "to inform, to notify",
+    "benachrichtigen, Bescheid sagen",
+    "خبر دادن"
+   ]
+  ],
+  "tip": {
+   "en": "False friend: it does not mean “to advertise” (fare pubblicità) or “to avert” (evitare). It is conjugated without -isc-: “avverto”.",
+   "de": "Es hat nichts mit Werbung zu tun: „werben“ heißt „fare pubblicità“. Man konjugiert es ohne -isc-: „avverto“."
+  },
+  "v": {
+   "base": "avvertire",
+   "aux": "avere",
+   "pp": "avvertito",
+   "ger": "avvertendo"
+  },
+  "de_v": [
+   [
+    "warnen",
+    "er warnt",
+    "er warnte",
+    "er hat gewarnt",
+    "of a danger"
+   ],
+   [
+    "Bescheid sagen",
+    "er sagt Bescheid",
+    "er sagte Bescheid",
+    "er hat Bescheid gesagt",
+    "to inform"
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "warn",
+    "past": "warned",
+    "perf": "have warned",
+    "ing": "warning",
+    "inf": "warn"
+   },
+   "de": {
+    "pres": "ich warne",
+    "past": "ich warnte",
+    "perf": "ich habe gewarnt",
+    "inf": "warnen",
+    "sub": "dass ich warne",
+    "imp": "warne!"
+   },
+   "fa": {
+    "pres": "هشدار می‌دهم",
+    "past": "هشدار دادم",
+    "perf": "هشدار داده‌ام",
+    "impf": "هشدار می‌دادم",
+    "fut": "هشدار خواهم داد",
+    "sub": "هشدار بدهم",
+    "imp": "هشدار بده!"
+   }
+  }
+ },
+ {
+  "id": "avvertimento",
+  "lv": "B1",
+  "topic": "Problems and emergencies",
+  "w": "l'avvertimento",
+  "say": "av·ver·ti·mén·to",
+  "pos": "noun",
+  "en": "warning",
+  "de": "die Warnung",
+  "fa": "هشدار، اخطار",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Questo è il mio ultimo [avvertimento]!",
+    "en": "This is my last warning!",
+    "de": "Das ist meine letzte Warnung!",
+    "fa": "این آخرین هشدار من است!"
+   },
+   {
+    "lv": "A2",
+    "it": "Non hanno ascoltato gli [avvertimenti] della guida.",
+    "en": "They didn't listen to the guide's warnings.",
+    "de": "Sie haben nicht auf die Warnungen des Bergführers gehört.",
+    "fa": "به هشدارهای راهنما گوش نکردند."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Quel piccolo malore è stato un [avvertimento] che non avrebbe dovuto ignorare.",
+    "en": "That brief dizzy spell was a warning he should not have ignored.",
+    "de": "Dieser kleine Schwächeanfall war eine Warnung, die er nicht hätte ignorieren dürfen.",
+    "fa": "آن حال‌به‌هم‌خوردگی کوچک هشداری بود که نباید نادیده می‌گرفت."
+   }
+  ],
+  "fam": [
+   [
+    "avvertire",
+    "to warn",
+    "warnen",
+    "هشدار دادن"
+   ],
+   [
+    "avvisare",
+    "to inform",
+    "benachrichtigen",
+    "خبر دادن"
+   ],
+   [
+    "la minaccia",
+    "threat",
+    "die Drohung",
+    "تهدید"
+   ]
+  ],
+  "tip": {
+   "en": "The label on medicines and machines is usually “avvertenze” (plural): instructions for safe use.",
+   "de": "Auf Medikamenten und Geräten steht meist „avvertenze“ (Plural): Hinweise für den sicheren Gebrauch."
+  },
+  "it": [
+   [
+    "m",
+    "l'avvertimento",
+    "gli avvertimenti",
+    "un avvertimento"
+   ]
+  ],
+  "de_f": [
+   [
+    "f",
+    "die Warnung",
+    "die Warnungen",
+    "eine Warnung"
+   ]
+  ]
+ },
+ {
+  "id": "allarme",
+  "lv": "B1",
+  "topic": "Problems and emergencies",
+  "w": "l'allarme",
+  "say": "al·làr·me",
+  "pos": "noun",
+  "en": "alarm, alert",
+  "de": "der Alarm, die Alarmanlage",
+  "fa": "زنگ خطر، دزدگیر",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Senti? Suona l'[allarme] di una macchina.",
+    "en": "Can you hear that? A car alarm is going off.",
+    "de": "Hörst du das? Da geht eine Autoalarmanlage los.",
+    "fa": "می‌شنوی؟ دزدگیر یک ماشین صدا می‌دهد."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Siamo usciti di casa senza inserire l'[allarme].",
+    "en": "We left home without switching on the alarm.",
+    "de": "Wir sind aus dem Haus gegangen, ohne die Alarmanlage einzuschalten.",
+    "fa": "بدون روشن کردن دزدگیر از خانه بیرون رفتیم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Era solo un falso [allarme], ma ci siamo spaventati moltissimo.",
+    "en": "It was only a false alarm, but we got a terrible fright.",
+    "de": "Es war nur ein falscher Alarm, aber wir sind furchtbar erschrocken.",
+    "fa": "فقط یک هشدار اشتباه بود، ولی خیلی ترسیدیم."
+   }
+  ],
+  "fam": [
+   [
+    "allarmante",
+    "alarming",
+    "alarmierend",
+    "نگران‌کننده"
+   ],
+   [
+    "il falso allarme",
+    "false alarm",
+    "der Fehlalarm",
+    "هشدار اشتباه"
+   ],
+   [
+    "dare l'allarme",
+    "to raise the alarm",
+    "Alarm schlagen",
+    "اعلام خطر کردن"
+   ]
+  ],
+  "tip": {
+   "en": "It ends in -e but is masculine: “un allarme”. The alarm clock is not “allarme” but “la sveglia”.",
+   "de": "Es endet auf -e und ist maskulin wie „der Alarm“: „un allarme“. Der Wecker heißt aber „la sveglia“."
+  },
+  "it": [
+   [
+    "m",
+    "l'allarme",
+    "gli allarmi",
+    "un allarme"
+   ]
+  ],
+  "de_f": [
+   [
+    "m",
+    "der Alarm",
+    "die Alarme",
+    "ein Alarm"
+   ],
+   [
+    "f",
+    "die Alarmanlage",
+    "die Alarmanlagen",
+    "eine Alarmanlage"
+   ]
+  ]
+ },
+ {
+  "id": "estintore",
+  "lv": "B1",
+  "topic": "Problems and emergencies",
+  "w": "l'estintore",
+  "say": "e·stin·tó·re",
+  "pos": "noun",
+  "en": "fire extinguisher",
+  "de": "der Feuerlöscher",
+  "fa": "کپسول آتش‌نشانی",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "L'[estintore] è vicino alla porta.",
+    "en": "The fire extinguisher is near the door.",
+    "de": "Der Feuerlöscher ist neben der Tür.",
+    "fa": "کپسول آتش‌نشانی نزدیک در است."
+   },
+   {
+    "lv": "A2",
+    "it": "Ho spento le fiamme con l'[estintore] della cucina.",
+    "en": "I put out the flames with the kitchen fire extinguisher.",
+    "de": "Ich habe die Flammen mit dem Feuerlöscher aus der Küche gelöscht.",
+    "fa": "شعله‌ها را با کپسول آتش‌نشانی آشپزخانه خاموش کردم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Bisognerebbe che tutti sapessero usare un [estintore].",
+    "en": "Everyone ought to know how to use a fire extinguisher.",
+    "de": "Eigentlich müsste jeder einen Feuerlöscher bedienen können.",
+    "fa": "همه باید کار با کپسول آتش‌نشانی را بلد باشند."
+   }
+  ],
+  "fam": [
+   [
+    "estinguere",
+    "to extinguish; to pay off",
+    "löschen; tilgen",
+    "خاموش کردن؛ تسویه کردن"
+   ],
+   [
+    "spegnere",
+    "to put out, to switch off",
+    "löschen, ausschalten",
+    "خاموش کردن"
+   ],
+   [
+    "l'incendio",
+    "fire",
+    "der Brand",
+    "آتش‌سوزی"
+   ]
+  ],
+  "tip": {
+   "en": "Everyday Italian uses “spegnere il fuoco”; “estinguere” is more technical. “Una specie estinta” is an extinct species.",
+   "de": "Im Alltag sagt man „spegnere il fuoco“; „estinguere“ ist technischer. „Una specie estinta“ ist eine ausgestorbene Art."
+  },
+  "it": [
+   [
+    "m",
+    "l'estintore",
+    "gli estintori",
+    "un estintore"
+   ]
+  ],
+  "de_f": [
+   [
+    "m",
+    "der Feuerlöscher",
+    "die Feuerlöscher",
+    "ein Feuerlöscher"
+   ]
+  ]
+ },
+ {
+  "id": "bloccato",
+  "lv": "B1",
+  "topic": "Problems and emergencies",
+  "w": "bloccato",
+  "w2": "bloccata",
+  "say": "bloc·cà·to",
+  "pos": "adjective",
+  "en": "blocked, stuck, locked",
+  "de": "blockiert, gesperrt, festsitzend",
+  "fa": "بسته، گیرکرده، قفل‌شده",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "La porta è [bloccata], non si apre.",
+    "en": "The door is stuck, it won't open.",
+    "de": "Die Tür klemmt, sie geht nicht auf.",
+    "fa": "در گیر کرده، باز نمی‌شود."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Siamo rimasti [bloccati] nel traffico per due ore.",
+    "en": "We were stuck in traffic for two hours.",
+    "de": "Wir haben zwei Stunden im Stau gestanden.",
+    "fa": "دو ساعت در ترافیک گیر کردیم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Se la tua carta fosse [bloccata], dovresti telefonare alla banca.",
+    "en": "If your card were blocked, you would have to phone the bank.",
+    "de": "Wenn deine Karte gesperrt wäre, müsstest du die Bank anrufen.",
+    "fa": "اگر کارتت مسدود شده بود، باید به بانک زنگ می‌زدی."
+   }
+  ],
+  "fam": [
+   [
+    "bloccare",
+    "to block, to lock",
+    "blockieren, sperren",
+    "بستن، مسدود کردن"
+   ],
+   [
+    "sbloccare",
+    "to unblock, to unlock",
+    "entsperren",
+    "باز کردن قفل"
+   ],
+   [
+    "il blocco",
+    "block, stoppage",
+    "die Blockade, die Sperre",
+    "انسداد، توقف"
+   ]
+  ],
+  "tip": {
+   "en": "“Rimanere bloccato” means to get stuck: in a lift, in traffic, in the snow. For a phone, “sbloccare” is to unlock it.",
+   "de": "„Rimanere bloccato“ heißt feststecken: im Aufzug, im Stau, im Schnee. Beim Handy heißt „sbloccare“ entsperren."
+  },
+  "adj": [
+   [
+    "m",
+    "bloccato",
+    "bloccati"
+   ],
+   [
+    "f",
+    "bloccata",
+    "bloccate"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein blockierter Weg"
+   ],
+   [
+    "f",
+    "eine gesperrte Karte"
+   ],
+   [
+    "n",
+    "ein gesperrtes Konto"
+   ]
+  ],
+  "de_comp": ""
+ },
+ {
+  "id": "intrappolato",
+  "lv": "B1",
+  "topic": "Problems and emergencies",
+  "w": "intrappolato",
+  "w2": "intrappolata",
+  "say": "in·trap·po·là·to",
+  "pos": "adjective",
+  "en": "trapped",
+  "de": "gefangen, eingeschlossen",
+  "fa": "گرفتار، به‌دام‌افتاده",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Aiuto, siamo [intrappolati] in ascensore!",
+    "en": "Help, we're trapped in the lift!",
+    "de": "Hilfe, wir sitzen im Aufzug fest!",
+    "fa": "کمک، در آسانسور گیر افتاده‌ایم!"
+   },
+   {
+    "lv": "A2",
+    "it": "I pompieri hanno liberato un gatto [intrappolato] in un tubo.",
+    "en": "The firefighters freed a cat trapped in a pipe.",
+    "de": "Die Feuerwehr hat eine Katze befreit, die in einem Rohr feststeckte.",
+    "fa": "آتش‌نشان‌ها گربه‌ای را که در لوله گیر کرده بود نجات دادند."
+   },
+   {
+    "lv": "B1",
+    "it": "Mi sentivo [intrappolata] in un lavoro che non mi piaceva più.",
+    "en": "I felt trapped in a job I no longer liked.",
+    "de": "Ich fühlte mich gefangen in einer Arbeit, die mir nicht mehr gefiel.",
+    "fa": "حس می‌کردم در کاری گرفتار شده‌ام که دیگر دوستش نداشتم."
+   }
+  ],
+  "fam": [
+   [
+    "la trappola",
+    "trap",
+    "die Falle",
+    "تله"
+   ],
+   [
+    "intrappolare",
+    "to trap",
+    "einschließen, in eine Falle locken",
+    "به دام انداختن"
+   ],
+   [
+    "liberare",
+    "to free",
+    "befreien",
+    "آزاد کردن"
+   ]
+  ],
+  "tip": {
+   "en": "Built from “trappola” (trap). It works for real places and for feelings: “sentirsi intrappolato”.",
+   "de": "Gebildet aus „trappola“ (Falle). Es passt zu echten Orten und zu Gefühlen: „sentirsi intrappolato“."
+  },
+  "adj": [
+   [
+    "m",
+    "intrappolato",
+    "intrappolati"
+   ],
+   [
+    "f",
+    "intrappolata",
+    "intrappolate"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein eingeschlossener Bergmann"
+   ],
+   [
+    "f",
+    "eine eingeschlossene Katze"
+   ],
+   [
+    "n",
+    "ein eingeschlossenes Tier"
+   ]
+  ],
+  "de_comp": ""
+ },
+ {
+  "id": "scampare",
+  "lv": "B1",
+  "topic": "Problems and emergencies",
+  "w": "scampare",
+  "say": "scam·pà·re",
+  "pos": "verb",
+  "en": "to escape, to survive",
+  "de": "entkommen, davonkommen",
+  "fa": "جان به در بردن، نجات یافتن",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Pochi animali [scampano] agli incendi.",
+    "en": "Few animals escape forest fires.",
+    "de": "Nur wenige Tiere entkommen den Bränden.",
+    "fa": "حیوانات کمی از آتش‌سوزی‌ها جان به در می‌برند."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "I miei nonni [sono scampati] alla guerra.",
+    "en": "My grandparents survived the war.",
+    "de": "Meine Großeltern sind dem Krieg entkommen.",
+    "fa": "پدربزرگ و مادربزرگم از جنگ جان به در بردند."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Se non avessero lasciato la casa, non [sarebbero scampati] al terremoto.",
+    "en": "If they hadn't left the house, they wouldn't have survived the earthquake.",
+    "de": "Wenn sie das Haus nicht verlassen hätten, wären sie dem Erdbeben nicht entkommen.",
+    "fa": "اگر از خانه بیرون نرفته بودند، از زلزله جان به در نمی‌بردند."
+   },
+   {
+    "lv": "B1",
+    "it": "Questa volta l'[abbiamo scampata] bella, dobbiamo stare più attente!",
+    "en": "We had a narrow escape this time, we must be more careful!",
+    "de": "Diesmal sind wir noch mal davongekommen, wir müssen besser aufpassen!",
+    "fa": "این بار شانس آوردیم که به خیر گذشت، باید بیشتر مواظب باشیم!"
+   }
+  ],
+  "fam": [
+   [
+    "lo scampo",
+    "escape, way out; prawn",
+    "das Entkommen, der Ausweg; der Kaisergranat",
+    "راه نجات؛ نوعی میگو"
+   ],
+   [
+    "scamparla bella",
+    "to have a narrow escape",
+    "noch einmal davonkommen",
+    "به خیر گذشتن"
+   ],
+   [
+    "sfuggire a",
+    "to escape from",
+    "entkommen",
+    "گریختن از"
+   ]
+  ],
+  "tip": {
+   "en": "With “a” it takes “essere”: “è scampato all'incidente”. The idiom “scamparla bella” takes “avere”: “l'ho scampata bella”.",
+   "de": "Mit „a“ steht „essere“: „è scampato all'incidente“. Die Wendung „scamparla bella“ steht mit „avere“: „l'ho scampata bella“."
+  },
+  "v": {
+   "base": "scampare",
+   "aux": "essere",
+   "pp": "scampato",
+   "ger": "scampando"
+  },
+  "de_v": [
+   [
+    "entkommen",
+    "er entkommt",
+    "er entkam",
+    "er ist entkommen",
+    ""
+   ],
+   [
+    "davonkommen",
+    "er kommt davon",
+    "er kam davon",
+    "er ist davongekommen",
+    "to get off lightly"
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "escape",
+    "past": "escaped",
+    "perf": "have escaped",
+    "ing": "escaping",
+    "inf": "escape"
+   },
+   "de": {
+    "pres": "ich entkomme",
+    "past": "ich entkam",
+    "perf": "ich bin entkommen",
+    "inf": "entkommen",
+    "sub": "dass ich entkomme",
+    "imp": ""
+   },
+   "fa": {
+    "pres": "جان به در می‌برم",
+    "past": "جان به در بردم",
+    "perf": "جان به در برده‌ام",
+    "impf": "جان به در می‌بردم",
+    "fut": "جان به در خواهم برد",
+    "sub": "جان به در ببرم",
+    "imp": ""
+   }
+  }
+ },
+ {
+  "id": "sopravvivere",
+  "lv": "B1",
+  "topic": "Problems and emergencies",
+  "w": "sopravvivere",
+  "say": "so·prav·vì·ve·re",
+  "pos": "verb",
+  "en": "to survive",
+  "de": "überleben",
+  "fa": "زنده ماندن، جان سالم به در بردن",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Senza acqua le piante non [sopravvivono].",
+    "en": "Without water plants don't survive.",
+    "de": "Ohne Wasser überleben Pflanzen nicht.",
+    "fa": "گیاهان بدون آب زنده نمی‌مانند."
+   },
+   {
+    "lv": "A2",
+    "it": "Tutti i passeggeri [sono sopravvissuti] all'incidente.",
+    "en": "All the passengers survived the accident.",
+    "de": "Alle Passagiere haben den Unfall überlebt.",
+    "fa": "همه‌ی مسافران از تصادف جان سالم به در بردند."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "È incredibile che [siano sopravvissuti] tre giorni senza mangiare.",
+    "en": "It's incredible that they survived for three days without eating.",
+    "de": "Es ist unglaublich, dass sie drei Tage ohne Essen überlebt haben.",
+    "fa": "باورکردنی نیست که سه روز بدون غذا زنده مانده‌اند."
+   },
+   {
+    "lv": "A2",
+    "it": "Con questo caldo non [sopravviverò] senza gelato!",
+    "en": "In this heat I won't survive without ice cream!",
+    "de": "Bei dieser Hitze überlebe ich nicht ohne Eis!",
+    "fa": "با این گرما بدون بستنی زنده نمی‌مانم!"
+   }
+  ],
+  "fam": [
+   [
+    "la sopravvivenza",
+    "survival",
+    "das Überleben",
+    "بقا"
+   ],
+   [
+    "vivere",
+    "to live",
+    "leben",
+    "زندگی کردن"
+   ],
+   [
+    "il sopravvissuto",
+    "survivor",
+    "der Überlebende",
+    "بازمانده"
+   ]
+  ],
+  "tip": {
+   "en": "Italian uses “essere” and “a”: “è sopravvissuta all'incidente”. German has “haben” and a direct object.",
+   "de": "Im Italienischen steht „essere“ und „a“: „è sopravvissuta all'incidente“, im Deutschen „haben“ und Akkusativ."
+  },
+  "v": {
+   "base": "sopravvivere",
+   "aux": "essere",
+   "pp": "sopravvissuto",
+   "ger": "sopravvivendo"
+  },
+  "de_v": [
+   [
+    "überleben",
+    "er überlebt",
+    "er überlebte",
+    "er hat überlebt",
+    ""
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "survive",
+    "past": "survived",
+    "perf": "have survived",
+    "ing": "surviving",
+    "inf": "survive"
+   },
+   "de": {
+    "pres": "ich überlebe",
+    "past": "ich überlebte",
+    "perf": "ich habe überlebt",
+    "inf": "überleben",
+    "sub": "dass ich überlebe",
+    "imp": "überlebe!"
+   },
+   "fa": {
+    "pres": "زنده می‌مانم",
+    "past": "زنده ماندم",
+    "perf": "زنده مانده‌ام",
+    "impf": "زنده می‌ماندم",
+    "fut": "زنده خواهم ماند",
+    "sub": "زنده بمانم",
+    "imp": "زنده بمان!"
+   }
+  }
+ },
+ {
+  "id": "sopravvissuto",
+  "lv": "B1",
+  "topic": "Problems and emergencies",
+  "w": "il sopravvissuto",
+  "w2": "la sopravvissuta",
+  "say": "so·prav·vis·sù·to",
+  "pos": "noun",
+  "en": "survivor",
+  "de": "der Überlebende, die Überlebende",
+  "fa": "بازمانده، نجات‌یافته",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Il [sopravvissuto] racconta la sua storia.",
+    "en": "The survivor tells his story.",
+    "de": "Der Überlebende erzählt seine Geschichte.",
+    "fa": "بازمانده داستانش را تعریف می‌کند."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Dopo il terremoto hanno trovato altri due [sopravvissuti].",
+    "en": "After the earthquake they found two more survivors.",
+    "de": "Nach dem Erdbeben hat man noch zwei Überlebende gefunden.",
+    "fa": "بعد از زلزله دو بازمانده‌ی دیگر پیدا کردند."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Ho letto l'intervista a una [sopravvissuta] che oggi parla nelle scuole.",
+    "en": "I read an interview with a survivor who now speaks in schools.",
+    "de": "Ich habe ein Interview mit einer Überlebenden gelesen, die heute in Schulen spricht.",
+    "fa": "مصاحبه با زن بازمانده‌ای را خواندم که امروز در مدرسه‌ها صحبت می‌کند."
+   }
+  ],
+  "fam": [
+   [
+    "sopravvivere",
+    "to survive",
+    "überleben",
+    "زنده ماندن"
+   ],
+   [
+    "la vittima",
+    "victim",
+    "das Opfer",
+    "قربانی"
+   ],
+   [
+    "il superstite",
+    "survivor",
+    "der Überlebende",
+    "بازمانده"
+   ]
+  ],
+  "tip": {
+   "en": "It is the past participle used as a noun. In the news you will also find “il superstite, i superstiti”.",
+   "de": "Es ist das Partizip als Nomen. In den Nachrichten findet man auch „il superstite, i superstiti“."
+  },
+  "it": [
+   [
+    "m",
+    "il sopravvissuto",
+    "i sopravvissuti",
+    "un sopravvissuto"
+   ],
+   [
+    "f",
+    "la sopravvissuta",
+    "le sopravvissute",
+    "una sopravvissuta"
+   ]
+  ],
+  "de_f": [
+   [
+    "m",
+    "der Überlebende",
+    "die Überlebenden",
+    "ein Überlebender"
+   ],
+   [
+    "f",
+    "die Überlebende",
+    "die Überlebenden",
+    "eine Überlebende"
+   ]
+  ]
+ },
+ {
+  "id": "emergere",
+  "lv": "B1",
+  "topic": "Problems and emergencies",
+  "w": "emergere",
+  "say": "e·mèr·ge·re",
+  "pos": "verb",
+  "en": "to emerge, to come out",
+  "de": "auftauchen, sich herausstellen",
+  "fa": "بیرون آمدن، آشکار شدن",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Guarda, una tartaruga [emerge] dall'acqua!",
+    "en": "Look, a turtle is coming out of the water!",
+    "de": "Schau, eine Schildkröte taucht aus dem Wasser auf!",
+    "fa": "نگاه کن، یک لاک‌پشت از آب بیرون می‌آید!"
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Durante la riunione [sono emersi] nuovi problemi.",
+    "en": "New problems emerged during the meeting.",
+    "de": "Bei der Besprechung sind neue Probleme aufgetaucht.",
+    "fa": "در جلسه مشکلات تازه‌ای مطرح شد."
+   },
+   {
+    "lv": "B1",
+    "it": "Dalle indagini [è emerso] che nessuno aveva chiuso il gas.",
+    "en": "The investigation revealed that nobody had turned off the gas.",
+    "de": "Die Ermittlungen haben ergeben, dass niemand das Gas abgestellt hatte.",
+    "fa": "در تحقیقات معلوم شد که هیچ‌کس گاز را نبسته بوده است."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "È un giovane attore che [sta emergendo] nel cinema italiano.",
+    "en": "He's a young actor who is making a name for himself in Italian cinema.",
+    "de": "Er ist ein junger Schauspieler, der sich im italienischen Kino gerade einen Namen macht.",
+    "fa": "بازیگر جوانی است که دارد در سینمای ایتالیا مطرح می‌شود."
+   }
+  ],
+  "fam": [
+   [
+    "l'emergenza",
+    "emergency",
+    "der Notfall",
+    "وضعیت اضطراری"
+   ],
+   [
+    "emergente",
+    "emerging, up-and-coming",
+    "aufstrebend",
+    "نوظهور"
+   ],
+   [
+    "immergersi",
+    "to dive, to immerse oneself",
+    "untertauchen, eintauchen",
+    "در آب فرو رفتن، غرق شدن در"
+   ]
+  ],
+  "tip": {
+   "en": "“È emerso che…” is typical of news reports: “it has come to light that…”. Auxiliary “essere”, participle “emerso”.",
+   "de": "„È emerso che …“ ist typisch für Nachrichten: „Es hat sich herausgestellt, dass …“. Hilfsverb „essere“, Partizip „emerso“."
+  },
+  "v": {
+   "base": "emergere",
+   "aux": "essere",
+   "pp": "emerso",
+   "ger": "emergendo"
+  },
+  "de_v": [
+   [
+    "auftauchen",
+    "er taucht auf",
+    "er tauchte auf",
+    "er ist aufgetaucht",
+    "from water or darkness"
+   ],
+   [
+    "sich herausstellen",
+    "es stellt sich heraus",
+    "es stellte sich heraus",
+    "es hat sich herausgestellt",
+    "facts, truth"
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "emerge",
+    "past": "emerged",
+    "perf": "have emerged",
+    "ing": "emerging",
+    "inf": "emerge"
+   },
+   "de": {
+    "pres": "ich tauche auf",
+    "past": "ich tauchte auf",
+    "perf": "ich bin aufgetaucht",
+    "inf": "auftauchen",
+    "sub": "dass ich auftauche",
+    "imp": "tauch auf!"
+   },
+   "fa": {
+    "pres": "بیرون می‌آیم",
+    "past": "بیرون آمدم",
+    "perf": "بیرون آمده‌ام",
+    "impf": "بیرون می‌آمدم",
+    "fut": "بیرون خواهم آمد",
+    "sub": "بیرون بیایم",
+    "imp": "بیرون بیا!"
+   }
+  }
+ },
+ {
+  "id": "gravita",
+  "lv": "B1",
+  "topic": "Problems and emergencies",
+  "w": "la gravità",
+  "say": "gra·vi·tà",
+  "pos": "noun",
+  "en": "seriousness; gravity",
+  "de": "die Schwere, der Ernst; die Schwerkraft",
+  "fa": "وخامت، جدی بودن؛ جاذبه",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Sulla Luna la [gravità] è debole.",
+    "en": "Gravity is weak on the Moon.",
+    "de": "Auf dem Mond ist die Schwerkraft gering.",
+    "fa": "جاذبه روی ماه کم است."
+   },
+   {
+    "lv": "A2",
+    "it": "All'inizio non abbiamo capito la [gravità] della situazione.",
+    "en": "At first we didn't understand how serious the situation was.",
+    "de": "Am Anfang haben wir den Ernst der Lage nicht erkannt.",
+    "fa": "اولش وخامت اوضاع را نفهمیدیم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Il medico deciderà la cura secondo la [gravità] della malattia.",
+    "en": "The doctor will decide on the treatment according to how serious the illness is.",
+    "de": "Der Arzt entscheidet je nach Schwere der Krankheit über die Behandlung.",
+    "fa": "پزشک بسته به شدت بیماری درباره‌ی درمان تصمیم می‌گیرد."
+   }
+  ],
+  "fam": [
+   [
+    "grave",
+    "serious",
+    "schlimm, schwer",
+    "وخیم، جدی"
+   ],
+   [
+    "la forza di gravità",
+    "force of gravity",
+    "die Schwerkraft",
+    "نیروی جاذبه"
+   ],
+   [
+    "aggravare",
+    "to make worse",
+    "verschlimmern",
+    "وخیم‌تر کردن"
+   ]
+  ],
+  "tip": {
+   "en": "Two meanings in one word, as in English “gravity”: how serious something is, and the force that makes things fall.",
+   "de": "Zwei Bedeutungen in einem Wort: wie ernst etwas ist und die Kraft, die Dinge fallen lässt."
+  },
+  "it": [
+   [
+    "f",
+    "la gravità",
+    "",
+    ""
+   ]
+  ],
+  "de_f": [
+   [
+    "f",
+    "die Schwere",
+    "",
+    ""
+   ],
+   [
+    "m",
+    "der Ernst",
+    "",
+    ""
+   ],
+   [
+    "f",
+    "die Schwerkraft",
+    "",
+    ""
+   ]
+  ]
+ }
+]

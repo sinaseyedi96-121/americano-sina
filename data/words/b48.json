@@ -1,0 +1,4522 @@
+[
+ {
+  "id": "smettere",
+  "lv": "A2",
+  "topic": "Everyday verbs",
+  "w": "smettere",
+  "say": "smét·te·re",
+  "pos": "verb",
+  "en": "to stop, to quit",
+  "de": "aufhören",
+  "fa": "دست کشیدن، ترک کردن",
+  "v": {
+   "base": "smettere",
+   "aux": "avere",
+   "pp": "smesso",
+   "ger": "smettendo"
+  },
+  "de_v": [
+   [
+    "aufhören",
+    "er hört auf",
+    "er hörte auf",
+    "er hat aufgehört",
+    "mit + dative, zu + infinitive"
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "stop",
+    "past": "stopped",
+    "perf": "have stopped",
+    "ing": "stopping",
+    "inf": "stop"
+   },
+   "de": {
+    "pres": "ich höre auf",
+    "past": "ich hörte auf",
+    "perf": "ich habe aufgehört",
+    "inf": "aufhören",
+    "sub": "dass ich aufhöre",
+    "imp": "hör auf!"
+   },
+   "fa": {
+    "pres": "دست می‌کشم",
+    "past": "دست کشیدم",
+    "perf": "دست کشیده‌ام",
+    "impf": "دست می‌کشیدم",
+    "fut": "دست خواهم کشید",
+    "sub": "دست بکشم",
+    "imp": "دست بکش!"
+   }
+  },
+  "tip": {
+   "en": "Smettere di plus infinitive. For a car or a person walking, stop is fermarsi: il treno si ferma.",
+   "de": "Smettere di plus Infinitiv. Anhalten heißt fermarsi: il treno si ferma."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "A che ora [smetti] di lavorare?",
+    "en": "What time do you stop working?",
+    "de": "Um wie viel Uhr hörst du auf zu arbeiten?",
+    "fa": "ساعت چند دست از کار می‌کشی؟"
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Mio padre [ha smesso] di fumare due anni fa.",
+    "en": "My father quit smoking two years ago.",
+    "de": "Mein Vater hat vor zwei Jahren mit dem Rauchen aufgehört.",
+    "fa": "پدرم دو سال پیش سیگار را ترک کرد."
+   },
+   {
+    "lv": "A2",
+    "it": "Se il bambino non [smette] di piangere, chiamami!",
+    "en": "If the baby doesn't stop crying, call me!",
+    "de": "Wenn das Baby nicht aufhört zu weinen, ruf mich!",
+    "fa": "اگر بچه گریه‌اش را بس نکرد، صدایم کن!"
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Vorrei che [smettessero] di telefonarmi a tutte le ore.",
+    "en": "I wish they'd stop phoning me at all hours.",
+    "de": "Ich wünschte, sie würden aufhören, mich ständig anzurufen.",
+    "fa": "کاش از تلفن زدن وقت و بی‌وقت به من دست بردارند."
+   }
+  ],
+  "fam": [
+   [
+    "Smettila!",
+    "Stop it!",
+    "Hör auf damit!",
+    "بس کن!"
+   ],
+   [
+    "smettere di fumare",
+    "to quit smoking",
+    "mit dem Rauchen aufhören",
+    "سیگار را ترک کردن"
+   ],
+   [
+    "cominciare",
+    "to begin",
+    "anfangen",
+    "شروع کردن"
+   ]
+  ]
+ },
+ {
+  "id": "decidere",
+  "lv": "A2",
+  "topic": "Everyday verbs",
+  "w": "decidere",
+  "say": "de·cì·de·re",
+  "pos": "verb",
+  "en": "to decide",
+  "de": "entscheiden, beschließen",
+  "fa": "تصمیم گرفتن",
+  "v": {
+   "base": "decidere",
+   "aux": "avere",
+   "pp": "deciso",
+   "ger": "decidendo"
+  },
+  "de_v": [
+   [
+    "entscheiden",
+    "er entscheidet",
+    "er entschied",
+    "er hat entschieden",
+    ""
+   ],
+   [
+    "beschließen",
+    "er beschließt",
+    "er beschloss",
+    "er hat beschlossen",
+    "zu + infinitive"
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "decide",
+    "past": "decided",
+    "perf": "have decided",
+    "ing": "deciding",
+    "inf": "decide"
+   },
+   "de": {
+    "pres": "ich entscheide",
+    "past": "ich entschied",
+    "perf": "ich habe entschieden",
+    "inf": "entscheiden",
+    "sub": "dass ich entscheide",
+    "imp": "entscheide!"
+   },
+   "fa": {
+    "pres": "تصمیم می‌گیرم",
+    "past": "تصمیم گرفتم",
+    "perf": "تصمیم گرفته‌ام",
+    "impf": "تصمیم می‌گرفتم",
+    "fut": "تصمیم خواهم گرفت",
+    "sub": "تصمیم بگیرم",
+    "imp": "تصمیم بگیر!"
+   }
+  },
+  "tip": {
+   "en": "Decidere di plus infinitive: ho deciso di partire. Italians “take” a decision: prendere una decisione.",
+   "de": "Decidere di plus Infinitiv: ho deciso di partire. Eine Entscheidung „nimmt“ man: prendere una decisione."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Stasera [decidi] tu dove mangiamo.",
+    "en": "Tonight you decide where we eat.",
+    "de": "Heute Abend entscheidest du, wo wir essen.",
+    "fa": "امشب تو تصمیم بگیر کجا غذا بخوریم."
+   },
+   {
+    "lv": "A2",
+    "it": "[Abbiamo deciso] di passare il Natale in montagna.",
+    "en": "We've decided to spend Christmas in the mountains.",
+    "de": "Wir haben beschlossen, Weihnachten in den Bergen zu verbringen.",
+    "fa": "تصمیم گرفتیم کریسمس را در کوهستان بگذرانیم."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Una volta [decidevano] tutto i genitori.",
+    "en": "In the past parents decided everything.",
+    "de": "Früher haben die Eltern alles entschieden.",
+    "fa": "قدیم‌ها همه‌چیز را پدر و مادرها تصمیم می‌گرفتند."
+   },
+   {
+    "lv": "B1",
+    "it": "È ora che tu [decida] che cosa fare dopo il diploma.",
+    "en": "It's time you decided what to do after school.",
+    "de": "Es ist Zeit, dass du entscheidest, was du nach dem Abitur machst.",
+    "fa": "وقتش رسیده که تصمیم بگیری بعد از دیپلم چه کنی."
+   }
+  ],
+  "fam": [
+   [
+    "la decisione",
+    "decision",
+    "die Entscheidung",
+    "تصمیم"
+   ],
+   [
+    "decidersi",
+    "to make up one's mind",
+    "sich entscheiden",
+    "تصمیم خود را گرفتن"
+   ],
+   [
+    "deciso",
+    "determined",
+    "entschlossen",
+    "مصمم"
+   ]
+  ]
+ },
+ {
+  "id": "scegliere",
+  "lv": "A2",
+  "topic": "Everyday verbs",
+  "w": "scegliere",
+  "say": "scé·glie·re",
+  "pos": "verb",
+  "en": "to choose",
+  "de": "wählen, aussuchen",
+  "fa": "انتخاب کردن",
+  "v": {
+   "base": "scegliere",
+   "aux": "avere",
+   "pp": "scelto",
+   "ger": "scegliendo"
+  },
+  "de_v": [
+   [
+    "wählen",
+    "er wählt",
+    "er wählte",
+    "er hat gewählt",
+    ""
+   ],
+   [
+    "aussuchen",
+    "er sucht aus",
+    "er suchte aus",
+    "er hat ausgesucht",
+    "(sich) etwas aussuchen"
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "choose",
+    "past": "chose",
+    "perf": "have chosen",
+    "ing": "choosing",
+    "inf": "choose"
+   },
+   "de": {
+    "pres": "ich wähle",
+    "past": "ich wählte",
+    "perf": "ich habe gewählt",
+    "inf": "wählen",
+    "sub": "dass ich wähle",
+    "imp": "wähl!"
+   },
+   "fa": {
+    "pres": "انتخاب می‌کنم",
+    "past": "انتخاب کردم",
+    "perf": "انتخاب کرده‌ام",
+    "impf": "انتخاب می‌کردم",
+    "fut": "انتخاب خواهم کرد",
+    "sub": "انتخاب کنم",
+    "imp": "انتخاب کن!"
+   }
+  },
+  "tip": {
+   "en": "Watch the change gl–lg: scelgo, scegli, sceglie, scegliamo, scegliete, scelgono.",
+   "de": "Achte auf den Wechsel gl–lg: scelgo, scegli, sceglie, scegliamo, scegliete, scelgono."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Io [scelgo] la pizza, e tu?",
+    "en": "I'm choosing the pizza, and you?",
+    "de": "Ich nehme die Pizza, und du?",
+    "fa": "من پیتزا را انتخاب می‌کنم، تو چی؟"
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Perché [hai scelto] proprio questa università?",
+    "en": "Why did you choose this university in particular?",
+    "de": "Warum hast du ausgerechnet diese Uni gewählt?",
+    "fa": "چرا دقیقاً همین دانشگاه را انتخاب کردی؟"
+   },
+   {
+    "lv": "A2",
+    "it": "Mia madre [sceglieva] la frutta con molta attenzione.",
+    "en": "My mother used to choose fruit very carefully.",
+    "de": "Meine Mutter hat das Obst sehr sorgfältig ausgesucht.",
+    "fa": "مادرم میوه را با دقت زیاد انتخاب می‌کرد."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Se potessi [scegliere], vivrei in una casa vicino al lago.",
+    "en": "If I could choose, I'd live in a house by the lake.",
+    "de": "Wenn ich wählen könnte, würde ich in einem Haus am See wohnen.",
+    "fa": "اگر حق انتخاب داشتم، در خانه‌ای نزدیک دریاچه زندگی می‌کردم."
+   }
+  ],
+  "fam": [
+   [
+    "la scelta",
+    "choice",
+    "die Wahl, die Auswahl",
+    "انتخاب"
+   ],
+   [
+    "scelto",
+    "chosen, select",
+    "gewählt, ausgesucht",
+    "برگزیده"
+   ],
+   [
+    "decidere",
+    "to decide",
+    "entscheiden",
+    "تصمیم گرفتن"
+   ]
+  ]
+ },
+ {
+  "id": "scelta",
+  "lv": "A2",
+  "topic": "Everyday verbs",
+  "w": "la scelta",
+  "say": "scél·ta",
+  "pos": "noun",
+  "en": "choice",
+  "de": "die Wahl, die Auswahl",
+  "fa": "انتخاب",
+  "it": [
+   [
+    "f",
+    "la scelta",
+    "le scelte",
+    "una scelta"
+   ]
+  ],
+  "de_f": [
+   [
+    "f",
+    "die Wahl",
+    "die Wahlen",
+    "eine Wahl"
+   ],
+   [
+    "f",
+    "die Auswahl",
+    "die Auswahlen",
+    "eine Auswahl"
+   ]
+  ],
+  "tip": {
+   "en": "On menus un contorno a scelta means a side dish of your choice. Political elections are le elezioni.",
+   "de": "Auf Speisekarten heißt un contorno a scelta „eine Beilage nach Wahl“. Politische Wahlen sind le elezioni."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "In questo negozio c'è molta [scelta].",
+    "en": "There's a lot of choice in this shop.",
+    "de": "In diesem Geschäft gibt es viel Auswahl.",
+    "fa": "این مغازه تنوع زیادی دارد."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "È stata una [scelta] difficile, ma sono contento.",
+    "en": "It was a difficult choice, but I'm happy.",
+    "de": "Es war eine schwere Entscheidung, aber ich bin froh.",
+    "fa": "انتخاب سختی بود، ولی راضی‌ام."
+   },
+   {
+    "lv": "B1",
+    "it": "Non avevamo altra [scelta] che tornare indietro.",
+    "en": "We had no other choice but to go back.",
+    "de": "Wir hatten keine andere Wahl, als umzukehren.",
+    "fa": "چاره‌ای جز برگشتن نداشتیم."
+   }
+  ],
+  "fam": [
+   [
+    "scegliere",
+    "to choose",
+    "wählen",
+    "انتخاب کردن"
+   ],
+   [
+    "a scelta",
+    "of your choice",
+    "nach Wahl",
+    "به انتخاب"
+   ],
+   [
+    "fare una scelta",
+    "to make a choice",
+    "eine Wahl treffen",
+    "انتخاب کردن"
+   ]
+  ]
+ },
+ {
+  "id": "permettere",
+  "lv": "A2",
+  "topic": "Everyday verbs",
+  "w": "permettere",
+  "say": "per·mét·te·re",
+  "pos": "verb",
+  "en": "to allow, to permit",
+  "de": "erlauben",
+  "fa": "اجازه دادن",
+  "v": {
+   "base": "permettere",
+   "aux": "avere",
+   "pp": "permesso",
+   "ger": "permettendo"
+  },
+  "de_v": [
+   [
+    "erlauben",
+    "er erlaubt",
+    "er erlaubte",
+    "er hat erlaubt",
+    "+ dative (person)"
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "allow",
+    "past": "allowed",
+    "perf": "have allowed",
+    "ing": "allowing",
+    "inf": "allow"
+   },
+   "de": {
+    "pres": "ich erlaube",
+    "past": "ich erlaubte",
+    "perf": "ich habe erlaubt",
+    "inf": "erlauben",
+    "sub": "dass ich erlaube",
+    "imp": "erlaube!"
+   },
+   "fa": {
+    "pres": "اجازه می‌دهم",
+    "past": "اجازه دادم",
+    "perf": "اجازه داده‌ام",
+    "impf": "اجازه می‌دادم",
+    "fut": "اجازه خواهم داد",
+    "sub": "اجازه بدهم",
+    "imp": "اجازه بده!"
+   }
+  },
+  "tip": {
+   "en": "The person takes a: permetto a Sara di uscire. Non me lo posso permettere means I can't afford it.",
+   "de": "Die Person steht mit a: permetto a Sara di uscire. Non me lo posso permettere heißt „das kann ich mir nicht leisten“."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Mia madre non mi [permette] di uscire.",
+    "en": "My mother doesn't allow me to go out.",
+    "de": "Meine Mutter erlaubt mir nicht auszugehen.",
+    "fa": "مادرم به من اجازهٔ بیرون رفتن نمی‌دهد."
+   },
+   {
+    "lv": "A2",
+    "it": "Il professore ci [ha permesso] di usare il dizionario.",
+    "en": "The teacher allowed us to use the dictionary.",
+    "de": "Der Lehrer hat uns erlaubt, das Wörterbuch zu benutzen.",
+    "fa": "استاد به ما اجازه داد از فرهنگ لغت استفاده کنیم."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "I miei non mi [permettevano] di guardare la TV la sera.",
+    "en": "My parents didn't let me watch TV in the evening.",
+    "de": "Meine Eltern haben mir nicht erlaubt, abends fernzusehen.",
+    "fa": "پدر و مادرم اجازه نمی‌دادند شب‌ها تلویزیون ببینم."
+   },
+   {
+    "lv": "B1",
+    "it": "Una borsa di studio le [permetterebbe] di studiare all'estero.",
+    "en": "A scholarship would allow her to study abroad.",
+    "de": "Ein Stipendium würde ihr ermöglichen, im Ausland zu studieren.",
+    "fa": "بورس تحصیلی به او امکان می‌دهد در خارج درس بخواند."
+   }
+  ],
+  "fam": [
+   [
+    "il permesso",
+    "permission, permit",
+    "die Erlaubnis",
+    "اجازه"
+   ],
+   [
+    "permettersi",
+    "to afford",
+    "sich leisten",
+    "از عهدهٔ خرج چیزی برآمدن"
+   ],
+   [
+    "vietare",
+    "to forbid",
+    "verbieten",
+    "ممنوع کردن"
+   ]
+  ]
+ },
+ {
+  "id": "vietare",
+  "lv": "A2",
+  "topic": "Everyday verbs",
+  "w": "vietare",
+  "say": "vie·tà·re",
+  "pos": "verb",
+  "en": "to forbid, to ban",
+  "de": "verbieten",
+  "fa": "ممنوع کردن، قدغن کردن",
+  "v": {
+   "base": "vietare",
+   "aux": "avere",
+   "pp": "vietato",
+   "ger": "vietando"
+  },
+  "de_v": [
+   [
+    "verbieten",
+    "er verbietet",
+    "er verbot",
+    "er hat verboten",
+    "+ dative (person)"
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "forbid",
+    "past": "forbade",
+    "perf": "have forbidden",
+    "ing": "forbidding",
+    "inf": "forbid"
+   },
+   "de": {
+    "pres": "ich verbiete",
+    "past": "ich verbot",
+    "perf": "ich habe verboten",
+    "inf": "verbieten",
+    "sub": "dass ich verbiete",
+    "imp": "verbiete!"
+   },
+   "fa": {
+    "pres": "ممنوع می‌کنم",
+    "past": "ممنوع کردم",
+    "perf": "ممنوع کرده‌ام",
+    "impf": "ممنوع می‌کردم",
+    "fut": "ممنوع خواهم کرد",
+    "sub": "ممنوع کنم",
+    "imp": "ممنوع کن!"
+   }
+  },
+  "tip": {
+   "en": "You will see it on signs: vietato fumare, vietato l'ingresso. In speech many say proibire.",
+   "de": "Man sieht es auf Schildern: vietato fumare, vietato l'ingresso. Gesprochen sagt man oft proibire."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Il medico mi [vieta] il sale.",
+    "en": "The doctor has forbidden me salt.",
+    "de": "Der Arzt verbietet mir Salz.",
+    "fa": "دکتر نمک را برایم ممنوع کرده است."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Il Comune [ha vietato] le auto in centro la domenica.",
+    "en": "The council has banned cars in the centre on Sundays.",
+    "de": "Die Stadt hat sonntags Autos in der Innenstadt verboten.",
+    "fa": "شهرداری ورود خودرو به مرکز شهر را در یکشنبه‌ها ممنوع کرد."
+   },
+   {
+    "lv": "A2",
+    "it": "La maestra ci [vietava] di correre nei corridoi.",
+    "en": "The teacher used to forbid us to run in the corridors.",
+    "de": "Die Lehrerin hat uns verboten, auf den Fluren zu rennen.",
+    "fa": "خانم معلم دویدن در راهروها را قدغن می‌کرد."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Non c'è una legge che [vieti] di fotografare questo palazzo.",
+    "en": "There's no law that forbids photographing this building.",
+    "de": "Es gibt kein Gesetz, das verbietet, dieses Gebäude zu fotografieren.",
+    "fa": "قانونی نیست که عکس گرفتن از این ساختمان را ممنوع کند."
+   }
+  ],
+  "fam": [
+   [
+    "vietato",
+    "forbidden",
+    "verboten",
+    "ممنوع"
+   ],
+   [
+    "il divieto",
+    "ban, prohibition",
+    "das Verbot",
+    "ممنوعیت"
+   ],
+   [
+    "permettere",
+    "to allow",
+    "erlauben",
+    "اجازه دادن"
+   ]
+  ]
+ },
+ {
+  "id": "offrire",
+  "lv": "A2",
+  "topic": "Everyday verbs",
+  "w": "offrire",
+  "say": "of·frì·re",
+  "pos": "verb",
+  "en": "to offer, to treat",
+  "de": "anbieten, einladen",
+  "fa": "تعارف کردن، پیشنهاد دادن، مهمان کردن",
+  "v": {
+   "base": "offrire",
+   "aux": "avere",
+   "pp": "offerto",
+   "ger": "offrendo"
+  },
+  "de_v": [
+   [
+    "anbieten",
+    "er bietet an",
+    "er bot an",
+    "er hat angeboten",
+    ""
+   ],
+   [
+    "einladen",
+    "er lädt ein",
+    "er lud ein",
+    "er hat eingeladen",
+    "to pay for someone"
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "offer",
+    "past": "offered",
+    "perf": "have offered",
+    "ing": "offering",
+    "inf": "offer"
+   },
+   "de": {
+    "pres": "ich biete an",
+    "past": "ich bot an",
+    "perf": "ich habe angeboten",
+    "inf": "anbieten",
+    "sub": "dass ich anbiete",
+    "imp": "biete an!"
+   },
+   "fa": {
+    "pres": "پیشنهاد می‌دهم",
+    "past": "پیشنهاد دادم",
+    "perf": "پیشنهاد داده‌ام",
+    "impf": "پیشنهاد می‌دادم",
+    "fut": "پیشنهاد خواهم داد",
+    "sub": "پیشنهاد بدهم",
+    "imp": "پیشنهاد بده!"
+   }
+  },
+  "tip": {
+   "en": "Offro io! means “it's on me”. The participle is irregular: offerto, like aperto and sofferto.",
+   "de": "Offro io! heißt „ich lade ein“. Das Partizip ist unregelmäßig: offerto, wie aperto und sofferto."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Oggi il caffè lo [offro] io!",
+    "en": "The coffee's on me today!",
+    "de": "Der Kaffee geht heute auf mich!",
+    "fa": "امروز قهوه مهمان من!"
+   },
+   {
+    "lv": "A2",
+    "it": "Mi [hanno offerto] un lavoro a Trento.",
+    "en": "They offered me a job in Trento.",
+    "de": "Man hat mir eine Stelle in Trient angeboten.",
+    "fa": "در ترنتو به من پیشنهاد کار دادند."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "La signora ci [offriva] sempre dei biscotti fatti in casa.",
+    "en": "The lady always offered us home-made biscuits.",
+    "de": "Die Dame hat uns immer selbst gebackene Kekse angeboten.",
+    "fa": "آن خانم همیشه به ما بیسکویت خانگی تعارف می‌کرد."
+   },
+   {
+    "lv": "B1",
+    "it": "Se mi [offrissero] più soldi, forse accetterei.",
+    "en": "If they offered me more money, maybe I'd accept.",
+    "de": "Wenn sie mir mehr Geld bieten würden, würde ich vielleicht annehmen.",
+    "fa": "اگر پول بیشتری پیشنهاد می‌دادند، شاید قبول می‌کردم."
+   }
+  ],
+  "fam": [
+   [
+    "l'offerta",
+    "offer, special offer",
+    "das Angebot",
+    "پیشنهاد، حراج"
+   ],
+   [
+    "offrirsi",
+    "to volunteer, to offer oneself",
+    "sich anbieten",
+    "داوطلب شدن"
+   ],
+   [
+    "Posso offrirti qualcosa?",
+    "Can I get you something?",
+    "Kann ich dir etwas anbieten?",
+    "چیزی میل داری؟"
+   ]
+  ]
+ },
+ {
+  "id": "accettare",
+  "lv": "A2",
+  "topic": "Everyday verbs",
+  "w": "accettare",
+  "say": "ac·cet·tà·re",
+  "pos": "verb",
+  "en": "to accept",
+  "de": "annehmen, akzeptieren",
+  "fa": "پذیرفتن، قبول کردن",
+  "v": {
+   "base": "accettare",
+   "aux": "avere",
+   "pp": "accettato",
+   "ger": "accettando"
+  },
+  "de_v": [
+   [
+    "annehmen",
+    "er nimmt an",
+    "er nahm an",
+    "er hat angenommen",
+    "an offer, an invitation"
+   ],
+   [
+    "akzeptieren",
+    "er akzeptiert",
+    "er akzeptierte",
+    "er hat akzeptiert",
+    "a situation, a card"
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "accept",
+    "past": "accepted",
+    "perf": "have accepted",
+    "ing": "accepting",
+    "inf": "accept"
+   },
+   "de": {
+    "pres": "ich nehme an",
+    "past": "ich nahm an",
+    "perf": "ich habe angenommen",
+    "inf": "annehmen",
+    "sub": "dass ich annehme",
+    "imp": "nimm an!"
+   },
+   "fa": {
+    "pres": "قبول می‌کنم",
+    "past": "قبول کردم",
+    "perf": "قبول کرده‌ام",
+    "impf": "قبول می‌کردم",
+    "fut": "قبول خواهم کرد",
+    "sub": "قبول کنم",
+    "imp": "قبول کن!"
+   }
+  },
+  "tip": {
+   "en": "Accettare di plus infinitive: ha accettato di aiutarci. In hospitals, Accettazione is the registration desk.",
+   "de": "Accettare di plus Infinitiv: ha accettato di aiutarci. Im Krankenhaus ist Accettazione die Anmeldung."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "[Accettate] la carta di credito?",
+    "en": "Do you accept credit cards?",
+    "de": "Nehmen Sie Kreditkarten?",
+    "fa": "کارت اعتباری قبول می‌کنید؟"
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "[Ho accettato] l'invito con molto piacere.",
+    "en": "I accepted the invitation with great pleasure.",
+    "de": "Ich habe die Einladung sehr gern angenommen.",
+    "fa": "دعوت را با کمال میل پذیرفتم."
+   },
+   {
+    "lv": "A2",
+    "it": "Ti [accetteranno] sicuramente al corso di teatro.",
+    "en": "They'll definitely accept you on the drama course.",
+    "de": "Sie werden dich bestimmt in den Theaterkurs aufnehmen.",
+    "fa": "حتماً تو را در کلاس تئاتر قبول خواهند کرد."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Per quanto sia difficile, dobbiamo [accettare] la sua decisione.",
+    "en": "However hard it is, we have to accept her decision.",
+    "de": "So schwer es auch ist, wir müssen ihre Entscheidung akzeptieren.",
+    "fa": "هرچقدر هم سخت باشد، باید تصمیمش را بپذیریم."
+   }
+  ],
+  "fam": [
+   [
+    "accettabile",
+    "acceptable",
+    "akzeptabel",
+    "قابل‌قبول"
+   ],
+   [
+    "l'accettazione",
+    "acceptance, reception desk",
+    "die Annahme, die Anmeldung",
+    "پذیرش"
+   ],
+   [
+    "rifiutare",
+    "to refuse",
+    "ablehnen",
+    "رد کردن"
+   ]
+  ]
+ },
+ {
+  "id": "rifiutare",
+  "lv": "A2",
+  "topic": "Everyday verbs",
+  "w": "rifiutare",
+  "say": "ri·fiu·tà·re",
+  "pos": "verb",
+  "en": "to refuse, to turn down",
+  "de": "ablehnen",
+  "fa": "رد کردن، نپذیرفتن",
+  "v": {
+   "base": "rifiutare",
+   "aux": "avere",
+   "pp": "rifiutato",
+   "ger": "rifiutando"
+  },
+  "de_v": [
+   [
+    "ablehnen",
+    "er lehnt ab",
+    "er lehnte ab",
+    "er hat abgelehnt",
+    ""
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "refuse",
+    "past": "refused",
+    "perf": "have refused",
+    "ing": "refusing",
+    "inf": "refuse"
+   },
+   "de": {
+    "pres": "ich lehne ab",
+    "past": "ich lehnte ab",
+    "perf": "ich habe abgelehnt",
+    "inf": "ablehnen",
+    "sub": "dass ich ablehne",
+    "imp": "lehne ab!"
+   },
+   "fa": {
+    "pres": "رد می‌کنم",
+    "past": "رد کردم",
+    "perf": "رد کرده‌ام",
+    "impf": "رد می‌کردم",
+    "fut": "رد خواهم کرد",
+    "sub": "رد کنم",
+    "imp": "رد کن!"
+   }
+  },
+  "tip": {
+   "en": "Refusing to do something is rifiutarsi di: mi rifiuto di pagare. The plural i rifiuti means rubbish.",
+   "de": "Sich weigern heißt rifiutarsi di: mi rifiuto di pagare. Der Plural i rifiuti bedeutet Müll."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Non [rifiuto] mai un gelato!",
+    "en": "I never turn down an ice cream!",
+    "de": "Zu einem Eis sage ich nie Nein!",
+    "fa": "هیچ‌وقت به بستنی نه نمی‌گویم!"
+   },
+   {
+    "lv": "A2",
+    "it": "Mia sorella [ha rifiutato] un'offerta di lavoro all'estero.",
+    "en": "My sister turned down a job offer abroad.",
+    "de": "Meine Schwester hat ein Jobangebot im Ausland abgelehnt.",
+    "fa": "خواهرم یک پیشنهاد کار در خارج را رد کرد."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Il bambino [rifiutava] tutte le verdure.",
+    "en": "The child refused all vegetables.",
+    "de": "Das Kind lehnte jedes Gemüse ab.",
+    "fa": "بچه هیچ سبزی‌ای نمی‌خورد."
+   },
+   {
+    "lv": "B1",
+    "it": "Se [rifiutassi] il suo aiuto, lui si offenderebbe.",
+    "en": "If I refused his help, he would be offended.",
+    "de": "Wenn ich seine Hilfe ablehnen würde, wäre er beleidigt.",
+    "fa": "اگر کمکش را رد کنم، به او برمی‌خورد."
+   }
+  ],
+  "fam": [
+   [
+    "il rifiuto",
+    "refusal",
+    "die Ablehnung",
+    "امتناع"
+   ],
+   [
+    "i rifiuti",
+    "rubbish, waste",
+    "der Müll",
+    "زباله"
+   ],
+   [
+    "rifiutarsi di",
+    "to refuse to",
+    "sich weigern",
+    "از کاری خودداری کردن"
+   ]
+  ]
+ },
+ {
+  "id": "bastare",
+  "lv": "A2",
+  "topic": "Everyday verbs",
+  "w": "bastare",
+  "say": "ba·stà·re",
+  "pos": "verb",
+  "en": "to be enough",
+  "de": "reichen, genügen",
+  "fa": "کافی بودن، بس بودن",
+  "v": {
+   "base": "bastare",
+   "aux": "essere",
+   "pp": "bastato",
+   "ger": "bastando",
+   "persons": "3"
+  },
+  "de_v": [
+   [
+    "reichen",
+    "es reicht",
+    "es reichte",
+    "es hat gereicht",
+    ""
+   ],
+   [
+    "genügen",
+    "es genügt",
+    "es genügte",
+    "es hat genügt",
+    "more formal"
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "it",
+    "be": "is",
+    "pres": "is enough",
+    "past": "was enough",
+    "perf": "has been enough",
+    "ing": "being enough",
+    "inf": "be enough"
+   },
+   "de": {
+    "pres": "es reicht",
+    "past": "es reichte",
+    "perf": "es hat gereicht",
+    "inf": "reichen",
+    "sub": "dass es reicht",
+    "imp": ""
+   },
+   "fa": {
+    "pres": "کافی است",
+    "past": "کافی بود",
+    "perf": "کافی بوده است",
+    "impf": "کافی بود",
+    "fut": "کافی خواهد بود",
+    "sub": "کافی باشد",
+    "imp": ""
+   }
+  },
+  "tip": {
+   "en": "Works like piacere: mi basta un caffè, mi bastano due ore. The perfect takes essere.",
+   "de": "Funktioniert wie piacere: mi basta un caffè, mi bastano due ore. Das Perfekt steht mit essere."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Grazie, [basta] così!",
+    "en": "Thanks, that's enough!",
+    "de": "Danke, das reicht!",
+    "fa": "ممنون، همین کافی است!"
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "I soldi non [sono bastati] per l'albergo.",
+    "en": "The money wasn't enough for the hotel.",
+    "de": "Das Geld hat nicht für das Hotel gereicht.",
+    "fa": "پول برای هتل کافی نبود."
+   },
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Per la ricetta [bastano] tre uova.",
+    "en": "Three eggs are enough for the recipe.",
+    "de": "Für das Rezept reichen drei Eier.",
+    "fa": "برای این دستور سه تخم‌مرغ کافی است."
+   },
+   {
+    "lv": "B1",
+    "it": "[Basterebbe] che tu gli chiedessi scusa per fare pace.",
+    "en": "You'd only have to say sorry to him to make up.",
+    "de": "Du müsstest dich nur bei ihm entschuldigen, um dich mit ihm zu versöhnen.",
+    "fa": "برای آشتی کافی است از او عذرخواهی کنی."
+   }
+  ],
+  "fam": [
+   [
+    "abbastanza",
+    "enough, quite",
+    "genug, ziemlich",
+    "به‌اندازهٔ کافی، نسبتاً"
+   ],
+   [
+    "Basta!",
+    "Enough!",
+    "Schluss!",
+    "بس است!"
+   ],
+   [
+    "basta che",
+    "as long as",
+    "Hauptsache, dass",
+    "به شرطی که"
+   ]
+  ]
+ },
+ {
+  "id": "mancare",
+  "lv": "A2",
+  "topic": "Everyday verbs",
+  "w": "mancare",
+  "say": "man·cà·re",
+  "pos": "verb",
+  "en": "to be missing, to be missed",
+  "de": "fehlen",
+  "fa": "کم بودن، جای کسی خالی بودن",
+  "v": {
+   "base": "mancare",
+   "aux": "essere",
+   "pp": "mancato",
+   "ger": "mancando"
+  },
+  "de_v": [
+   [
+    "fehlen",
+    "er fehlt",
+    "er fehlte",
+    "er hat gefehlt",
+    "+ dative"
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "am missing",
+    "past": "was missing",
+    "perf": "have been missing",
+    "ing": "missing",
+    "inf": "be missing"
+   },
+   "de": {
+    "pres": "ich fehle",
+    "past": "ich fehlte",
+    "perf": "ich habe gefehlt",
+    "inf": "fehlen",
+    "sub": "dass ich fehle",
+    "imp": ""
+   },
+   "fa": {
+    "pres": "غایبم",
+    "past": "غایب بودم",
+    "perf": "غایب بوده‌ام",
+    "impf": "غایب بودم",
+    "fut": "غایب خواهم بود",
+    "sub": "غایب باشم",
+    "imp": ""
+   }
+  },
+  "tip": {
+   "en": "The person you miss is the subject: mi manchi = you are missing to me. So “I miss Italy” is mi manca l'Italia.",
+   "de": "Wie „fehlen“ gebaut: mi manchi = du fehlst mir, mi manca l'Italia = Italien fehlt mir."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Mi [manchi] tanto!",
+    "en": "I miss you so much!",
+    "de": "Du fehlst mir so sehr!",
+    "fa": "دلم خیلی برایت تنگ شده!"
+   },
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "[Mancano] due sedie per gli ospiti.",
+    "en": "We're two chairs short for the guests.",
+    "de": "Es fehlen zwei Stühle für die Gäste.",
+    "fa": "برای مهمان‌ها دو صندلی کم داریم."
+   },
+   {
+    "lv": "A2",
+    "it": "Quando vivevo a Londra, mi [mancava] il sole.",
+    "en": "When I lived in London, I missed the sun.",
+    "de": "Als ich in London gelebt habe, hat mir die Sonne gefehlt.",
+    "fa": "وقتی در لندن زندگی می‌کردم، دلم برای آفتاب تنگ می‌شد."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Se tu partissi, [mancheresti] a tutti noi.",
+    "en": "If you left, we would all miss you.",
+    "de": "Wenn du weggehen würdest, würdest du uns allen fehlen.",
+    "fa": "اگر بروی، دل همهٔ ما برایت تنگ می‌شود."
+   }
+  ],
+  "fam": [
+   [
+    "la mancanza",
+    "lack, absence",
+    "der Mangel, das Fehlen",
+    "کمبود، نبود"
+   ],
+   [
+    "sentire la mancanza di",
+    "to miss",
+    "vermissen",
+    "دلتنگ کسی بودن"
+   ],
+   [
+    "ci mancherebbe!",
+    "don't mention it, of course!",
+    "das wäre ja noch schöner, gern!",
+    "خواهش می‌کنم، این چه حرفی است!"
+   ]
+  ]
+ },
+ {
+  "id": "avere-bisogno-di",
+  "lv": "A2",
+  "topic": "Everyday verbs",
+  "w": "avere bisogno di",
+  "say": "a·vé·re bi·só·gno di",
+  "pos": "verb",
+  "en": "to need",
+  "de": "brauchen",
+  "fa": "نیاز داشتن به، احتیاج داشتن به",
+  "v": {
+   "base": "avere",
+   "aux": "avere",
+   "pp": "avuto",
+   "ger": "avendo",
+   "tail": "bisogno di"
+  },
+  "de_v": [
+   [
+    "brauchen",
+    "er braucht",
+    "er brauchte",
+    "er hat gebraucht",
+    "+ accusative"
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "need",
+    "past": "needed",
+    "perf": "have needed",
+    "ing": "needing",
+    "inf": "need"
+   },
+   "de": {
+    "pres": "ich brauche",
+    "past": "ich brauchte",
+    "perf": "ich habe gebraucht",
+    "inf": "brauchen",
+    "sub": "dass ich brauche",
+    "imp": ""
+   },
+   "fa": {
+    "pres": "نیاز دارم",
+    "past": "نیاز داشتم",
+    "perf": "نیاز داشته‌ام",
+    "impf": "نیاز داشتم",
+    "fut": "نیاز خواهم داشت",
+    "sub": "نیاز داشته باشم",
+    "imp": ""
+   }
+  },
+  "tip": {
+   "en": "For things people also say mi serve: mi serve una penna. With pronouns use ne: ne ho bisogno, I need it.",
+   "de": "Bei Dingen sagt man auch mi serve: mi serve una penna. Mit Pronomen steht ne: ne ho bisogno, ich brauche es."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "[Ho bisogno di] una giacca più calda.",
+    "en": "I need a warmer jacket.",
+    "de": "Ich brauche eine wärmere Jacke.",
+    "fa": "به یک کت گرم‌تر نیاز دارم."
+   },
+   {
+    "lv": "A2",
+    "it": "Ieri [avevamo bisogno di] aiuto e tu sei venuto subito.",
+    "en": "Yesterday we needed help and you came right away.",
+    "de": "Gestern haben wir Hilfe gebraucht und du bist sofort gekommen.",
+    "fa": "دیروز به کمک نیاز داشتیم و تو فوراً آمدی."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Per il viaggio [avrai bisogno di] un nuovo passaporto.",
+    "en": "For the trip you'll need a new passport.",
+    "de": "Für die Reise wirst du einen neuen Pass brauchen.",
+    "fa": "برای سفر به گذرنامهٔ جدید نیاز خواهی داشت."
+   },
+   {
+    "lv": "B1",
+    "it": "Penso che i ragazzi [abbiano bisogno di] sentirsi ascoltati.",
+    "en": "I think young people need to feel listened to.",
+    "de": "Ich glaube, Jugendliche haben das Bedürfnis, gehört zu werden.",
+    "fa": "فکر می‌کنم نوجوان‌ها نیاز دارند احساس کنند به حرفشان گوش داده می‌شود."
+   }
+  ],
+  "fam": [
+   [
+    "il bisogno",
+    "need",
+    "das Bedürfnis",
+    "نیاز"
+   ],
+   [
+    "mi serve",
+    "I need (it is useful to me)",
+    "ich brauche",
+    "لازم دارم"
+   ],
+   [
+    "al bisogno",
+    "if needed",
+    "bei Bedarf",
+    "در صورت نیاز"
+   ]
+  ]
+ },
+ {
+  "id": "accompagnare",
+  "lv": "A2",
+  "topic": "Everyday verbs",
+  "w": "accompagnare",
+  "say": "ac·com·pa·gnà·re",
+  "pos": "verb",
+  "en": "to accompany, to take (someone)",
+  "de": "begleiten, bringen",
+  "fa": "همراهی کردن، رساندن",
+  "v": {
+   "base": "accompagnare",
+   "aux": "avere",
+   "pp": "accompagnato",
+   "ger": "accompagnando"
+  },
+  "de_v": [
+   [
+    "begleiten",
+    "er begleitet",
+    "er begleitete",
+    "er hat begleitet",
+    ""
+   ],
+   [
+    "bringen",
+    "er bringt",
+    "er brachte",
+    "er hat gebracht",
+    "to take someone somewhere"
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "accompany",
+    "past": "accompanied",
+    "perf": "have accompanied",
+    "ing": "accompanying",
+    "inf": "accompany"
+   },
+   "de": {
+    "pres": "ich begleite",
+    "past": "ich begleitete",
+    "perf": "ich habe begleitet",
+    "inf": "begleiten",
+    "sub": "dass ich begleite",
+    "imp": "begleite!"
+   },
+   "fa": {
+    "pres": "همراهی می‌کنم",
+    "past": "همراهی کردم",
+    "perf": "همراهی کرده‌ام",
+    "impf": "همراهی می‌کردم",
+    "fut": "همراهی خواهم کرد",
+    "sub": "همراهی کنم",
+    "imp": "همراهی کن!"
+   }
+  },
+  "tip": {
+   "en": "To take a person somewhere is accompagnare or portare; the first sounds kinder.",
+   "de": "Jemanden irgendwohin bringen heißt accompagnare oder portare; accompagnare klingt höflicher."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "[Accompagno] i bambini a scuola ogni mattina.",
+    "en": "I take the children to school every morning.",
+    "de": "Ich bringe die Kinder jeden Morgen zur Schule.",
+    "fa": "هر روز صبح بچه‌ها را به مدرسه می‌برم."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Dopo la festa la [ho accompagnata] a casa in macchina.",
+    "en": "After the party I drove her home.",
+    "de": "Nach der Party habe ich sie mit dem Auto nach Hause gebracht.",
+    "fa": "بعد از مهمانی او را با ماشین به خانه رساندم."
+   },
+   {
+    "lv": "A2",
+    "it": "Mi [accompagni] dal dentista domani?",
+    "en": "Will you come with me to the dentist tomorrow?",
+    "de": "Begleitest du mich morgen zum Zahnarzt?",
+    "fa": "فردا با من به دندان‌پزشکی می‌آیی؟"
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Preferirei che qualcuno la [accompagnasse] fino alla stazione.",
+    "en": "I'd prefer someone to go with her as far as the station.",
+    "de": "Mir wäre es lieber, wenn sie jemand bis zum Bahnhof begleiten würde.",
+    "fa": "ترجیح می‌دهم کسی او را تا ایستگاه همراهی کند."
+   }
+  ],
+  "fam": [
+   [
+    "la compagnia",
+    "company",
+    "die Gesellschaft",
+    "همراهی، معاشرت"
+   ],
+   [
+    "il compagno",
+    "companion, classmate",
+    "der Gefährte, der Mitschüler",
+    "همراه، هم‌کلاسی"
+   ],
+   [
+    "l'accompagnatore",
+    "escort, guide",
+    "der Begleiter",
+    "همراه، راهنما"
+   ]
+  ]
+ },
+ {
+  "id": "sbrigarsi",
+  "lv": "A2",
+  "topic": "Everyday verbs",
+  "w": "sbrigarsi",
+  "say": "sbri·gàr·si",
+  "pos": "verb",
+  "en": "to hurry up",
+  "de": "sich beeilen",
+  "fa": "عجله کردن",
+  "v": {
+   "base": "sbrigare",
+   "aux": "essere",
+   "pp": "sbrigato",
+   "ger": "sbrigando",
+   "refl": true
+  },
+  "de_v": [
+   [
+    "sich beeilen",
+    "er beeilt sich",
+    "er beeilte sich",
+    "er hat sich beeilt",
+    ""
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "hurry up",
+    "past": "hurried up",
+    "perf": "have hurried up",
+    "ing": "hurrying up",
+    "inf": "hurry up"
+   },
+   "de": {
+    "pres": "ich beeile mich",
+    "past": "ich beeilte mich",
+    "perf": "ich habe mich beeilt",
+    "inf": "mich beeilen",
+    "sub": "dass ich mich beeile",
+    "imp": "beeil dich!"
+   },
+   "fa": {
+    "pres": "عجله می‌کنم",
+    "past": "عجله کردم",
+    "perf": "عجله کرده‌ام",
+    "impf": "عجله می‌کردم",
+    "fut": "عجله خواهم کرد",
+    "sub": "عجله کنم",
+    "imp": "عجله کن!"
+   }
+  },
+  "tip": {
+   "en": "The command is what you hear most: sbrigati!, sbrighiamoci!, sbrigatevi! Stress the first i: sbrìgati.",
+   "de": "Am häufigsten hört man den Imperativ: sbrigati!, sbrighiamoci!, sbrigatevi! Betont wird das erste i: sbrìgati."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "[Sbrigati], il film comincia fra poco!",
+    "en": "Hurry up, the film starts soon!",
+    "de": "Beeil dich, der Film fängt gleich an!",
+    "fa": "عجله کن، فیلم الان شروع می‌شود!"
+   },
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Se [ci sbrighiamo], prendiamo il treno delle sei.",
+    "en": "If we hurry, we'll catch the six o'clock train.",
+    "de": "Wenn wir uns beeilen, kriegen wir den Zug um sechs.",
+    "fa": "اگر عجله کنیم، به قطار ساعت شش می‌رسیم."
+   },
+   {
+    "lv": "A2",
+    "it": "[Mi sono sbrigata], ma l'ufficio era già chiuso.",
+    "en": "I hurried, but the office was already closed.",
+    "de": "Ich habe mich beeilt, aber das Büro war schon geschlossen.",
+    "fa": "عجله کردم، ولی دفتر دیگر بسته بود."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Se non [ti fossi sbrigato], avremmo perso l'aereo.",
+    "en": "If you hadn't hurried, we would have missed the plane.",
+    "de": "Wenn du dich nicht beeilt hättest, hätten wir das Flugzeug verpasst.",
+    "fa": "اگر عجله نکرده بودی، به هواپیما نمی‌رسیدیم."
+   }
+  ],
+  "fam": [
+   [
+    "sbrigare",
+    "to deal with, to get done",
+    "erledigen",
+    "انجام دادن، رتق‌وفتق کردن"
+   ],
+   [
+    "la fretta",
+    "hurry",
+    "die Eile",
+    "عجله"
+   ],
+   [
+    "affrettarsi",
+    "to hasten",
+    "sich beeilen",
+    "شتاب کردن"
+   ]
+  ]
+ },
+ {
+  "id": "abituarsi",
+  "lv": "A2",
+  "topic": "Everyday verbs",
+  "w": "abituarsi",
+  "say": "a·bi·tuàr·si",
+  "pos": "verb",
+  "en": "to get used to",
+  "de": "sich gewöhnen",
+  "fa": "عادت کردن",
+  "v": {
+   "base": "abituare",
+   "aux": "essere",
+   "pp": "abituato",
+   "ger": "abituando",
+   "refl": true
+  },
+  "de_v": [
+   [
+    "sich gewöhnen",
+    "er gewöhnt sich",
+    "er gewöhnte sich",
+    "er hat sich gewöhnt",
+    "an + accusative"
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "get used to it",
+    "past": "got used to it",
+    "perf": "have got used to it",
+    "ing": "getting used to it",
+    "inf": "get used to it"
+   },
+   "de": {
+    "pres": "ich gewöhne mich",
+    "past": "ich gewöhnte mich",
+    "perf": "ich habe mich gewöhnt",
+    "inf": "mich gewöhnen",
+    "sub": "dass ich mich gewöhne",
+    "imp": "gewöhn dich!"
+   },
+   "fa": {
+    "pres": "عادت می‌کنم",
+    "past": "عادت کردم",
+    "perf": "عادت کرده‌ام",
+    "impf": "عادت می‌کردم",
+    "fut": "عادت خواهم کرد",
+    "sub": "عادت کنم",
+    "imp": "عادت کن!"
+   }
+  },
+  "tip": {
+   "en": "Always with a: mi abituo al caldo, mi abituo a lavorare di notte. To be used to is essere abituato a.",
+   "de": "Immer mit a: mi abituo al caldo, mi abituo a lavorare di notte. „Gewöhnt sein an“ heißt essere abituato a."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Piano piano [mi abituo] al freddo.",
+    "en": "I'm slowly getting used to the cold.",
+    "de": "Langsam gewöhne ich mich an die Kälte.",
+    "fa": "کم‌کم به سرما عادت می‌کنم."
+   },
+   {
+    "lv": "A2",
+    "it": "Il gatto [si è abituato] subito alla nuova casa.",
+    "en": "The cat got used to the new house right away.",
+    "de": "Die Katze hat sich sofort an die neue Wohnung gewöhnt.",
+    "fa": "گربه زود به خانهٔ جدید عادت کرد."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Vedrai, [ti abituerai] anche a svegliarti presto.",
+    "en": "You'll see, you'll even get used to waking up early.",
+    "de": "Du wirst sehen, du gewöhnst dich auch ans frühe Aufstehen.",
+    "fa": "خواهی دید، به زود بیدار شدن هم عادت خواهی کرد."
+   },
+   {
+    "lv": "B1",
+    "it": "Non credo che riuscirò mai ad [abituarmi] a questo rumore.",
+    "en": "I don't think I'll ever manage to get used to this noise.",
+    "de": "Ich glaube nicht, dass ich mich je an diesen Lärm gewöhnen kann.",
+    "fa": "فکر نمی‌کنم هیچ‌وقت بتوانم به این سروصدا عادت کنم."
+   }
+  ],
+  "fam": [
+   [
+    "l'abitudine",
+    "habit",
+    "die Gewohnheit",
+    "عادت"
+   ],
+   [
+    "abituato",
+    "used, accustomed",
+    "gewöhnt",
+    "عادت‌کرده"
+   ],
+   [
+    "abituale",
+    "usual",
+    "gewöhnlich, üblich",
+    "همیشگی"
+   ]
+  ]
+ },
+ {
+  "id": "controllare",
+  "lv": "A2",
+  "topic": "Everyday verbs",
+  "w": "controllare",
+  "say": "con·trol·là·re",
+  "pos": "verb",
+  "en": "to check, to control",
+  "de": "überprüfen, kontrollieren",
+  "fa": "بررسی کردن، کنترل کردن",
+  "v": {
+   "base": "controllare",
+   "aux": "avere",
+   "pp": "controllato",
+   "ger": "controllando"
+  },
+  "de_v": [
+   [
+    "überprüfen",
+    "er überprüft",
+    "er überprüfte",
+    "er hat überprüft",
+    ""
+   ],
+   [
+    "kontrollieren",
+    "er kontrolliert",
+    "er kontrollierte",
+    "er hat kontrolliert",
+    ""
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "check",
+    "past": "checked",
+    "perf": "have checked",
+    "ing": "checking",
+    "inf": "check"
+   },
+   "de": {
+    "pres": "ich überprüfe",
+    "past": "ich überprüfte",
+    "perf": "ich habe überprüft",
+    "inf": "überprüfen",
+    "sub": "dass ich überprüfe",
+    "imp": "überprüfe!"
+   },
+   "fa": {
+    "pres": "بررسی می‌کنم",
+    "past": "بررسی کردم",
+    "perf": "بررسی کرده‌ام",
+    "impf": "بررسی می‌کردم",
+    "fut": "بررسی خواهم کرد",
+    "sub": "بررسی کنم",
+    "imp": "بررسی کن!"
+   }
+  },
+  "tip": {
+   "en": "Most often it just means to check, not to dominate: controllo l'orario.",
+   "de": "Meist heißt es einfach nachsehen oder prüfen: controllo l'orario."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "[Controlli] tu se la porta è chiusa?",
+    "en": "Will you check if the door is locked?",
+    "de": "Schaust du nach, ob die Tür zu ist?",
+    "fa": "نگاه می‌کنی در بسته است یا نه؟"
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Sul treno [hanno controllato] i biglietti due volte.",
+    "en": "On the train they checked the tickets twice.",
+    "de": "Im Zug wurden die Fahrkarten zweimal kontrolliert.",
+    "fa": "در قطار دو بار بلیت‌ها را کنترل کردند."
+   },
+   {
+    "lv": "A2",
+    "it": "[Ho controllato] il conto e c'era un errore.",
+    "en": "I checked the bill and there was a mistake.",
+    "de": "Ich habe die Rechnung überprüft und es war ein Fehler drin.",
+    "fa": "صورت‌حساب را بررسی کردم و اشتباهی در آن بود."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Prima di partire, faresti bene a [controllare] le gomme.",
+    "en": "Before leaving, you'd do well to check the tyres.",
+    "de": "Vor der Abfahrt solltest du besser die Reifen überprüfen.",
+    "fa": "بهتر است قبل از حرکت لاستیک‌ها را بررسی کنی."
+   }
+  ],
+  "fam": [
+   [
+    "il controllo",
+    "check, control",
+    "die Kontrolle",
+    "کنترل، بررسی"
+   ],
+   [
+    "il controllore",
+    "ticket inspector",
+    "der Schaffner, der Kontrolleur",
+    "مأمور کنترل بلیت"
+   ],
+   [
+    "controllarsi",
+    "to control oneself",
+    "sich beherrschen",
+    "خود را کنترل کردن"
+   ]
+  ]
+ },
+ {
+  "id": "contare",
+  "lv": "A2",
+  "topic": "Everyday verbs",
+  "w": "contare",
+  "say": "con·tà·re",
+  "pos": "verb",
+  "en": "to count, to matter",
+  "de": "zählen",
+  "fa": "شمردن، اهمیت داشتن",
+  "v": {
+   "base": "contare",
+   "aux": "avere",
+   "pp": "contato",
+   "ger": "contando"
+  },
+  "de_v": [
+   [
+    "zählen",
+    "er zählt",
+    "er zählte",
+    "er hat gezählt",
+    "auf + accusative: to rely on"
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "count",
+    "past": "counted",
+    "perf": "have counted",
+    "ing": "counting",
+    "inf": "count"
+   },
+   "de": {
+    "pres": "ich zähle",
+    "past": "ich zählte",
+    "perf": "ich habe gezählt",
+    "inf": "zählen",
+    "sub": "dass ich zähle",
+    "imp": "zähl!"
+   },
+   "fa": {
+    "pres": "می‌شمارم",
+    "past": "شمردم",
+    "perf": "شمرده‌ام",
+    "impf": "می‌شمردم",
+    "fut": "خواهم شمرد",
+    "sub": "بشمارم",
+    "imp": "بشمار!"
+   }
+  },
+  "tip": {
+   "en": "Three uses: count, matter (non conta) and rely on, contare su: conto su di te. A story is raccontare.",
+   "de": "Wie „zählen“: Zahlen, wichtig sein (non conta) und sich verlassen auf, contare su: conto su di te. Erzählen ist raccontare."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Mia figlia sa [contare] fino a cento.",
+    "en": "My daughter can count to a hundred.",
+    "de": "Meine Tochter kann bis hundert zählen.",
+    "fa": "دخترم بلد است تا صد بشمارد."
+   },
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "[Conta] fino a tre e poi salta!",
+    "en": "Count to three and then jump!",
+    "de": "Zähl bis drei und spring dann!",
+    "fa": "تا سه بشمار و بعد بپر!"
+   },
+   {
+    "lv": "A2",
+    "it": "[Ho contato] i soldi due volte: mancano dieci euro.",
+    "en": "I counted the money twice: ten euros are missing.",
+    "de": "Ich habe das Geld zweimal gezählt: Es fehlen zehn Euro.",
+    "fa": "پول را دو بار شمردم: ده یورو کم است."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Per me [conta] più la salute che il lavoro.",
+    "en": "Health matters more to me than work.",
+    "de": "Für mich zählt die Gesundheit mehr als die Arbeit.",
+    "fa": "برای من سلامتی از کار مهم‌تر است."
+   }
+  ],
+  "fam": [
+   [
+    "contare su",
+    "to rely on",
+    "zählen auf",
+    "روی کسی حساب کردن"
+   ],
+   [
+    "il conto",
+    "bill, account",
+    "die Rechnung, das Konto",
+    "صورت‌حساب، حساب"
+   ],
+   [
+    "raccontare",
+    "to tell",
+    "erzählen",
+    "تعریف کردن"
+   ]
+  ]
+ },
+ {
+  "id": "misurare",
+  "lv": "A2",
+  "topic": "Everyday verbs",
+  "w": "misurare",
+  "say": "mi·su·rà·re",
+  "pos": "verb",
+  "en": "to measure",
+  "de": "messen",
+  "fa": "اندازه گرفتن",
+  "v": {
+   "base": "misurare",
+   "aux": "avere",
+   "pp": "misurato",
+   "ger": "misurando"
+  },
+  "de_v": [
+   [
+    "messen",
+    "er misst",
+    "er maß",
+    "er hat gemessen",
+    ""
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "measure",
+    "past": "measured",
+    "perf": "have measured",
+    "ing": "measuring",
+    "inf": "measure"
+   },
+   "de": {
+    "pres": "ich messe",
+    "past": "ich maß",
+    "perf": "ich habe gemessen",
+    "inf": "messen",
+    "sub": "dass ich messe",
+    "imp": "miss!"
+   },
+   "fa": {
+    "pres": "اندازه می‌گیرم",
+    "past": "اندازه گرفتم",
+    "perf": "اندازه گرفته‌ام",
+    "impf": "اندازه می‌گرفتم",
+    "fut": "اندازه خواهم گرفت",
+    "sub": "اندازه بگیرم",
+    "imp": "اندازه بگیر!"
+   }
+  },
+  "tip": {
+   "en": "In shops, misurarsi un vestito is to try on a dress, just like provarsi.",
+   "de": "Im Geschäft heißt misurarsi un vestito „ein Kleid anprobieren“, genau wie provarsi."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "[Misuro] la finestra per le tende nuove.",
+    "en": "I'm measuring the window for the new curtains.",
+    "de": "Ich messe das Fenster für die neuen Vorhänge aus.",
+    "fa": "پنجره را برای پرده‌های جدید اندازه می‌گیرم."
+   },
+   {
+    "lv": "A2",
+    "it": "L'infermiera mi [ha misurato] la febbre.",
+    "en": "The nurse took my temperature.",
+    "de": "Die Krankenschwester hat bei mir Fieber gemessen.",
+    "fa": "پرستار تبم را اندازه گرفت."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "La stanza [misurava] solo dieci metri quadrati.",
+    "en": "The room measured only ten square metres.",
+    "de": "Das Zimmer war nur zehn Quadratmeter groß.",
+    "fa": "اتاق فقط ده متر مربع بود."
+   },
+   {
+    "lv": "B1",
+    "it": "È difficile [misurare] la felicità di una persona.",
+    "en": "It's difficult to measure a person's happiness.",
+    "de": "Es ist schwierig, das Glück eines Menschen zu messen.",
+    "fa": "اندازه گرفتن خوشبختی یک آدم سخت است."
+   }
+  ],
+  "fam": [
+   [
+    "la misura",
+    "measurement, size",
+    "das Maß, die Größe",
+    "اندازه، سایز"
+   ],
+   [
+    "misurarsi",
+    "to try on (clothes)",
+    "anprobieren",
+    "پرو کردن"
+   ],
+   [
+    "il metro",
+    "metre, tape measure",
+    "der Meter, das Maßband",
+    "متر"
+   ]
+  ]
+ },
+ {
+  "id": "pesare",
+  "lv": "A2",
+  "topic": "Everyday verbs",
+  "w": "pesare",
+  "say": "pe·sà·re",
+  "pos": "verb",
+  "en": "to weigh",
+  "de": "wiegen",
+  "fa": "وزن داشتن، وزن کردن",
+  "v": {
+   "base": "pesare",
+   "aux": "avere",
+   "pp": "pesato",
+   "ger": "pesando"
+  },
+  "de_v": [
+   [
+    "wiegen",
+    "er wiegt",
+    "er wog",
+    "er hat gewogen",
+    ""
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "weigh",
+    "past": "weighed",
+    "perf": "have weighed",
+    "ing": "weighing",
+    "inf": "weigh"
+   },
+   "de": {
+    "pres": "ich wiege",
+    "past": "ich wog",
+    "perf": "ich habe gewogen",
+    "inf": "wiegen",
+    "sub": "dass ich wiege",
+    "imp": "wieg!"
+   },
+   "fa": {
+    "pres": "وزن می‌کنم",
+    "past": "وزن کردم",
+    "perf": "وزن کرده‌ام",
+    "impf": "وزن می‌کردم",
+    "fut": "وزن خواهم کرد",
+    "sub": "وزن کنم",
+    "imp": "وزن کن!"
+   }
+  },
+  "tip": {
+   "en": "One verb for having a weight and for putting something on the scales, as in English and German. Weighing yourself is pesarsi.",
+   "de": "Wie „wiegen“: ein Gewicht haben und etwas auf die Waage legen. Sich wiegen heißt pesarsi."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Quanto [pesa] questa valigia?",
+    "en": "How much does this suitcase weigh?",
+    "de": "Wie viel wiegt dieser Koffer?",
+    "fa": "این چمدان چند کیلو است؟"
+   },
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Al supermercato [peso] la frutta da solo.",
+    "en": "At the supermarket I weigh the fruit myself.",
+    "de": "Im Supermarkt wiege ich das Obst selbst.",
+    "fa": "در سوپرمارکت خودم میوه را وزن می‌کنم."
+   },
+   {
+    "lv": "A2",
+    "it": "Alla nascita mio figlio [pesava] tre chili.",
+    "en": "At birth my son weighed three kilos.",
+    "de": "Bei der Geburt wog mein Sohn drei Kilo.",
+    "fa": "پسرم موقع تولد سه کیلو بود."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Non pensavo che la solitudine [pesasse] così tanto agli anziani.",
+    "en": "I didn't think loneliness weighed so heavily on elderly people.",
+    "de": "Ich hätte nicht gedacht, dass die Einsamkeit alte Menschen so sehr belastet.",
+    "fa": "فکر نمی‌کردم تنهایی این‌قدر برای سالمندان سنگین باشد."
+   }
+  ],
+  "fam": [
+   [
+    "il peso",
+    "weight",
+    "das Gewicht",
+    "وزن"
+   ],
+   [
+    "pesante",
+    "heavy",
+    "schwer",
+    "سنگین"
+   ],
+   [
+    "la bilancia",
+    "scales",
+    "die Waage",
+    "ترازو"
+   ]
+  ]
+ },
+ {
+  "id": "appoggiare",
+  "lv": "A2",
+  "topic": "Everyday verbs",
+  "w": "appoggiare",
+  "say": "ap·pog·già·re",
+  "pos": "verb",
+  "en": "to put down, to lean, to support",
+  "de": "abstellen, anlehnen, unterstützen",
+  "fa": "گذاشتن، تکیه دادن، حمایت کردن",
+  "v": {
+   "base": "appoggiare",
+   "aux": "avere",
+   "pp": "appoggiato",
+   "ger": "appoggiando"
+  },
+  "de_v": [
+   [
+    "abstellen",
+    "er stellt ab",
+    "er stellte ab",
+    "er hat abgestellt",
+    "to put down"
+   ],
+   [
+    "unterstützen",
+    "er unterstützt",
+    "er unterstützte",
+    "er hat unterstützt",
+    "a person, an idea"
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "put down",
+    "past": "put down",
+    "perf": "have put down",
+    "ing": "putting down",
+    "inf": "put down"
+   },
+   "de": {
+    "pres": "ich stelle ab",
+    "past": "ich stellte ab",
+    "perf": "ich habe abgestellt",
+    "inf": "abstellen",
+    "sub": "dass ich abstelle",
+    "imp": "stell ab!"
+   },
+   "fa": {
+    "pres": "می‌گذارم",
+    "past": "گذاشتم",
+    "perf": "گذاشته‌ام",
+    "impf": "می‌گذاشتم",
+    "fut": "خواهم گذاشت",
+    "sub": "بگذارم",
+    "imp": "بگذار!"
+   }
+  },
+  "tip": {
+   "en": "Physically it means to rest something gently on or against a surface; figuratively, to back a person or idea.",
+   "de": "Konkret: etwas vorsichtig ab- oder anlehnen; übertragen: eine Person oder Idee unterstützen."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "[Appoggia] pure la borsa sulla sedia!",
+    "en": "Do put your bag on the chair!",
+    "de": "Stell die Tasche ruhig auf den Stuhl!",
+    "fa": "کیفت را بگذار روی صندلی، راحت باش!"
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "[Ho appoggiato] la bici al muro ed è caduta.",
+    "en": "I leaned the bike against the wall and it fell over.",
+    "de": "Ich habe das Rad an die Wand gelehnt und es ist umgefallen.",
+    "fa": "دوچرخه را به دیوار تکیه دادم و افتاد."
+   },
+   {
+    "lv": "A2",
+    "it": "La mia famiglia mi [ha] sempre [appoggiata].",
+    "en": "My family has always supported me.",
+    "de": "Meine Familie hat mich immer unterstützt.",
+    "fa": "خانواده‌ام همیشه از من حمایت کرده‌اند."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Se la maggioranza [appoggiasse] il progetto, potremmo iniziare subito.",
+    "en": "If the majority supported the project, we could start right away.",
+    "de": "Wenn die Mehrheit das Projekt unterstützen würde, könnten wir sofort anfangen.",
+    "fa": "اگر اکثریت از طرح حمایت می‌کرد، می‌توانستیم فوراً شروع کنیم."
+   }
+  ],
+  "fam": [
+   [
+    "l'appoggio",
+    "support",
+    "die Unterstützung",
+    "حمایت، پشتیبانی"
+   ],
+   [
+    "appoggiarsi",
+    "to lean",
+    "sich anlehnen",
+    "تکیه دادن"
+   ],
+   [
+    "sostenere",
+    "to support",
+    "unterstützen",
+    "حمایت کردن"
+   ]
+  ]
+ },
+ {
+  "id": "passare",
+  "lv": "A2",
+  "topic": "Everyday verbs",
+  "w": "passare",
+  "say": "pas·sà·re",
+  "pos": "verb",
+  "en": "to spend (time), to pass, to drop by",
+  "de": "verbringen, vorbeikommen, reichen",
+  "fa": "گذراندن، رد شدن، سر زدن",
+  "v": {
+   "base": "passare",
+   "aux": "avere",
+   "pp": "passato",
+   "ger": "passando"
+  },
+  "de_v": [
+   [
+    "verbringen",
+    "er verbringt",
+    "er verbrachte",
+    "er hat verbracht",
+    "time"
+   ],
+   [
+    "vorbeikommen",
+    "er kommt vorbei",
+    "er kam vorbei",
+    "er ist vorbeigekommen",
+    "to drop by"
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "spend",
+    "past": "spent",
+    "perf": "have spent",
+    "ing": "spending",
+    "inf": "spend"
+   },
+   "de": {
+    "pres": "ich verbringe",
+    "past": "ich verbrachte",
+    "perf": "ich habe verbracht",
+    "inf": "verbringen",
+    "sub": "dass ich verbringe",
+    "imp": "verbring!"
+   },
+   "fa": {
+    "pres": "می‌گذرانم",
+    "past": "گذراندم",
+    "perf": "گذرانده‌ام",
+    "impf": "می‌گذراندم",
+    "fut": "خواهم گذراند",
+    "sub": "بگذرانم",
+    "imp": "بگذران!"
+   }
+  },
+  "tip": {
+   "en": "With an object it takes avere: ho passato un'ora. Moving or going by takes essere: sono passata da te, è passato un anno.",
+   "de": "Mit Objekt steht avere: ho passato un'ora. Bei Bewegung oder Zeitablauf essere: sono passata da te, è passato un anno."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Mi [passi] il sale, per favore?",
+    "en": "Could you pass me the salt, please?",
+    "de": "Reichst du mir bitte das Salz?",
+    "fa": "لطفاً نمک را به من می‌دهی؟"
+   },
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Più tardi [passo] da te a prendere il libro.",
+    "en": "I'll drop by your place later to get the book.",
+    "de": "Später komme ich bei dir vorbei und hole das Buch.",
+    "fa": "بعداً سری به تو می‌زنم تا کتاب را بگیرم."
+   },
+   {
+    "lv": "A2",
+    "it": "[Abbiamo passato] una bellissima serata con gli amici.",
+    "en": "We spent a wonderful evening with friends.",
+    "de": "Wir haben einen wunderschönen Abend mit Freunden verbracht.",
+    "fa": "شب خیلی خوبی را با دوستان گذراندیم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Non mi ero accorto che [fosse passato] così tanto tempo.",
+    "en": "I hadn't noticed that so much time had passed.",
+    "de": "Ich hatte nicht gemerkt, dass so viel Zeit vergangen war.",
+    "fa": "متوجه نشده بودم که این‌همه وقت گذشته است."
+   }
+  ],
+  "fam": [
+   [
+    "il passato",
+    "past",
+    "die Vergangenheit",
+    "گذشته"
+   ],
+   [
+    "il passaggio",
+    "lift, passage",
+    "die Mitfahrgelegenheit, der Durchgang",
+    "سواری (با ماشین کسی)، گذر"
+   ],
+   [
+    "passare l'aspirapolvere",
+    "to vacuum",
+    "staubsaugen",
+    "جارو برقی کشیدن"
+   ],
+   [
+    "il passante",
+    "passer-by",
+    "der Passant",
+    "رهگذر"
+   ]
+  ]
+ },
+ {
+  "id": "sbagliare",
+  "lv": "A2",
+  "topic": "Everyday verbs",
+  "w": "sbagliare",
+  "say": "sba·glià·re",
+  "pos": "verb",
+  "en": "to make a mistake, to get wrong",
+  "de": "einen Fehler machen, sich irren",
+  "fa": "اشتباه کردن",
+  "v": {
+   "base": "sbagliare",
+   "aux": "avere",
+   "pp": "sbagliato",
+   "ger": "sbagliando"
+  },
+  "de_v": [
+   [
+    "einen Fehler machen",
+    "er macht einen Fehler",
+    "er machte einen Fehler",
+    "er hat einen Fehler gemacht",
+    ""
+   ],
+   [
+    "sich irren",
+    "er irrt sich",
+    "er irrte sich",
+    "er hat sich geirrt",
+    "to be wrong"
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "make a mistake",
+    "past": "made a mistake",
+    "perf": "have made a mistake",
+    "ing": "making a mistake",
+    "inf": "make a mistake"
+   },
+   "de": {
+    "pres": "ich mache einen Fehler",
+    "past": "ich machte einen Fehler",
+    "perf": "ich habe einen Fehler gemacht",
+    "inf": "einen Fehler machen",
+    "sub": "dass ich einen Fehler mache",
+    "imp": ""
+   },
+   "fa": {
+    "pres": "اشتباه می‌کنم",
+    "past": "اشتباه کردم",
+    "perf": "اشتباه کرده‌ام",
+    "impf": "اشتباه می‌کردم",
+    "fut": "اشتباه خواهم کرد",
+    "sub": "اشتباه کنم",
+    "imp": ""
+   }
+  },
+  "tip": {
+   "en": "A handy pattern without a preposition: sbagliare strada, sbagliare numero, sbagliare porta = to get the wrong one.",
+   "de": "Praktisch ohne Präposition: sbagliare strada (sich verlaufen), sbagliare numero (sich verwählen), sbagliare porta."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Tutti [sbagliano], non è un problema.",
+    "en": "Everyone makes mistakes, it's not a problem.",
+    "de": "Jeder macht Fehler, das ist kein Problem.",
+    "fa": "همه اشتباه می‌کنند، مشکلی نیست."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "[Ho sbagliato] strada e sono arrivato tardi.",
+    "en": "I took the wrong road and arrived late.",
+    "de": "Ich habe mich verfahren und bin zu spät gekommen.",
+    "fa": "راه را اشتباه رفتم و دیر رسیدم."
+   },
+   {
+    "lv": "A2",
+    "it": "Scusi, [ho sbagliato] numero.",
+    "en": "Sorry, I've dialled the wrong number.",
+    "de": "Entschuldigung, ich habe mich verwählt.",
+    "fa": "ببخشید، شماره را اشتباه گرفتم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Se non [sbaglio], ci siamo già conosciuti l'anno scorso.",
+    "en": "If I'm not mistaken, we met last year.",
+    "de": "Wenn ich mich nicht irre, haben wir uns schon letztes Jahr kennengelernt.",
+    "fa": "اگر اشتباه نکنم، پارسال با هم آشنا شدیم."
+   }
+  ],
+  "fam": [
+   [
+    "lo sbaglio",
+    "mistake",
+    "der Fehler",
+    "اشتباه"
+   ],
+   [
+    "sbagliato",
+    "wrong",
+    "falsch",
+    "اشتباه، غلط"
+   ],
+   [
+    "sbagliarsi",
+    "to be mistaken",
+    "sich irren",
+    "در اشتباه بودن"
+   ]
+  ]
+ },
+ {
+  "id": "accorgersi",
+  "lv": "B1",
+  "topic": "Everyday verbs",
+  "w": "accorgersi",
+  "say": "ac·còr·ger·si",
+  "pos": "verb",
+  "en": "to notice, to realise",
+  "de": "merken, bemerken",
+  "fa": "متوجه شدن",
+  "v": {
+   "base": "accorgere",
+   "aux": "essere",
+   "pp": "accorto",
+   "ger": "accorgendo",
+   "refl": true
+  },
+  "de_v": [
+   [
+    "merken",
+    "er merkt",
+    "er merkte",
+    "er hat gemerkt",
+    ""
+   ],
+   [
+    "bemerken",
+    "er bemerkt",
+    "er bemerkte",
+    "er hat bemerkt",
+    ""
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "notice",
+    "past": "noticed",
+    "perf": "have noticed",
+    "ing": "noticing",
+    "inf": "notice"
+   },
+   "de": {
+    "pres": "ich merke",
+    "past": "ich merkte",
+    "perf": "ich habe gemerkt",
+    "inf": "merken",
+    "sub": "dass ich merke",
+    "imp": ""
+   },
+   "fa": {
+    "pres": "متوجه می‌شوم",
+    "past": "متوجه شدم",
+    "perf": "متوجه شده‌ام",
+    "impf": "متوجه می‌شدم",
+    "fut": "متوجه خواهم شد",
+    "sub": "متوجه شوم",
+    "imp": ""
+   }
+  },
+  "tip": {
+   "en": "Accorgersi di something, or accorgersi che. With ne: me ne sono accorta, I noticed it.",
+   "de": "Accorgersi di etwas oder accorgersi che. Mit ne: me ne sono accorta, ich habe es gemerkt."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Luigi non [si accorge] di niente.",
+    "en": "Luigi doesn't notice anything.",
+    "de": "Luigi merkt gar nichts.",
+    "fa": "لوئیجی متوجه هیچ‌چیز نمی‌شود."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "[Mi sono accorto] tardi di avere due calze diverse.",
+    "en": "I noticed too late that I was wearing odd socks.",
+    "de": "Ich habe zu spät gemerkt, dass ich zwei verschiedene Socken anhatte.",
+    "fa": "دیر متوجه شدم که جوراب‌هایم لنگه‌به‌لنگه است."
+   },
+   {
+    "lv": "A2",
+    "it": "La mamma [si accorgerà] subito che manca un biscotto.",
+    "en": "Mum will notice right away that a biscuit is missing.",
+    "de": "Mama wird sofort merken, dass ein Keks fehlt.",
+    "fa": "مامان فوراً متوجه خواهد شد که یک بیسکویت کم است."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "È uscita dalla stanza senza che nessuno [se ne accorgesse].",
+    "en": "She left the room without anyone noticing.",
+    "de": "Sie hat das Zimmer verlassen, ohne dass es jemand gemerkt hat.",
+    "fa": "بدون اینکه کسی متوجه شود، از اتاق بیرون رفت."
+   }
+  ],
+  "fam": [
+   [
+    "rendersi conto",
+    "to realise",
+    "sich bewusst werden",
+    "پی بردن"
+   ],
+   [
+    "notare",
+    "to notice",
+    "bemerken",
+    "متوجه شدن"
+   ],
+   [
+    "accorto",
+    "shrewd, careful",
+    "umsichtig, schlau",
+    "زیرک، محتاط"
+   ]
+  ]
+ },
+ {
+  "id": "rendersi-conto",
+  "lv": "B1",
+  "topic": "Everyday verbs",
+  "w": "rendersi conto",
+  "say": "rèn·der·si cón·to",
+  "pos": "verb",
+  "en": "to realise",
+  "de": "sich klar werden, sich bewusst sein",
+  "fa": "پی بردن، متوجه بودن",
+  "v": {
+   "base": "rendere",
+   "aux": "essere",
+   "pp": "reso",
+   "ger": "rendendo",
+   "refl": true,
+   "tail": "conto"
+  },
+  "de_v": [
+   [
+    "sich klar werden",
+    "er wird sich klar",
+    "er wurde sich klar",
+    "er ist sich klar geworden",
+    "über + accusative"
+   ],
+   [
+    "merken",
+    "er merkt",
+    "er merkte",
+    "er hat gemerkt",
+    "everyday German"
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "realise",
+    "past": "realised",
+    "perf": "have realised",
+    "ing": "realising",
+    "inf": "realise"
+   },
+   "de": {
+    "pres": "ich merke",
+    "past": "ich merkte",
+    "perf": "ich habe gemerkt",
+    "inf": "merken",
+    "sub": "dass ich merke",
+    "imp": ""
+   },
+   "fa": {
+    "pres": "پی می‌برم",
+    "past": "پی بردم",
+    "perf": "پی برده‌ام",
+    "impf": "پی می‌بردم",
+    "fut": "پی خواهم برد",
+    "sub": "پی ببرم",
+    "imp": ""
+   }
+  },
+  "tip": {
+   "en": "False friend: realizzare is mainly to carry out or make. For “I realised” say mi sono reso conto (man) or resa conto (woman).",
+   "de": "„Etwas begreifen“ heißt mi sono reso conto (Mann) oder resa conto (Frau). Realizzare bedeutet vor allem verwirklichen."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "[Ti rendi conto] che sono già le undici?",
+    "en": "Do you realise it's already eleven?",
+    "de": "Ist dir klar, dass es schon elf ist?",
+    "fa": "حواست هست که ساعت یازده شده؟"
+   },
+   {
+    "lv": "A2",
+    "it": "Solo a casa [mi sono resa conto] di aver dimenticato le chiavi.",
+    "en": "Only at home did I realise I had forgotten my keys.",
+    "de": "Erst zu Hause habe ich gemerkt, dass ich die Schlüssel vergessen hatte.",
+    "fa": "تازه در خانه فهمیدم کلیدها را جا گذاشته‌ام."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "I ragazzi non [si rendevano conto] del pericolo.",
+    "en": "The boys didn't realise the danger.",
+    "de": "Die Jungen waren sich der Gefahr nicht bewusst.",
+    "fa": "پسرها متوجه خطر نبودند."
+   },
+   {
+    "lv": "B1",
+    "it": "Se [vi rendeste conto] di quanto costa, non lo sprechereste.",
+    "en": "If you realised how much it costs, you wouldn't waste it.",
+    "de": "Wenn euch klar wäre, wie viel das kostet, würdet ihr es nicht verschwenden.",
+    "fa": "اگر می‌دانستید چقدر گران است، هدرش نمی‌دادید."
+   }
+  ],
+  "fam": [
+   [
+    "accorgersi",
+    "to notice",
+    "merken",
+    "متوجه شدن"
+   ],
+   [
+    "rendere",
+    "to make, to give back",
+    "machen, zurückgeben",
+    "کردن، پس دادن"
+   ],
+   [
+    "tenere conto di",
+    "to take into account",
+    "berücksichtigen",
+    "در نظر گرفتن"
+   ]
+  ]
+ },
+ {
+  "id": "evitare",
+  "lv": "B1",
+  "topic": "Everyday verbs",
+  "w": "evitare",
+  "say": "e·vi·tà·re",
+  "pos": "verb",
+  "en": "to avoid",
+  "de": "vermeiden",
+  "fa": "اجتناب کردن، دوری کردن",
+  "v": {
+   "base": "evitare",
+   "aux": "avere",
+   "pp": "evitato",
+   "ger": "evitando"
+  },
+  "de_v": [
+   [
+    "vermeiden",
+    "er vermeidet",
+    "er vermied",
+    "er hat vermieden",
+    "things"
+   ],
+   [
+    "meiden",
+    "er meidet",
+    "er mied",
+    "er hat gemieden",
+    "people, places"
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "avoid",
+    "past": "avoided",
+    "perf": "have avoided",
+    "ing": "avoiding",
+    "inf": "avoid"
+   },
+   "de": {
+    "pres": "ich vermeide",
+    "past": "ich vermied",
+    "perf": "ich habe vermieden",
+    "inf": "vermeiden",
+    "sub": "dass ich vermeide",
+    "imp": "vermeide!"
+   },
+   "fa": {
+    "pres": "اجتناب می‌کنم",
+    "past": "اجتناب کردم",
+    "perf": "اجتناب کرده‌ام",
+    "impf": "اجتناب می‌کردم",
+    "fut": "اجتناب خواهم کرد",
+    "sub": "اجتناب کنم",
+    "imp": "اجتناب کن!"
+   }
+  },
+  "tip": {
+   "en": "Before a verb use di: evita di mangiare tardi. Stress in the present: èvito, èviti.",
+   "de": "Vor einem Verb steht di: evita di mangiare tardi. Betonung im Präsens: èvito, èviti."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "La sera [evito] il caffè.",
+    "en": "I avoid coffee in the evening.",
+    "de": "Abends vermeide ich Kaffee.",
+    "fa": "شب‌ها قهوه نمی‌خورم."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Siamo partiti alle cinque per [evitare] il traffico.",
+    "en": "We left at five to avoid the traffic.",
+    "de": "Wir sind um fünf losgefahren, um dem Verkehr zu entgehen.",
+    "fa": "ساعت پنج راه افتادیم تا به ترافیک نخوریم."
+   },
+   {
+    "lv": "A2",
+    "it": "Dopo quella lite Giada mi [evitava].",
+    "en": "After that argument Giada used to avoid me.",
+    "de": "Nach diesem Streit ist mir Giada aus dem Weg gegangen.",
+    "fa": "بعد از آن دعوا، جادا از من دوری می‌کرد."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Avremmo potuto [evitare] questo problema se ci avessero avvisati.",
+    "en": "We could have avoided this problem if they had told us.",
+    "de": "Wir hätten dieses Problem vermeiden können, wenn man uns informiert hätte.",
+    "fa": "اگر به ما خبر داده بودند، می‌توانستیم از این مشکل جلوگیری کنیم."
+   }
+  ],
+  "fam": [
+   [
+    "inevitabile",
+    "inevitable",
+    "unvermeidlich",
+    "اجتناب‌ناپذیر"
+   ],
+   [
+    "evitabile",
+    "avoidable",
+    "vermeidbar",
+    "قابل‌اجتناب"
+   ],
+   [
+    "evitare di",
+    "to avoid doing",
+    "vermeiden zu",
+    "از انجام کاری پرهیز کردن"
+   ]
+  ]
+ },
+ {
+  "id": "tentare",
+  "lv": "B1",
+  "topic": "Everyday verbs",
+  "w": "tentare",
+  "say": "ten·tà·re",
+  "pos": "verb",
+  "en": "to try, to attempt, to tempt",
+  "de": "versuchen",
+  "fa": "تلاش کردن، وسوسه کردن",
+  "v": {
+   "base": "tentare",
+   "aux": "avere",
+   "pp": "tentato",
+   "ger": "tentando"
+  },
+  "de_v": [
+   [
+    "versuchen",
+    "er versucht",
+    "er versuchte",
+    "er hat versucht",
+    ""
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "attempt",
+    "past": "attempted",
+    "perf": "have attempted",
+    "ing": "attempting",
+    "inf": "attempt"
+   },
+   "de": {
+    "pres": "ich versuche",
+    "past": "ich versuchte",
+    "perf": "ich habe versucht",
+    "inf": "versuchen",
+    "sub": "dass ich versuche",
+    "imp": "versuch!"
+   },
+   "fa": {
+    "pres": "تلاش می‌کنم",
+    "past": "تلاش کردم",
+    "perf": "تلاش کرده‌ام",
+    "impf": "تلاش می‌کردم",
+    "fut": "تلاش خواهم کرد",
+    "sub": "تلاش کنم",
+    "imp": "تلاش کن!"
+   }
+  },
+  "tip": {
+   "en": "Stronger and more formal than provare a or cercare di. It is followed by di: tentare di fuggire.",
+   "de": "Stärker und förmlicher als provare a oder cercare di. Danach steht di: tentare di fuggire."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Questa torta mi [tenta] molto!",
+    "en": "This cake is very tempting!",
+    "de": "Dieser Kuchen ist sehr verlockend!",
+    "fa": "این کیک خیلی وسوسه‌ام می‌کند!"
+   },
+   {
+    "lv": "A2",
+    "it": "Gli scalatori [hanno tentato] di raggiungere la cima.",
+    "en": "The climbers attempted to reach the summit.",
+    "de": "Die Bergsteiger haben versucht, den Gipfel zu erreichen.",
+    "fa": "کوهنوردان تلاش کردند به قله برسند."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Il ladro [ha tentato] la fuga dalla finestra.",
+    "en": "The thief attempted to escape through the window.",
+    "de": "Der Dieb hat versucht, durchs Fenster zu fliehen.",
+    "fa": "دزد تلاش کرد از پنجره فرار کند."
+   },
+   {
+    "lv": "B1",
+    "it": "Sebbene [avesse tentato] più volte, non era riuscita a contattarlo.",
+    "en": "Although she had tried several times, she hadn't managed to contact him.",
+    "de": "Obwohl sie es mehrmals versucht hatte, hatte sie ihn nicht erreichen können.",
+    "fa": "با اینکه چند بار تلاش کرده بود، نتوانسته بود با او تماس بگیرد."
+   }
+  ],
+  "fam": [
+   [
+    "il tentativo",
+    "attempt",
+    "der Versuch",
+    "تلاش"
+   ],
+   [
+    "la tentazione",
+    "temptation",
+    "die Versuchung",
+    "وسوسه"
+   ],
+   [
+    "tentare la fortuna",
+    "to try one's luck",
+    "sein Glück versuchen",
+    "بخت خود را آزمودن"
+   ]
+  ]
+ },
+ {
+  "id": "tentativo",
+  "lv": "B1",
+  "topic": "Everyday verbs",
+  "w": "il tentativo",
+  "say": "ten·ta·tì·vo",
+  "pos": "noun",
+  "en": "attempt, try",
+  "de": "der Versuch",
+  "fa": "تلاش، کوشش",
+  "it": [
+   [
+    "m",
+    "il tentativo",
+    "i tentativi",
+    "un tentativo"
+   ]
+  ],
+  "de_f": [
+   [
+    "m",
+    "der Versuch",
+    "die Versuche",
+    "ein Versuch"
+   ]
+  ],
+  "tip": {
+   "en": "Al primo tentativo means at the first try. A scientific experiment is un esperimento.",
+   "de": "Al primo tentativo heißt „beim ersten Versuch“. Ein wissenschaftlicher Versuch ist un esperimento."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "È il mio primo [tentativo].",
+    "en": "It's my first attempt.",
+    "de": "Das ist mein erster Versuch.",
+    "fa": "این اولین تلاش من است."
+   },
+   {
+    "lv": "A2",
+    "it": "Ho passato l'esame di guida al secondo [tentativo].",
+    "en": "I passed my driving test on the second attempt.",
+    "de": "Ich habe die Fahrprüfung beim zweiten Versuch bestanden.",
+    "fa": "امتحان رانندگی را بار دوم قبول شدم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Dopo vari [tentativi], abbiamo capito quale fosse la soluzione migliore.",
+    "en": "After several attempts, we understood which solution was best.",
+    "de": "Nach mehreren Versuchen haben wir verstanden, welche Lösung die beste war.",
+    "fa": "بعد از چند بار تلاش، فهمیدیم بهترین راه‌حل کدام است."
+   }
+  ],
+  "fam": [
+   [
+    "tentare",
+    "to attempt",
+    "versuchen",
+    "تلاش کردن"
+   ],
+   [
+    "fare un tentativo",
+    "to have a try",
+    "einen Versuch machen",
+    "یک بار امتحان کردن"
+   ],
+   [
+    "la prova",
+    "test, trial",
+    "der Test, die Probe",
+    "آزمایش"
+   ]
+  ]
+ },
+ {
+  "id": "affrontare",
+  "lv": "B1",
+  "topic": "Everyday verbs",
+  "w": "affrontare",
+  "say": "af·fron·tà·re",
+  "pos": "verb",
+  "en": "to face, to deal with",
+  "de": "sich stellen, angehen",
+  "fa": "روبه‌رو شدن با، رسیدگی کردن به",
+  "v": {
+   "base": "affrontare",
+   "aux": "avere",
+   "pp": "affrontato",
+   "ger": "affrontando"
+  },
+  "de_v": [
+   [
+    "sich stellen",
+    "er stellt sich",
+    "er stellte sich",
+    "er hat sich gestellt",
+    "+ dative"
+   ],
+   [
+    "angehen",
+    "er geht an",
+    "er ging an",
+    "er ist angegangen",
+    "a problem, also: hat angegangen"
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "face",
+    "past": "faced",
+    "perf": "have faced",
+    "ing": "facing",
+    "inf": "face"
+   },
+   "de": {
+    "pres": "ich stelle mich",
+    "past": "ich stellte mich",
+    "perf": "ich habe mich gestellt",
+    "inf": "mich stellen",
+    "sub": "dass ich mich stelle",
+    "imp": "stell dich!"
+   },
+   "fa": {
+    "pres": "روبه‌رو می‌شوم",
+    "past": "روبه‌رو شدم",
+    "perf": "روبه‌رو شده‌ام",
+    "impf": "روبه‌رو می‌شدم",
+    "fut": "روبه‌رو خواهم شد",
+    "sub": "روبه‌رو شوم",
+    "imp": "روبه‌رو شو!"
+   }
+  },
+  "tip": {
+   "en": "From fronte, forehead: to go at something head on. It takes a direct object: affronto il problema.",
+   "de": "Von fronte, Stirn: einer Sache die Stirn bieten. Mit direktem Objekt: affronto il problema."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Oggi [affrontiamo] un argomento difficile.",
+    "en": "Today we're tackling a difficult topic.",
+    "de": "Heute gehen wir ein schwieriges Thema an.",
+    "fa": "امروز به موضوع سختی می‌پردازیم."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "[Ha affrontato] la malattia con molto coraggio.",
+    "en": "She faced her illness with great courage.",
+    "de": "Sie ist mit ihrer Krankheit sehr mutig umgegangen.",
+    "fa": "با شجاعت زیاد با بیماری روبه‌رو شد."
+   },
+   {
+    "lv": "A2",
+    "it": "Domani la nostra squadra [affronterà] i campioni in carica.",
+    "en": "Tomorrow our team will face the reigning champions.",
+    "de": "Morgen trifft unsere Mannschaft auf den amtierenden Meister.",
+    "fa": "فردا تیم ما با مدافع عنوان قهرمانی روبه‌رو خواهد شد."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Prima o poi dovrai [affrontare] le tue paure, se vuoi crescere.",
+    "en": "Sooner or later you'll have to face your fears if you want to grow.",
+    "de": "Früher oder später musst du dich deinen Ängsten stellen, wenn du wachsen willst.",
+    "fa": "اگر می‌خواهی رشد کنی، دیر یا زود باید با ترس‌هایت روبه‌رو شوی."
+   }
+  ],
+  "fam": [
+   [
+    "di fronte a",
+    "opposite, facing",
+    "gegenüber, vor",
+    "روبه‌روی"
+   ],
+   [
+    "la fronte",
+    "forehead",
+    "die Stirn",
+    "پیشانی"
+   ],
+   [
+    "affrontare un problema",
+    "to tackle a problem",
+    "ein Problem angehen",
+    "به مشکلی رسیدگی کردن"
+   ]
+  ]
+ },
+ {
+  "id": "risolvere",
+  "lv": "B1",
+  "topic": "Everyday verbs",
+  "w": "risolvere",
+  "say": "ri·sòl·ve·re",
+  "pos": "verb",
+  "en": "to solve",
+  "de": "lösen",
+  "fa": "حل کردن",
+  "v": {
+   "base": "risolvere",
+   "aux": "avere",
+   "pp": "risolto",
+   "ger": "risolvendo"
+  },
+  "de_v": [
+   [
+    "lösen",
+    "er löst",
+    "er löste",
+    "er hat gelöst",
+    ""
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "solve",
+    "past": "solved",
+    "perf": "have solved",
+    "ing": "solving",
+    "inf": "solve"
+   },
+   "de": {
+    "pres": "ich löse",
+    "past": "ich löste",
+    "perf": "ich habe gelöst",
+    "inf": "lösen",
+    "sub": "dass ich löse",
+    "imp": "lös!"
+   },
+   "fa": {
+    "pres": "حل می‌کنم",
+    "past": "حل کردم",
+    "perf": "حل کرده‌ام",
+    "impf": "حل می‌کردم",
+    "fut": "حل خواهم کرد",
+    "sub": "حل کنم",
+    "imp": "حل کن!"
+   }
+  },
+  "tip": {
+   "en": "Participle risolto, noun la soluzione (without ri-). It works for problems, puzzles and doubts.",
+   "de": "Partizip risolto, Nomen la soluzione (ohne ri-). Es passt zu Problemen, Rätseln und Zweifeln."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Mio nonno [risolve] un cruciverba al giorno.",
+    "en": "My grandfather solves a crossword a day.",
+    "de": "Mein Großvater löst jeden Tag ein Kreuzworträtsel.",
+    "fa": "پدربزرگم هر روز یک جدول حل می‌کند."
+   },
+   {
+    "lv": "A2",
+    "it": "Il tecnico [ha risolto] il problema in un attimo.",
+    "en": "The technician solved the problem in no time.",
+    "de": "Der Techniker hat das Problem im Handumdrehen gelöst.",
+    "fa": "تعمیرکار مشکل را در یک چشم‌به‌هم‌زدن حل کرد."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Non preoccuparti, [risolveremo] tutto insieme.",
+    "en": "Don't worry, we'll sort everything out together.",
+    "de": "Mach dir keine Sorgen, wir werden alles gemeinsam lösen.",
+    "fa": "نگران نباش، همه‌چیز را با هم حل خواهیم کرد."
+   },
+   {
+    "lv": "B1",
+    "it": "Spero che la questione [sia risolta] prima delle vacanze.",
+    "en": "I hope the matter is settled before the holidays.",
+    "de": "Ich hoffe, dass die Sache vor den Ferien geklärt ist.",
+    "fa": "امیدوارم مسئله تا قبل از تعطیلات حل شود."
+   }
+  ],
+  "fam": [
+   [
+    "la soluzione",
+    "solution",
+    "die Lösung",
+    "راه‌حل"
+   ],
+   [
+    "risolto",
+    "solved",
+    "gelöst",
+    "حل‌شده"
+   ],
+   [
+    "irrisolto",
+    "unsolved",
+    "ungelöst",
+    "حل‌نشده"
+   ]
+  ]
+ },
+ {
+  "id": "ottenere",
+  "lv": "B1",
+  "topic": "Everyday verbs",
+  "w": "ottenere",
+  "say": "ot·te·né·re",
+  "pos": "verb",
+  "en": "to obtain, to get",
+  "de": "erhalten, erreichen",
+  "fa": "به دست آوردن، گرفتن",
+  "v": {
+   "base": "ottenere",
+   "aux": "avere",
+   "pp": "ottenuto",
+   "ger": "ottenendo"
+  },
+  "de_v": [
+   [
+    "erhalten",
+    "er erhält",
+    "er erhielt",
+    "er hat erhalten",
+    ""
+   ],
+   [
+    "erreichen",
+    "er erreicht",
+    "er erreichte",
+    "er hat erreicht",
+    "a result"
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "obtain",
+    "past": "obtained",
+    "perf": "have obtained",
+    "ing": "obtaining",
+    "inf": "obtain"
+   },
+   "de": {
+    "pres": "ich erhalte",
+    "past": "ich erhielt",
+    "perf": "ich habe erhalten",
+    "inf": "erhalten",
+    "sub": "dass ich erhalte",
+    "imp": ""
+   },
+   "fa": {
+    "pres": "به دست می‌آورم",
+    "past": "به دست آوردم",
+    "perf": "به دست آورده‌ام",
+    "impf": "به دست می‌آوردم",
+    "fut": "به دست خواهم آورد",
+    "sub": "به دست بیاورم",
+    "imp": "به دست بیاور!"
+   }
+  },
+  "tip": {
+   "en": "Conjugated like tenere: ottengo, ottieni, ottiene. It suggests some effort; receiving a gift is ricevere.",
+   "de": "Konjugiert wie tenere: ottengo, ottieni, ottiene. Es klingt nach Mühe; ein Geschenk bekommen heißt ricevere."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Con lo studio [ottieni] buoni risultati.",
+    "en": "By studying you get good results.",
+    "de": "Mit Lernen erzielst du gute Ergebnisse.",
+    "fa": "با درس خواندن نتیجه‌های خوبی می‌گیری."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Dopo mesi di attesa [ho ottenuto] il visto.",
+    "en": "After months of waiting I got the visa.",
+    "de": "Nach monatelangem Warten habe ich das Visum erhalten.",
+    "fa": "بعد از ماه‌ها انتظار ویزا گرفتم."
+   },
+   {
+    "lv": "A2",
+    "it": "Mescolando giallo e blu, si [ottiene] il verde.",
+    "en": "By mixing yellow and blue, you get green.",
+    "de": "Wenn man Gelb und Blau mischt, erhält man Grün.",
+    "fa": "از ترکیب زرد و آبی، سبز به دست می‌آید."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Dubito che [otterremmo] uno sconto migliore altrove.",
+    "en": "I doubt we'd get a better discount elsewhere.",
+    "de": "Ich bezweifle, dass wir anderswo einen besseren Rabatt bekommen würden.",
+    "fa": "بعید می‌دانم جای دیگری تخفیف بهتری بگیریم."
+   }
+  ],
+  "fam": [
+   [
+    "tenere",
+    "to hold, to keep",
+    "halten, behalten",
+    "نگه داشتن"
+   ],
+   [
+    "ottenere un risultato",
+    "to achieve a result",
+    "ein Ergebnis erzielen",
+    "به نتیجه رسیدن"
+   ],
+   [
+    "raggiungere",
+    "to reach",
+    "erreichen",
+    "رسیدن به"
+   ]
+  ]
+ },
+ {
+  "id": "realizzare",
+  "lv": "B1",
+  "topic": "Everyday verbs",
+  "w": "realizzare",
+  "say": "re·a·liz·zà·re",
+  "pos": "verb",
+  "en": "to carry out, to achieve, to make",
+  "de": "verwirklichen, umsetzen",
+  "fa": "تحقق بخشیدن، عملی کردن",
+  "v": {
+   "base": "realizzare",
+   "aux": "avere",
+   "pp": "realizzato",
+   "ger": "realizzando"
+  },
+  "de_v": [
+   [
+    "verwirklichen",
+    "er verwirklicht",
+    "er verwirklichte",
+    "er hat verwirklicht",
+    "a dream"
+   ],
+   [
+    "umsetzen",
+    "er setzt um",
+    "er setzte um",
+    "er hat umgesetzt",
+    "a project"
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "achieve",
+    "past": "achieved",
+    "perf": "have achieved",
+    "ing": "achieving",
+    "inf": "achieve"
+   },
+   "de": {
+    "pres": "ich verwirkliche",
+    "past": "ich verwirklichte",
+    "perf": "ich habe verwirklicht",
+    "inf": "verwirklichen",
+    "sub": "dass ich verwirkliche",
+    "imp": "verwirkliche!"
+   },
+   "fa": {
+    "pres": "تحقق می‌بخشم",
+    "past": "تحقق بخشیدم",
+    "perf": "تحقق بخشیده‌ام",
+    "impf": "تحقق می‌بخشیدم",
+    "fut": "تحقق خواهم بخشید",
+    "sub": "تحقق ببخشم",
+    "imp": "تحقق ببخش!"
+   }
+  },
+  "tip": {
+   "en": "Mainly to make real. The sense “to realise, understand” exists too, copied from English, but rendersi conto is better style.",
+   "de": "Vor allem „wirklich machen“. Die Bedeutung „begreifen“ gibt es unter englischem Einfluss auch, besser ist rendersi conto."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Mia cugina [realizza] gioielli in argento.",
+    "en": "My cousin makes silver jewellery.",
+    "de": "Meine Cousine fertigt Silberschmuck an.",
+    "fa": "دخترخاله‌ام جواهرات نقره می‌سازد."
+   },
+   {
+    "lv": "A2",
+    "it": "Con questo viaggio [ho realizzato] un sogno.",
+    "en": "With this trip I made a dream come true.",
+    "de": "Mit dieser Reise habe ich mir einen Traum erfüllt.",
+    "fa": "با این سفر به یکی از رؤیاهایم رسیدم."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Gli studenti [hanno realizzato] un video sulla loro città.",
+    "en": "The students made a video about their town.",
+    "de": "Die Schüler haben ein Video über ihre Stadt gedreht.",
+    "fa": "دانش‌آموزان ویدئویی دربارهٔ شهرشان ساختند."
+   },
+   {
+    "lv": "B1",
+    "it": "Se avessimo i fondi, il progetto si [realizzerebbe] in un anno.",
+    "en": "If we had the funds, the project would be completed within a year.",
+    "de": "Wenn wir die Mittel hätten, würde das Projekt in einem Jahr umgesetzt.",
+    "fa": "اگر بودجه داشتیم، طرح در یک سال عملی می‌شد."
+   }
+  ],
+  "fam": [
+   [
+    "reale",
+    "real",
+    "wirklich, real",
+    "واقعی"
+   ],
+   [
+    "la realtà",
+    "reality",
+    "die Wirklichkeit",
+    "واقعیت"
+   ],
+   [
+    "la realizzazione",
+    "fulfilment, making",
+    "die Verwirklichung",
+    "تحقق، ساخت"
+   ]
+  ]
+ },
+ {
+  "id": "creare",
+  "lv": "B1",
+  "topic": "Everyday verbs",
+  "w": "creare",
+  "say": "cre·à·re",
+  "pos": "verb",
+  "en": "to create",
+  "de": "schaffen, erschaffen",
+  "fa": "خلق کردن، ایجاد کردن",
+  "v": {
+   "base": "creare",
+   "aux": "avere",
+   "pp": "creato",
+   "ger": "creando"
+  },
+  "de_v": [
+   [
+    "schaffen",
+    "er schafft",
+    "er schuf",
+    "er hat geschaffen",
+    ""
+   ],
+   [
+    "erschaffen",
+    "er erschafft",
+    "er erschuf",
+    "er hat erschaffen",
+    "literary"
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "create",
+    "past": "created",
+    "perf": "have created",
+    "ing": "creating",
+    "inf": "create"
+   },
+   "de": {
+    "pres": "ich schaffe",
+    "past": "ich schuf",
+    "perf": "ich habe geschaffen",
+    "inf": "schaffen",
+    "sub": "dass ich schaffe",
+    "imp": "schaff!"
+   },
+   "fa": {
+    "pres": "خلق می‌کنم",
+    "past": "خلق کردم",
+    "perf": "خلق کرده‌ام",
+    "impf": "خلق می‌کردم",
+    "fut": "خلق خواهم کرد",
+    "sub": "خلق کنم",
+    "imp": "خلق کن!"
+   }
+  },
+  "tip": {
+   "en": "Regular, but keep both vowels: creo, crei, crea, creato. Creo looks like credo (I believe), so mind the d.",
+   "de": "Regelmäßig: creo, crei, crea, creato. Nicht mit credo (ich glaube) verwechseln: Das d macht den Unterschied."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Questa stilista [crea] vestiti molto originali.",
+    "en": "This designer creates very original clothes.",
+    "de": "Diese Designerin entwirft sehr originelle Kleider.",
+    "fa": "این طراح لباس‌های بسیار خلاقانه‌ای خلق می‌کند."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "La nuova fabbrica [ha creato] duecento posti di lavoro.",
+    "en": "The new factory has created two hundred jobs.",
+    "de": "Die neue Fabrik hat zweihundert Arbeitsplätze geschaffen.",
+    "fa": "کارخانهٔ جدید دویست شغل ایجاد کرده است."
+   },
+   {
+    "lv": "A2",
+    "it": "Le candele [creavano] un'atmosfera magica.",
+    "en": "The candles created a magical atmosphere.",
+    "de": "Die Kerzen schufen eine zauberhafte Atmosphäre.",
+    "fa": "شمع‌ها فضایی جادویی ایجاد می‌کردند."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Non vorrei [creare] problemi, ma il conto è sbagliato.",
+    "en": "I wouldn't want to cause problems, but the bill is wrong.",
+    "de": "Ich möchte keine Umstände machen, aber die Rechnung stimmt nicht.",
+    "fa": "نمی‌خواهم مشکلی ایجاد کنم، ولی صورت‌حساب اشتباه است."
+   }
+  ],
+  "fam": [
+   [
+    "la creazione",
+    "creation",
+    "die Schöpfung, die Schaffung",
+    "خلق، آفرینش"
+   ],
+   [
+    "creativo",
+    "creative",
+    "kreativ",
+    "خلاق"
+   ],
+   [
+    "il creatore",
+    "creator",
+    "der Schöpfer",
+    "خالق، سازنده"
+   ]
+  ]
+ },
+ {
+  "id": "produrre",
+  "lv": "B1",
+  "topic": "Everyday verbs",
+  "w": "produrre",
+  "say": "pro·dùr·re",
+  "pos": "verb",
+  "en": "to produce",
+  "de": "produzieren, herstellen",
+  "fa": "تولید کردن",
+  "v": {
+   "base": "produrre",
+   "aux": "avere",
+   "pp": "prodotto",
+   "ger": "producendo"
+  },
+  "de_v": [
+   [
+    "produzieren",
+    "er produziert",
+    "er produzierte",
+    "er hat produziert",
+    ""
+   ],
+   [
+    "herstellen",
+    "er stellt her",
+    "er stellte her",
+    "er hat hergestellt",
+    ""
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "produce",
+    "past": "produced",
+    "perf": "have produced",
+    "ing": "producing",
+    "inf": "produce"
+   },
+   "de": {
+    "pres": "ich produziere",
+    "past": "ich produzierte",
+    "perf": "ich habe produziert",
+    "inf": "produzieren",
+    "sub": "dass ich produziere",
+    "imp": "produziere!"
+   },
+   "fa": {
+    "pres": "تولید می‌کنم",
+    "past": "تولید کردم",
+    "perf": "تولید کرده‌ام",
+    "impf": "تولید می‌کردم",
+    "fut": "تولید خواهم کرد",
+    "sub": "تولید کنم",
+    "imp": "تولید کن!"
+   }
+  },
+  "tip": {
+   "en": "From old producere: produco, produci, produce; past ho prodotto. Tradurre, condurre and ridurre work the same way.",
+   "de": "Vom alten producere: produco, produci, produce; Perfekt ho prodotto. Genauso gehen tradurre, condurre und ridurre."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "I miei zii [producono] olio d'oliva.",
+    "en": "My aunt and uncle produce olive oil.",
+    "de": "Mein Onkel und meine Tante stellen Olivenöl her.",
+    "fa": "عمو و زن‌عمویم روغن زیتون تولید می‌کنند."
+   },
+   {
+    "lv": "A2",
+    "it": "L'anno scorso la fabbrica [ha prodotto] un milione di scarpe.",
+    "en": "Last year the factory produced a million shoes.",
+    "de": "Letztes Jahr hat die Fabrik eine Million Schuhe produziert.",
+    "fa": "پارسال کارخانه یک میلیون کفش تولید کرد."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Una volta ogni famiglia [produceva] il proprio pane.",
+    "en": "In the past every family made its own bread.",
+    "de": "Früher hat jede Familie ihr eigenes Brot hergestellt.",
+    "fa": "قدیم هر خانواده نان خودش را می‌پخت."
+   },
+   {
+    "lv": "B1",
+    "it": "Se [producessimo] meno plastica, il mare sarebbe più pulito.",
+    "en": "If we produced less plastic, the sea would be cleaner.",
+    "de": "Wenn wir weniger Plastik produzieren würden, wäre das Meer sauberer.",
+    "fa": "اگر پلاستیک کمتری تولید می‌کردیم، دریا تمیزتر بود."
+   }
+  ],
+  "fam": [
+   [
+    "il prodotto",
+    "product",
+    "das Produkt",
+    "محصول"
+   ],
+   [
+    "la produzione",
+    "production",
+    "die Produktion",
+    "تولید"
+   ],
+   [
+    "il produttore",
+    "producer",
+    "der Hersteller",
+    "تولیدکننده"
+   ]
+  ]
+ },
+ {
+  "id": "distruggere",
+  "lv": "B1",
+  "topic": "Everyday verbs",
+  "w": "distruggere",
+  "say": "di·strùg·ge·re",
+  "pos": "verb",
+  "en": "to destroy",
+  "de": "zerstören",
+  "fa": "نابود کردن، خراب کردن",
+  "v": {
+   "base": "distruggere",
+   "aux": "avere",
+   "pp": "distrutto",
+   "ger": "distruggendo"
+  },
+  "de_v": [
+   [
+    "zerstören",
+    "er zerstört",
+    "er zerstörte",
+    "er hat zerstört",
+    ""
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "destroy",
+    "past": "destroyed",
+    "perf": "have destroyed",
+    "ing": "destroying",
+    "inf": "destroy"
+   },
+   "de": {
+    "pres": "ich zerstöre",
+    "past": "ich zerstörte",
+    "perf": "ich habe zerstört",
+    "inf": "zerstören",
+    "sub": "dass ich zerstöre",
+    "imp": "zerstöre!"
+   },
+   "fa": {
+    "pres": "نابود می‌کنم",
+    "past": "نابود کردم",
+    "perf": "نابود کرده‌ام",
+    "impf": "نابود می‌کردم",
+    "fut": "نابود خواهم کرد",
+    "sub": "نابود کنم",
+    "imp": "نابود کن!"
+   }
+  },
+  "tip": {
+   "en": "In everyday speech sono distrutto or sono distrutta means “I'm exhausted”.",
+   "de": "Im Alltag heißt sono distrutto oder sono distrutta „ich bin fix und fertig“."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Le onde [distruggono] il castello di sabbia.",
+    "en": "The waves destroy the sandcastle.",
+    "de": "Die Wellen zerstören die Sandburg.",
+    "fa": "موج‌ها قلعهٔ شنی را خراب می‌کنند."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Il terremoto [ha distrutto] una parte del paese.",
+    "en": "The earthquake destroyed part of the village.",
+    "de": "Das Erdbeben hat einen Teil des Dorfes zerstört.",
+    "fa": "زلزله بخشی از روستا را ویران کرد."
+   },
+   {
+    "lv": "A2",
+    "it": "Il cane [distruggeva] tutte le scarpe che trovava.",
+    "en": "The dog used to destroy every shoe it found.",
+    "de": "Der Hund hat alle Schuhe zerstört, die er gefunden hat.",
+    "fa": "سگ هر کفشی را که پیدا می‌کرد، نابود می‌کرد."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Se continuiamo così, [distruggeremo] boschi che esistono da secoli.",
+    "en": "If we go on like this, we'll destroy forests that have existed for centuries.",
+    "de": "Wenn wir so weitermachen, zerstören wir Wälder, die es seit Jahrhunderten gibt.",
+    "fa": "اگر همین‌طور ادامه بدهیم، جنگل‌هایی را که قرن‌هاست وجود دارند نابود می‌کنیم."
+   }
+  ],
+  "fam": [
+   [
+    "la distruzione",
+    "destruction",
+    "die Zerstörung",
+    "ویرانی"
+   ],
+   [
+    "distrutto",
+    "destroyed, exhausted",
+    "zerstört, völlig erschöpft",
+    "ویران، از پا درآمده"
+   ],
+   [
+    "costruire",
+    "to build",
+    "bauen",
+    "ساختن"
+   ]
+  ]
+ },
+ {
+  "id": "aumentare",
+  "lv": "B1",
+  "topic": "Everyday verbs",
+  "w": "aumentare",
+  "say": "au·men·tà·re",
+  "pos": "verb",
+  "en": "to increase, to rise",
+  "de": "erhöhen, steigen",
+  "fa": "افزایش دادن، زیاد شدن",
+  "v": {
+   "base": "aumentare",
+   "aux": "avere",
+   "pp": "aumentato",
+   "ger": "aumentando"
+  },
+  "de_v": [
+   [
+    "erhöhen",
+    "er erhöht",
+    "er erhöhte",
+    "er hat erhöht",
+    "with an object"
+   ],
+   [
+    "steigen",
+    "er steigt",
+    "er stieg",
+    "er ist gestiegen",
+    "prices, numbers"
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "increase",
+    "past": "increased",
+    "perf": "have increased",
+    "ing": "increasing",
+    "inf": "increase"
+   },
+   "de": {
+    "pres": "ich erhöhe",
+    "past": "ich erhöhte",
+    "perf": "ich habe erhöht",
+    "inf": "erhöhen",
+    "sub": "dass ich erhöhe",
+    "imp": "erhöhe!"
+   },
+   "fa": {
+    "pres": "افزایش می‌دهم",
+    "past": "افزایش دادم",
+    "perf": "افزایش داده‌ام",
+    "impf": "افزایش می‌دادم",
+    "fut": "افزایش خواهم داد",
+    "sub": "افزایش بدهم",
+    "imp": "افزایش بده!"
+   }
+  },
+  "tip": {
+   "en": "With an object it takes avere: ho aumentato il volume. Without one, essere: i prezzi sono aumentati.",
+   "de": "Mit Objekt steht avere: ho aumentato il volume. Ohne Objekt essere: i prezzi sono aumentati."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "I prezzi [aumentano] ogni anno.",
+    "en": "Prices go up every year.",
+    "de": "Die Preise steigen jedes Jahr.",
+    "fa": "قیمت‌ها هر سال بالا می‌روند."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Il proprietario [ha aumentato] l'affitto di cinquanta euro.",
+    "en": "The landlord put the rent up by fifty euros.",
+    "de": "Der Vermieter hat die Miete um fünfzig Euro erhöht.",
+    "fa": "صاحب‌خانه اجاره را پنجاه یورو زیاد کرد."
+   },
+   {
+    "lv": "A2",
+    "it": "A luglio i turisti [sono aumentati] molto.",
+    "en": "In July the number of tourists rose a lot.",
+    "de": "Im Juli ist die Zahl der Touristen stark gestiegen.",
+    "fa": "در ماه ژوئیه تعداد گردشگران خیلی زیاد شد."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Temo che le bollette [aumentino] ancora il prossimo inverno.",
+    "en": "I'm afraid bills will go up again next winter.",
+    "de": "Ich fürchte, dass die Nebenkosten nächsten Winter noch weiter steigen.",
+    "fa": "می‌ترسم قبض‌ها زمستان آینده باز هم گران‌تر شوند."
+   }
+  ],
+  "fam": [
+   [
+    "l'aumento",
+    "increase, pay rise",
+    "die Erhöhung, der Anstieg",
+    "افزایش، اضافه‌حقوق"
+   ],
+   [
+    "diminuire",
+    "to decrease",
+    "abnehmen, sinken",
+    "کم شدن"
+   ],
+   [
+    "chiedere un aumento",
+    "to ask for a pay rise",
+    "um eine Gehaltserhöhung bitten",
+    "درخواست اضافه‌حقوق کردن"
+   ]
+  ]
+ },
+ {
+  "id": "diminuire",
+  "lv": "B1",
+  "topic": "Everyday verbs",
+  "w": "diminuire",
+  "say": "di·mi·nu·ì·re",
+  "pos": "verb",
+  "en": "to decrease, to go down",
+  "de": "abnehmen, sinken",
+  "fa": "کم شدن، کاهش یافتن",
+  "v": {
+   "base": "diminuire",
+   "aux": "essere",
+   "pp": "diminuito",
+   "ger": "diminuendo",
+   "isc": true,
+   "persons": "3"
+  },
+  "de_v": [
+   [
+    "abnehmen",
+    "es nimmt ab",
+    "es nahm ab",
+    "es hat abgenommen",
+    ""
+   ],
+   [
+    "sinken",
+    "es sinkt",
+    "es sank",
+    "es ist gesunken",
+    "prices, temperature"
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "it",
+    "be": "is",
+    "pres": "decreases",
+    "past": "decreased",
+    "perf": "has decreased",
+    "ing": "decreasing",
+    "inf": "decrease"
+   },
+   "de": {
+    "pres": "es nimmt ab",
+    "past": "es nahm ab",
+    "perf": "es hat abgenommen",
+    "inf": "abnehmen",
+    "sub": "dass es abnimmt",
+    "imp": ""
+   },
+   "fa": {
+    "pres": "کم می‌شود",
+    "past": "کم شد",
+    "perf": "کم شده است",
+    "impf": "کم می‌شد",
+    "fut": "کم خواهد شد",
+    "sub": "کم شود",
+    "imp": ""
+   }
+  },
+  "tip": {
+   "en": "With an object it takes avere: hanno diminuito i prezzi. To lose weight is dimagrire, not diminuire.",
+   "de": "Mit Objekt steht avere: hanno diminuito i prezzi. „Abnehmen“ beim Gewicht heißt dimagrire."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "In inverno i turisti [diminuiscono].",
+    "en": "In winter there are fewer tourists.",
+    "de": "Im Winter werden die Touristen weniger.",
+    "fa": "در زمستان گردشگران کمتر می‌شوند."
+   },
+   {
+    "lv": "A2",
+    "it": "Dopo la medicina il dolore [è diminuito].",
+    "en": "After the medicine the pain eased.",
+    "de": "Nach dem Medikament haben die Schmerzen nachgelassen.",
+    "fa": "بعد از دارو درد کم شد."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Con l'arrivo della sera il caldo [diminuiva] un po'.",
+    "en": "As evening came, the heat eased a little.",
+    "de": "Gegen Abend ließ die Hitze etwas nach.",
+    "fa": "با رسیدن شب، گرما کمی کمتر می‌شد."
+   },
+   {
+    "lv": "B1",
+    "it": "Se il traffico [diminuisse], l'aria della città migliorerebbe.",
+    "en": "If traffic decreased, the city air would improve.",
+    "de": "Wenn der Verkehr abnehmen würde, würde die Stadtluft besser.",
+    "fa": "اگر ترافیک کم می‌شد، هوای شهر بهتر می‌شد."
+   }
+  ],
+  "fam": [
+   [
+    "la diminuzione",
+    "decrease",
+    "die Abnahme, der Rückgang",
+    "کاهش"
+   ],
+   [
+    "aumentare",
+    "to increase",
+    "zunehmen, steigen",
+    "زیاد شدن"
+   ],
+   [
+    "meno",
+    "less",
+    "weniger",
+    "کمتر"
+   ]
+  ]
+ },
+ {
+  "id": "ridurre",
+  "lv": "B1",
+  "topic": "Everyday verbs",
+  "w": "ridurre",
+  "say": "ri·dùr·re",
+  "pos": "verb",
+  "en": "to reduce",
+  "de": "reduzieren, verringern",
+  "fa": "کاهش دادن، کم کردن",
+  "v": {
+   "base": "ridurre",
+   "aux": "avere",
+   "pp": "ridotto",
+   "ger": "riducendo"
+  },
+  "de_v": [
+   [
+    "reduzieren",
+    "er reduziert",
+    "er reduzierte",
+    "er hat reduziert",
+    ""
+   ],
+   [
+    "verringern",
+    "er verringert",
+    "er verringerte",
+    "er hat verringert",
+    ""
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "reduce",
+    "past": "reduced",
+    "perf": "have reduced",
+    "ing": "reducing",
+    "inf": "reduce"
+   },
+   "de": {
+    "pres": "ich reduziere",
+    "past": "ich reduzierte",
+    "perf": "ich habe reduziert",
+    "inf": "reduzieren",
+    "sub": "dass ich reduziere",
+    "imp": "reduziere!"
+   },
+   "fa": {
+    "pres": "کاهش می‌دهم",
+    "past": "کاهش دادم",
+    "perf": "کاهش داده‌ام",
+    "impf": "کاهش می‌دادم",
+    "fut": "کاهش خواهم داد",
+    "sub": "کاهش بدهم",
+    "imp": "کاهش بده!"
+   }
+  },
+  "tip": {
+   "en": "Like produrre: riduco, riduci, ridotto. At museums ask for il ridotto, the reduced ticket.",
+   "de": "Wie produrre: riduco, riduci, ridotto. Im Museum fragt man nach il ridotto, der ermäßigten Karte."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Per la salute [riduco] lo zucchero.",
+    "en": "I'm cutting down on sugar for my health.",
+    "de": "Für meine Gesundheit esse ich weniger Zucker.",
+    "fa": "برای سلامتی‌ام مصرف شکر را کم می‌کنم."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Il ristorante [ha ridotto] i tavoli all'aperto.",
+    "en": "The restaurant has reduced its outdoor tables.",
+    "de": "Das Restaurant hat die Tische im Freien reduziert.",
+    "fa": "رستوران میزهای بیرون را کمتر کرده است."
+   },
+   {
+    "lv": "A2",
+    "it": "Con le nuove finestre [ridurremo] le spese di riscaldamento.",
+    "en": "With the new windows we'll reduce our heating costs.",
+    "de": "Mit den neuen Fenstern werden wir die Heizkosten senken.",
+    "fa": "با پنجره‌های جدید هزینهٔ گرمایش را کاهش خواهیم داد."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Sarebbe utile che ognuno [riducesse] i propri rifiuti.",
+    "en": "It would be useful if everyone reduced their waste.",
+    "de": "Es wäre sinnvoll, wenn jeder seinen Müll reduzieren würde.",
+    "fa": "خوب بود هر کس زباله‌های خودش را کم می‌کرد."
+   }
+  ],
+  "fam": [
+   [
+    "la riduzione",
+    "reduction, discount",
+    "die Reduzierung, die Ermäßigung",
+    "کاهش، تخفیف"
+   ],
+   [
+    "ridotto",
+    "reduced",
+    "ermäßigt, reduziert",
+    "کاهش‌یافته"
+   ],
+   [
+    "il biglietto ridotto",
+    "reduced-price ticket",
+    "die ermäßigte Karte",
+    "بلیت نیم‌بها"
+   ]
+  ]
+ },
+ {
+  "id": "ammettere",
+  "lv": "B1",
+  "topic": "Everyday verbs",
+  "w": "ammettere",
+  "say": "am·mét·te·re",
+  "pos": "verb",
+  "en": "to admit, to allow in",
+  "de": "zugeben, zulassen",
+  "fa": "اعتراف کردن، پذیرفتن",
+  "v": {
+   "base": "ammettere",
+   "aux": "avere",
+   "pp": "ammesso",
+   "ger": "ammettendo"
+  },
+  "de_v": [
+   [
+    "zugeben",
+    "er gibt zu",
+    "er gab zu",
+    "er hat zugegeben",
+    "a mistake"
+   ],
+   [
+    "zulassen",
+    "er lässt zu",
+    "er ließ zu",
+    "er hat zugelassen",
+    "to an exam, a school"
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "admit",
+    "past": "admitted",
+    "perf": "have admitted",
+    "ing": "admitting",
+    "inf": "admit"
+   },
+   "de": {
+    "pres": "ich gebe zu",
+    "past": "ich gab zu",
+    "perf": "ich habe zugegeben",
+    "inf": "zugeben",
+    "sub": "dass ich zugebe",
+    "imp": "gib zu!"
+   },
+   "fa": {
+    "pres": "اعتراف می‌کنم",
+    "past": "اعتراف کردم",
+    "perf": "اعتراف کرده‌ام",
+    "impf": "اعتراف می‌کردم",
+    "fut": "اعتراف خواهم کرد",
+    "sub": "اعتراف کنم",
+    "imp": "اعتراف کن!"
+   }
+  },
+  "tip": {
+   "en": "Ammettere di plus infinitive: ammetto di avere paura. The test to enter a course is l'esame di ammissione.",
+   "de": "Ammettere di plus Infinitiv: ammetto di avere paura. Die Aufnahmeprüfung heißt l'esame di ammissione."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Lo [ammetto], ho torto.",
+    "en": "I admit it, I'm wrong.",
+    "de": "Ich gebe es zu, ich habe unrecht.",
+    "fa": "قبول دارم، حق با من نیست."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Alla fine il ragazzo [ha ammesso] di aver copiato.",
+    "en": "In the end the boy admitted he had copied.",
+    "de": "Am Ende hat der Junge zugegeben, dass er abgeschrieben hat.",
+    "fa": "سرانجام پسر اعتراف کرد که تقلب کرده است."
+   },
+   {
+    "lv": "A2",
+    "it": "Mia figlia [è stata ammessa] all'università di Bologna.",
+    "en": "My daughter has been admitted to the University of Bologna.",
+    "de": "Meine Tochter ist an der Universität Bologna angenommen worden.",
+    "fa": "دخترم در دانشگاه بولونیا پذیرفته شد."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Devo [ammettere] che non mi aspettavo un successo simile.",
+    "en": "I must admit I wasn't expecting such a success.",
+    "de": "Ich muss zugeben, dass ich so einen Erfolg nicht erwartet hatte.",
+    "fa": "باید اعتراف کنم که انتظار چنین موفقیتی را نداشتم."
+   }
+  ],
+  "fam": [
+   [
+    "l'ammissione",
+    "admission",
+    "die Zulassung, das Eingeständnis",
+    "پذیرش، اعتراف"
+   ],
+   [
+    "ammesso che",
+    "provided that, assuming",
+    "vorausgesetzt, dass",
+    "به فرض اینکه"
+   ],
+   [
+    "negare",
+    "to deny",
+    "leugnen",
+    "انکار کردن"
+   ]
+  ]
+ },
+ {
+  "id": "negare",
+  "lv": "B1",
+  "topic": "Everyday verbs",
+  "w": "negare",
+  "say": "ne·gà·re",
+  "pos": "verb",
+  "en": "to deny, to refuse",
+  "de": "leugnen, verweigern",
+  "fa": "انکار کردن، دریغ کردن",
+  "v": {
+   "base": "negare",
+   "aux": "avere",
+   "pp": "negato",
+   "ger": "negando"
+  },
+  "de_v": [
+   [
+    "leugnen",
+    "er leugnet",
+    "er leugnete",
+    "er hat geleugnet",
+    "a fact"
+   ],
+   [
+    "verweigern",
+    "er verweigert",
+    "er verweigerte",
+    "er hat verweigert",
+    "help, a visa"
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "deny",
+    "past": "denied",
+    "perf": "have denied",
+    "ing": "denying",
+    "inf": "deny"
+   },
+   "de": {
+    "pres": "ich leugne",
+    "past": "ich leugnete",
+    "perf": "ich habe geleugnet",
+    "inf": "leugnen",
+    "sub": "dass ich leugne",
+    "imp": "leugne!"
+   },
+   "fa": {
+    "pres": "انکار می‌کنم",
+    "past": "انکار کردم",
+    "perf": "انکار کرده‌ام",
+    "impf": "انکار می‌کردم",
+    "fut": "انکار خواهم کرد",
+    "sub": "انکار کنم",
+    "imp": "انکار کن!"
+   }
+  },
+  "tip": {
+   "en": "Negare che takes the subjunctive: nega che sia vero. Before e and i add h: neghi, negherò.",
+   "de": "Nach negare che steht der congiuntivo: nega che sia vero. Vor e und i kommt ein h: neghi, negherò."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "L'uomo [nega] tutto.",
+    "en": "The man denies everything.",
+    "de": "Der Mann leugnet alles.",
+    "fa": "مرد همه‌چیز را انکار می‌کند."
+   },
+   {
+    "lv": "A2",
+    "it": "Il testimone [ha negato] di conoscere la vittima.",
+    "en": "The witness denied knowing the victim.",
+    "de": "Der Zeuge hat geleugnet, das Opfer zu kennen.",
+    "fa": "شاهد انکار کرد که قربانی را می‌شناسد."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Gli [hanno negato] il visto senza spiegazioni.",
+    "en": "They refused him a visa without explanation.",
+    "de": "Man hat ihm das Visum ohne Erklärung verweigert.",
+    "fa": "بدون توضیح به او ویزا ندادند."
+   },
+   {
+    "lv": "B1",
+    "it": "Non si può [negare] che la situazione sia migliorata.",
+    "en": "It can't be denied that the situation has improved.",
+    "de": "Man kann nicht leugnen, dass sich die Lage verbessert hat.",
+    "fa": "نمی‌شود انکار کرد که وضعیت بهتر شده است."
+   }
+  ],
+  "fam": [
+   [
+    "negativo",
+    "negative",
+    "negativ",
+    "منفی"
+   ],
+   [
+    "la negazione",
+    "negation, denial",
+    "die Verneinung",
+    "نفی، انکار"
+   ],
+   [
+    "ammettere",
+    "to admit",
+    "zugeben",
+    "اعتراف کردن"
+   ]
+  ]
+ },
+ {
+  "id": "obbligare",
+  "lv": "B1",
+  "topic": "Everyday verbs",
+  "w": "obbligare",
+  "say": "ob·bli·gà·re",
+  "pos": "verb",
+  "en": "to force, to oblige",
+  "de": "zwingen, verpflichten",
+  "fa": "مجبور کردن، ملزم کردن",
+  "v": {
+   "base": "obbligare",
+   "aux": "avere",
+   "pp": "obbligato",
+   "ger": "obbligando"
+  },
+  "de_v": [
+   [
+    "zwingen",
+    "er zwingt",
+    "er zwang",
+    "er hat gezwungen",
+    ""
+   ],
+   [
+    "verpflichten",
+    "er verpflichtet",
+    "er verpflichtete",
+    "er hat verpflichtet",
+    "by law, by contract"
+   ]
+  ],
+  "m": {
+   "en": {
+    "s": "I",
+    "be": "am",
+    "pres": "force",
+    "past": "forced",
+    "perf": "have forced",
+    "ing": "forcing",
+    "inf": "force"
+   },
+   "de": {
+    "pres": "ich zwinge",
+    "past": "ich zwang",
+    "perf": "ich habe gezwungen",
+    "inf": "zwingen",
+    "sub": "dass ich zwinge",
+    "imp": "zwing!"
+   },
+   "fa": {
+    "pres": "مجبور می‌کنم",
+    "past": "مجبور کردم",
+    "perf": "مجبور کرده‌ام",
+    "impf": "مجبور می‌کردم",
+    "fut": "مجبور خواهم کرد",
+    "sub": "مجبور کنم",
+    "imp": "مجبور کن!"
+   }
+  },
+  "tip": {
+   "en": "Obbligare someone a something: mi obbliga a restare. Costringere is a little stronger.",
+   "de": "Obbligare jemanden a etwas: mi obbliga a restare. Costringere ist etwas stärker."
+  },
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Nessuno ti [obbliga] a mangiare tutto.",
+    "en": "Nobody is forcing you to eat everything.",
+    "de": "Niemand zwingt dich, alles zu essen.",
+    "fa": "هیچ‌کس مجبورت نمی‌کند همه‌اش را بخوری."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Mio padre mi [obbligava] a studiare il pianoforte.",
+    "en": "My father used to make me study the piano.",
+    "de": "Mein Vater hat mich gezwungen, Klavier zu lernen.",
+    "fa": "پدرم مرا مجبور می‌کرد پیانو یاد بگیرم."
+   },
+   {
+    "lv": "A2",
+    "it": "La neve ci [ha obbligati] a tornare indietro.",
+    "en": "The snow forced us to turn back.",
+    "de": "Der Schnee hat uns gezwungen umzukehren.",
+    "fa": "برف مجبورمان کرد برگردیم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "La legge [obbliga] i proprietari a riparare gli edifici pericolosi.",
+    "en": "The law obliges owners to repair dangerous buildings.",
+    "de": "Das Gesetz verpflichtet die Eigentümer, gefährliche Gebäude zu reparieren.",
+    "fa": "قانون مالکان را ملزم می‌کند ساختمان‌های خطرناک را تعمیر کنند."
+   }
+  ],
+  "fam": [
+   [
+    "l'obbligo",
+    "obligation",
+    "die Pflicht",
+    "الزام"
+   ],
+   [
+    "obbligatorio",
+    "compulsory",
+    "verpflichtend",
+    "اجباری"
+   ],
+   [
+    "costringere",
+    "to force",
+    "zwingen",
+    "وادار کردن"
+   ]
+  ]
+ }
+]

@@ -1544,7 +1544,7 @@
     "lv": "A1",
     "v": "m",
     "it": "Che vino mi [suggerisce]?",
-    "en": "Which wine do you recommend, please?",
+    "en": "Which wine do you recommend?",
     "de": "Welchen Wein empfehlen Sie mir?",
     "fa": "چه شرابی پیشنهاد می‌کنید؟"
    },
@@ -1984,7 +1984,7 @@
    ]
   ],
   "tip": {
-   "en": "In Italian you “take” a decision: “prendere una decisione”, not “fare”. In German you “meet” it: treffen.",
+   "en": "In Italian you “take” a decision: “prendere una decisione”, not “fare”.",
    "de": "Im Italienischen „nimmt“ man eine Entscheidung: „prendere una decisione“, nicht „fare“."
   },
   "it": [
@@ -3657,7 +3657,7 @@
    ]
   ],
   "tip": {
-   "en": "It is an accident, not just an incident. German “Unfall”. An injury at work or in sport is “un infortunio”.",
+   "en": "It is a real accident, not just an incident. An injury at work or in sport is “un infortunio”.",
    "de": "Es ist ein Unfall, nicht nur ein Zwischenfall. Eine Verletzung bei der Arbeit oder beim Sport ist „un infortunio“."
   },
   "it": [
@@ -3692,7 +3692,7 @@
    {
     "lv": "A1",
     "it": "Scusi, mi sono [persa]!",
-    "en": "Excuse me, I'm lost, can you help?",
+    "en": "Excuse me, I'm lost!",
     "de": "Entschuldigung, ich habe mich verlaufen!",
     "fa": "ببخشید، گم شده‌ام!"
    },

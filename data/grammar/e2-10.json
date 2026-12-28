@@ -91,7 +91,7 @@
 "it":"Usiamo che quando confrontiamo due aggettivi, due verbi, due espressioni con preposizione o due quantità per lo stesso soggetto.",
 "de":"Che steht zwischen zwei Adjektiven, zwei Verben, zwei Ausdrücken mit Präposition oder zwei Mengen beim selben Subjekt.",
 "tb":[["adjectives","È più comodo che bello."],["verbs","È più facile dire che fare."],["prepositions","Sto meglio qui che in città."],["quantities","Ci sono più auto che alberi."]],
-"ex":[{"it":"Mi piace più leggere [che] scrivere.","en":"I like reading more than writing.","de":"Ich lese lieber, als dass ich schreibe.","fa":"خواندن را بیشتر از نوشتن دوست دارم."},
+"ex":[{"it":"Mi piace più leggere [che] scrivere.","en":"I like reading more than writing.","de":"Lesen mag ich mehr als Schreiben.","fa":"خواندن را بیشتر از نوشتن دوست دارم."},
 {"it":"Fa più caldo al Sud [che] al Nord.","v":"m","en":"It's hotter in the south than in the north.","de":"Im Süden ist es wärmer als im Norden.","fa":"جنوب از شمال گرم‌تر است."}]}],
 "quiz":[
 {"q":"Vivere in campagna è più tranquillo ___ vivere in centro.","o":["di","che","come"],"a":1,"why":{"en":"Two verbs are compared: che.","it":"Confrontiamo due verbi: che.","de":"Zwei Verben werden verglichen: che."}},

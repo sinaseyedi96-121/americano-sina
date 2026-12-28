@@ -1181,10 +1181,10 @@
   "ex": [
    {
     "lv": "A1",
-    "it": "L'uomo è [colpevole]?",
-    "en": "Is the man guilty?",
-    "de": "Ist der Mann schuldig?",
-    "fa": "آن مرد گناهکار است؟"
+    "it": "Secondo te quell'uomo è [colpevole]?",
+    "en": "Do you think that man is guilty?",
+    "de": "Ist dieser Mann deiner Meinung nach schuldig?",
+    "fa": "به نظر تو آن مرد گناهکار است؟"
    },
    {
     "lv": "A2",
