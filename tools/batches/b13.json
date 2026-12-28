@@ -1,0 +1,242 @@
+[
+{
+"id": "cucchiaio",
+"word": "cucchiaio",
+"lv": "A1",
+"topic": "Cooking and restaurants"
+},
+{
+"id": "ordinare",
+"word": "ordinare",
+"lv": "A1",
+"topic": "Cooking and restaurants"
+},
+{
+"id": "prendere",
+"word": "prendere",
+"lv": "A1",
+"topic": "Cooking and restaurants"
+},
+{
+"id": "volere",
+"word": "volere",
+"lv": "A1",
+"topic": "Cooking and restaurants"
+},
+{
+"id": "cucinare",
+"word": "cucinare",
+"lv": "A1",
+"topic": "Cooking and restaurants"
+},
+{
+"id": "primo",
+"word": "primo",
+"lv": "A1",
+"topic": "Cooking and restaurants"
+},
+{
+"id": "secondo",
+"word": "secondo",
+"lv": "A1",
+"topic": "Cooking and restaurants"
+},
+{
+"id": "antipasto",
+"word": "antipasto",
+"lv": "A1",
+"topic": "Cooking and restaurants"
+},
+{
+"id": "tavola",
+"word": "tavola",
+"lv": "A1",
+"topic": "Cooking and restaurants"
+},
+{
+"id": "prenotare",
+"word": "prenotare",
+"lv": "A2",
+"topic": "Cooking and restaurants"
+},
+{
+"id": "prenotazione",
+"word": "prenotazione",
+"lv": "A2",
+"topic": "Cooking and restaurants"
+},
+{
+"id": "contorno",
+"word": "contorno",
+"lv": "A2",
+"topic": "Cooking and restaurants"
+},
+{
+"id": "dessert",
+"word": "dessert",
+"lv": "A2",
+"topic": "Cooking and restaurants"
+},
+{
+"id": "mancia",
+"word": "mancia",
+"lv": "A2",
+"topic": "Cooking and restaurants"
+},
+{
+"id": "coperto",
+"word": "coperto",
+"lv": "A2",
+"topic": "Cooking and restaurants"
+},
+{
+"id": "tovagliolo",
+"word": "tovagliolo",
+"lv": "A2",
+"topic": "Cooking and restaurants"
+},
+{
+"id": "tovaglia",
+"word": "tovaglia",
+"lv": "A2",
+"topic": "Cooking and restaurants"
+},
+{
+"id": "pentola",
+"word": "pentola",
+"lv": "A2",
+"topic": "Cooking and restaurants"
+},
+{
+"id": "padella",
+"word": "padella",
+"lv": "A2",
+"topic": "Cooking and restaurants"
+},
+{
+"id": "tagliare",
+"word": "tagliare",
+"lv": "A2",
+"topic": "Cooking and restaurants"
+},
+{
+"id": "mescolare",
+"word": "mescolare",
+"lv": "A2",
+"topic": "Cooking and restaurants"
+},
+{
+"id": "bollire",
+"word": "bollire",
+"lv": "A2",
+"topic": "Cooking and restaurants"
+},
+{
+"id": "friggere",
+"word": "friggere",
+"lv": "A2",
+"topic": "Cooking and restaurants"
+},
+{
+"id": "condire",
+"word": "condire",
+"lv": "A2",
+"topic": "Cooking and restaurants"
+},
+{
+"id": "cuocere",
+"word": "cuocere",
+"lv": "A2",
+"topic": "Cooking and restaurants"
+},
+{
+"id": "aggiungere",
+"word": "aggiungere",
+"lv": "A2",
+"topic": "Cooking and restaurants"
+},
+{
+"id": "servire",
+"word": "servire",
+"lv": "A2",
+"topic": "Cooking and restaurants"
+},
+{
+"id": "vassoio",
+"word": "vassoio",
+"lv": "A2",
+"topic": "Cooking and restaurants"
+},
+{
+"id": "cuoco",
+"word": "cuoco",
+"lv": "A2",
+"topic": "Cooking and restaurants"
+},
+{
+"id": "trattoria",
+"word": "trattoria",
+"lv": "A2",
+"topic": "Cooking and restaurants"
+},
+{
+"id": "pizzeria",
+"word": "pizzeria",
+"lv": "A2",
+"topic": "Cooking and restaurants"
+},
+{
+"id": "gelateria",
+"word": "gelateria",
+"lv": "A2",
+"topic": "Cooking and restaurants"
+},
+{
+"id": "pasticceria",
+"word": "pasticceria",
+"lv": "A2",
+"topic": "Cooking and restaurants"
+},
+{
+"id": "da-asporto",
+"word": "da asporto",
+"lv": "A2",
+"topic": "Cooking and restaurants"
+},
+{
+"id": "specialita",
+"word": "specialità",
+"lv": "A2",
+"topic": "Cooking and restaurants"
+},
+{
+"id": "scontrino",
+"word": "scontrino",
+"lv": "A2",
+"topic": "Cooking and restaurants"
+},
+{
+"id": "consigliare",
+"word": "consigliare",
+"lv": "A2",
+"topic": "Cooking and restaurants"
+},
+{
+"id": "squisito",
+"word": "squisito",
+"lv": "A2",
+"topic": "Cooking and restaurants"
+},
+{
+"id": "grattugiare",
+"word": "grattugiare",
+"lv": "B1",
+"topic": "Cooking and restaurants"
+},
+{
+"id": "sbucciare",
+"word": "sbucciare",
+"lv": "B1",
+"topic": "Cooking and restaurants"
+}
+]

@@ -1,0 +1,242 @@
+[
+{
+"id": "coniglio",
+"word": "coniglio",
+"lv": "A2",
+"topic": "Nature and weather"
+},
+{
+"id": "topo",
+"word": "topo",
+"lv": "A2",
+"topic": "Nature and weather"
+},
+{
+"id": "zanzara",
+"word": "zanzara",
+"lv": "A2",
+"topic": "Nature and weather"
+},
+{
+"id": "ape",
+"word": "ape",
+"lv": "A2",
+"topic": "Nature and weather"
+},
+{
+"id": "ragno",
+"word": "ragno",
+"lv": "A2",
+"topic": "Nature and weather"
+},
+{
+"id": "farfalla",
+"word": "farfalla",
+"lv": "A2",
+"topic": "Nature and weather"
+},
+{
+"id": "serpente",
+"word": "serpente",
+"lv": "A2",
+"topic": "Nature and weather"
+},
+{
+"id": "orso",
+"word": "orso",
+"lv": "A2",
+"topic": "Nature and weather"
+},
+{
+"id": "lupo",
+"word": "lupo",
+"lv": "A2",
+"topic": "Nature and weather"
+},
+{
+"id": "asciutto",
+"word": "asciutto",
+"lv": "A2",
+"topic": "Nature and weather"
+},
+{
+"id": "bagnato",
+"word": "bagnato",
+"lv": "A2",
+"topic": "Nature and weather"
+},
+{
+"id": "campagna",
+"word": "campagna",
+"lv": "A2",
+"topic": "Nature and weather"
+},
+{
+"id": "ambiente",
+"word": "ambiente",
+"lv": "B1",
+"topic": "Nature and weather"
+},
+{
+"id": "inquinamento",
+"word": "inquinamento",
+"lv": "B1",
+"topic": "Nature and weather"
+},
+{
+"id": "inquinare",
+"word": "inquinare",
+"lv": "B1",
+"topic": "Nature and weather"
+},
+{
+"id": "riciclare",
+"word": "riciclare",
+"lv": "B1",
+"topic": "Nature and weather"
+},
+{
+"id": "raccolta-differenziata",
+"word": "raccolta differenziata",
+"lv": "B1",
+"topic": "Nature and weather"
+},
+{
+"id": "rifiuti",
+"word": "rifiuti",
+"lv": "B1",
+"topic": "Nature and weather"
+},
+{
+"id": "effetto-serra",
+"word": "effetto serra",
+"lv": "B1",
+"topic": "Nature and weather"
+},
+{
+"id": "riscaldamento-globale",
+"word": "riscaldamento globale",
+"lv": "B1",
+"topic": "Nature and weather"
+},
+{
+"id": "energia-rinnovabile",
+"word": "energia rinnovabile",
+"lv": "B1",
+"topic": "Nature and weather"
+},
+{
+"id": "pannello-solare",
+"word": "pannello solare",
+"lv": "B1",
+"topic": "Nature and weather"
+},
+{
+"id": "siccita",
+"word": "siccità",
+"lv": "B1",
+"topic": "Nature and weather"
+},
+{
+"id": "alluvione",
+"word": "alluvione",
+"lv": "B1",
+"topic": "Nature and weather"
+},
+{
+"id": "terremoto",
+"word": "terremoto",
+"lv": "B1",
+"topic": "Nature and weather"
+},
+{
+"id": "vulcano",
+"word": "vulcano",
+"lv": "B1",
+"topic": "Nature and weather"
+},
+{
+"id": "valanga",
+"word": "valanga",
+"lv": "B1",
+"topic": "Nature and weather"
+},
+{
+"id": "grandine",
+"word": "grandine",
+"lv": "B1",
+"topic": "Nature and weather"
+},
+{
+"id": "fulmine",
+"word": "fulmine",
+"lv": "B1",
+"topic": "Nature and weather"
+},
+{
+"id": "tuono",
+"word": "tuono",
+"lv": "B1",
+"topic": "Nature and weather"
+},
+{
+"id": "tempesta",
+"word": "tempesta",
+"lv": "B1",
+"topic": "Nature and weather"
+},
+{
+"id": "onda",
+"word": "onda",
+"lv": "B1",
+"topic": "Nature and weather"
+},
+{
+"id": "marea",
+"word": "marea",
+"lv": "B1",
+"topic": "Nature and weather"
+},
+{
+"id": "specie",
+"word": "specie",
+"lv": "B1",
+"topic": "Nature and weather"
+},
+{
+"id": "estinzione",
+"word": "estinzione",
+"lv": "B1",
+"topic": "Nature and weather"
+},
+{
+"id": "proteggere",
+"word": "proteggere",
+"lv": "B1",
+"topic": "Nature and weather"
+},
+{
+"id": "protezione",
+"word": "protezione",
+"lv": "B1",
+"topic": "Nature and weather"
+},
+{
+"id": "foresta",
+"word": "foresta",
+"lv": "B1",
+"topic": "Nature and weather"
+},
+{
+"id": "deserto",
+"word": "deserto",
+"lv": "B1",
+"topic": "Nature and weather"
+},
+{
+"id": "prato",
+"word": "prato",
+"lv": "B1",
+"topic": "Nature and weather"
+}
+]

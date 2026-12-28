@@ -1,0 +1,3409 @@
+[
+ {
+  "id": "rotondo",
+  "lv": "A2",
+  "topic": "Describing things",
+  "w": "rotondo",
+  "w2": "rotonda",
+  "say": "ro·tón·do",
+  "pos": "adjective",
+  "en": "round",
+  "de": "rund",
+  "fa": "گرد",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "In cucina c'è un tavolo [rotondo].",
+    "en": "There is a round table in the kitchen.",
+    "de": "In der Küche steht ein runder Tisch.",
+    "fa": "در آشپزخانه یک میز گرد هست."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Ho comprato due specchi [rotondi] per il bagno.",
+    "en": "I bought two round mirrors for the bathroom.",
+    "de": "Ich habe zwei runde Spiegel fürs Bad gekauft.",
+    "fa": "برای حمام دو آینه‌ی گرد خریدم."
+   },
+   {
+    "lv": "B1",
+    "it": "Vorrei una lampada con una forma più [rotonda] di questa.",
+    "en": "I'd like a lamp with a rounder shape than this one.",
+    "de": "Ich hätte gern eine Lampe mit einer runderen Form als diese.",
+    "fa": "چراغی می‌خواهم که شکلش از این گردتر باشد."
+   }
+  ],
+  "fam": [
+   [
+    "la rotonda",
+    "roundabout",
+    "der Kreisverkehr",
+    "میدان (در خیابان)"
+   ],
+   [
+    "il cerchio",
+    "circle",
+    "der Kreis",
+    "دایره"
+   ],
+   [
+    "quadrato",
+    "square",
+    "quadratisch",
+    "مربع"
+   ]
+  ],
+  "tip": {
+   "en": "As a noun, “la rotonda” is the roundabout you drive around. You will also hear the shorter form “tondo” with the same meaning.",
+   "de": "Als Nomen ist „la rotonda“ der Kreisverkehr. Man hört auch die kürzere Form „tondo“ mit derselben Bedeutung."
+  },
+  "adj": [
+   [
+    "m",
+    "rotondo",
+    "rotondi"
+   ],
+   [
+    "f",
+    "rotonda",
+    "rotonde"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein runder Tisch"
+   ],
+   [
+    "f",
+    "eine runde Form"
+   ],
+   [
+    "n",
+    "ein rundes Gesicht"
+   ]
+  ],
+  "de_comp": "rund, runder, am rundesten"
+ },
+ {
+  "id": "quadrato",
+  "lv": "A2",
+  "topic": "Describing things",
+  "w": "quadrato",
+  "w2": "quadrata",
+  "say": "qua·drà·to",
+  "pos": "adjective",
+  "en": "square",
+  "de": "quadratisch, viereckig",
+  "fa": "مربع، چهارگوش",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "La mia camera è piccola e [quadrata].",
+    "en": "My room is small and square.",
+    "de": "Mein Zimmer ist klein und quadratisch.",
+    "fa": "اتاق من کوچک و مربع است."
+   },
+   {
+    "lv": "A2",
+    "it": "Abbiamo messo i biscotti in una scatola [quadrata].",
+    "en": "We put the biscuits in a square box.",
+    "de": "Wir haben die Kekse in eine quadratische Schachtel gelegt.",
+    "fa": "بیسکویت‌ها را در یک جعبه‌ی مربع گذاشتیم."
+   },
+   {
+    "lv": "B1",
+    "it": "L'appartamento che abbiamo visto misura ottanta metri [quadrati].",
+    "en": "The flat we saw measures eighty square metres.",
+    "de": "Die Wohnung, die wir gesehen haben, ist achtzig Quadratmeter groß.",
+    "fa": "آپارتمانی که دیدیم هشتاد متر مربع است."
+   }
+  ],
+  "fam": [
+   [
+    "il quadrato",
+    "square",
+    "das Quadrat",
+    "مربع"
+   ],
+   [
+    "il metro quadrato",
+    "square metre",
+    "der Quadratmeter",
+    "متر مربع"
+   ],
+   [
+    "il quadro",
+    "painting, picture",
+    "das Gemälde, das Bild",
+    "تابلو"
+   ]
+  ],
+  "tip": {
+   "en": "Flat sizes are given in “metri quadrati”, often written mq or m². Do not confuse “quadrato” with “il quadro”, a painting.",
+   "de": "Wohnungsgrößen gibt man in „metri quadrati“ an, oft mq oder m² geschrieben. Verwechsle „quadrato“ nicht mit „il quadro“, dem Gemälde."
+  },
+  "adj": [
+   [
+    "m",
+    "quadrato",
+    "quadrati"
+   ],
+   [
+    "f",
+    "quadrata",
+    "quadrate"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein quadratischer Tisch"
+   ],
+   [
+    "f",
+    "eine quadratische Schachtel"
+   ],
+   [
+    "n",
+    "ein quadratisches Zimmer"
+   ]
+  ],
+  "de_comp": ""
+ },
+ {
+  "id": "duro",
+  "lv": "A2",
+  "topic": "Describing things",
+  "w": "duro",
+  "w2": "dura",
+  "say": "dù·ro",
+  "pos": "adjective",
+  "en": "hard, tough",
+  "de": "hart, schwer",
+  "fa": "سفت، سخت",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Questo pane è vecchio e [duro].",
+    "en": "This bread is old and hard.",
+    "de": "Dieses Brot ist alt und hart.",
+    "fa": "این نان بیات و سفت است."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "È stata una settimana [dura], ma ora è finita.",
+    "en": "It was a tough week, but now it's over.",
+    "de": "Es war eine harte Woche, aber jetzt ist sie vorbei.",
+    "fa": "هفته‌ی سختی بود، ولی حالا تمام شد."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Se il materasso fosse meno [duro], dormirei molto meglio.",
+    "en": "If the mattress were less hard, I would sleep much better.",
+    "de": "Wenn die Matratze weniger hart wäre, würde ich viel besser schlafen.",
+    "fa": "اگر تشک این‌قدر سفت نبود، خیلی بهتر می‌خوابیدم."
+   }
+  ],
+  "fam": [
+   [
+    "la durezza",
+    "hardness",
+    "die Härte",
+    "سختی، سفتی"
+   ],
+   [
+    "tenere duro",
+    "to hang in there",
+    "durchhalten",
+    "مقاومت کردن، کم نیاوردن"
+   ],
+   [
+    "morbido",
+    "soft",
+    "weich",
+    "نرم"
+   ]
+  ],
+  "tip": {
+   "en": "“Duro” works for objects and for difficult times or work. For a difficult question or exam, “difficile” is the usual word.",
+   "de": "„Duro“ passt zu Gegenständen und zu harten Zeiten oder harter Arbeit. Für eine schwierige Frage oder Prüfung sagt man „difficile“."
+  },
+  "adj": [
+   [
+    "m",
+    "duro",
+    "duri"
+   ],
+   [
+    "f",
+    "dura",
+    "dure"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein harter Tag"
+   ],
+   [
+    "f",
+    "eine harte Arbeit"
+   ],
+   [
+    "n",
+    "ein hartes Brot"
+   ]
+  ],
+  "de_comp": "hart, härter, am härtesten"
+ },
+ {
+  "id": "molle",
+  "lv": "A2",
+  "topic": "Describing things",
+  "w": "molle",
+  "say": "mòl·le",
+  "pos": "adjective",
+  "en": "soft, limp",
+  "de": "weich, schlaff",
+  "fa": "نرم، شل",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Questa pera è troppo [molle].",
+    "en": "This pear is too soft.",
+    "de": "Diese Birne ist zu weich.",
+    "fa": "این گلابی زیادی نرم شده است."
+   },
+   {
+    "lv": "A2",
+    "it": "Dopo la pioggia la terra era [molle] e camminavamo male.",
+    "en": "After the rain the ground was soft and it was hard to walk.",
+    "de": "Nach dem Regen war der Boden weich und wir konnten schlecht laufen.",
+    "fa": "بعد از باران زمین نرم بود و سخت راه می‌رفتیم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Preferisco i formaggi [molli], anche se si conservano meno a lungo.",
+    "en": "I prefer soft cheeses, even if they don't keep as long.",
+    "de": "Ich mag lieber Weichkäse, auch wenn er sich nicht so lange hält.",
+    "fa": "پنیرهای نرم را ترجیح می‌دهم، هرچند کمتر می‌مانند."
+   }
+  ],
+  "fam": [
+   [
+    "mollare",
+    "to let go, to give up",
+    "loslassen, aufgeben",
+    "رها کردن، ول کردن"
+   ],
+   [
+    "la molla",
+    "spring (metal coil)",
+    "die Feder",
+    "فنر"
+   ],
+   [
+    "morbido",
+    "soft, pleasant to touch",
+    "weich, angenehm anzufassen",
+    "نرم و لطیف"
+   ]
+  ],
+  "tip": {
+   "en": "“Molle” often sounds negative: too soft or limp. For something pleasantly soft, like a pillow or a jumper, say “morbido”.",
+   "de": "„Molle“ klingt oft negativ: zu weich oder schlaff. Für etwas angenehm Weiches wie ein Kissen oder einen Pullover sagt man „morbido“."
+  },
+  "adj": [
+   [
+    "mf",
+    "molle",
+    "molli"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein weicher Käse"
+   ],
+   [
+    "f",
+    "eine weiche Birne"
+   ],
+   [
+    "n",
+    "ein weiches Bett"
+   ]
+  ],
+  "de_comp": "weich, weicher, am weichsten"
+ },
+ {
+  "id": "liscio",
+  "lv": "A2",
+  "topic": "Describing things",
+  "w": "liscio",
+  "w2": "liscia",
+  "say": "lì·scio",
+  "pos": "adjective",
+  "en": "smooth, straight (hair)",
+  "de": "glatt",
+  "fa": "صاف",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Elena ha i capelli lunghi e [lisci].",
+    "en": "Elena has long, straight hair.",
+    "de": "Elena hat lange, glatte Haare.",
+    "fa": "النا موهای بلند و صافی دارد."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Sulla spiaggia abbiamo trovato delle pietre [lisce] e bianche.",
+    "en": "On the beach we found some smooth white stones.",
+    "de": "Am Strand haben wir glatte, weiße Steine gefunden.",
+    "fa": "در ساحل چند سنگ صاف و سفید پیدا کردیم."
+   },
+   {
+    "lv": "B1",
+    "it": "Uso questa crema perché lascia la pelle più [liscia].",
+    "en": "I use this cream because it leaves my skin smoother.",
+    "de": "Ich benutze diese Creme, weil sie die Haut glatter macht.",
+    "fa": "از این کرم استفاده می‌کنم چون پوست را صاف‌تر می‌کند."
+   }
+  ],
+  "fam": [
+   [
+    "andare liscio",
+    "to go smoothly",
+    "glattgehen",
+    "بی‌دردسر پیش رفتن"
+   ],
+   [
+    "l'acqua liscia",
+    "still water",
+    "das stille Wasser",
+    "آب بدون گاز"
+   ],
+   [
+    "riccio",
+    "curly",
+    "lockig",
+    "فر"
+   ]
+  ],
+  "tip": {
+   "en": "In a restaurant “acqua liscia” is still water, the opposite of “frizzante”. A whisky “liscio” comes without ice or water.",
+   "de": "Im Restaurant ist „acqua liscia“ stilles Wasser, das Gegenteil von „frizzante“. Ein Whisky „liscio“ ist pur, ohne Eis und Wasser."
+  },
+  "adj": [
+   [
+    "m",
+    "liscio",
+    "lisci"
+   ],
+   [
+    "f",
+    "liscia",
+    "lisce"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein glatter Stein"
+   ],
+   [
+    "f",
+    "eine glatte Haut"
+   ],
+   [
+    "n",
+    "ein glattes Blatt"
+   ]
+  ],
+  "de_comp": "glatt, glatter, am glattesten"
+ },
+ {
+  "id": "profondo",
+  "lv": "A2",
+  "topic": "Describing things",
+  "w": "profondo",
+  "w2": "profonda",
+  "say": "pro·fón·do",
+  "pos": "adjective",
+  "en": "deep",
+  "de": "tief",
+  "fa": "عمیق",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Attenzione, qui l'acqua è [profonda]!",
+    "en": "Careful, the water is deep here!",
+    "de": "Vorsicht, hier ist das Wasser tief!",
+    "fa": "مواظب باش، آب اینجا عمیق است!"
+   },
+   {
+    "lv": "A2",
+    "it": "Abbiamo nuotato in un lago molto [profondo].",
+    "en": "We swam in a very deep lake.",
+    "de": "Wir sind in einem sehr tiefen See geschwommen.",
+    "fa": "در یک دریاچه‌ی خیلی عمیق شنا کردیم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Tra loro c'è un'amicizia [profonda] che dura da vent'anni.",
+    "en": "They share a deep friendship that has lasted for twenty years.",
+    "de": "Die beiden verbindet eine tiefe Freundschaft, die seit zwanzig Jahren hält.",
+    "fa": "بین آن‌ها دوستی عمیقی هست که بیست سال است ادامه دارد."
+   }
+  ],
+  "fam": [
+   [
+    "la profondità",
+    "depth",
+    "die Tiefe",
+    "عمق"
+   ],
+   [
+    "profondamente",
+    "deeply",
+    "tief, zutiefst",
+    "عمیقاً"
+   ],
+   [
+    "il sonno profondo",
+    "deep sleep",
+    "der Tiefschlaf",
+    "خواب عمیق"
+   ]
+  ],
+  "tip": {
+   "en": "Like “deep”, it works for water and for feelings. A soup plate, however, is “il piatto fondo”, not “profondo”.",
+   "de": "Wie „tief“ passt es zu Wasser und zu Gefühlen. Der tiefe Teller heißt aber „il piatto fondo“, nicht „profondo“."
+  },
+  "adj": [
+   [
+    "m",
+    "profondo",
+    "profondi"
+   ],
+   [
+    "f",
+    "profonda",
+    "profonde"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein tiefer See"
+   ],
+   [
+    "f",
+    "eine tiefe Stimme"
+   ],
+   [
+    "n",
+    "ein tiefes Loch"
+   ]
+  ],
+  "de_comp": "tief, tiefer, am tiefsten"
+ },
+ {
+  "id": "sottile",
+  "lv": "A2",
+  "topic": "Describing things",
+  "w": "sottile",
+  "say": "sot·tì·le",
+  "pos": "adjective",
+  "en": "thin, subtle",
+  "de": "dünn, fein",
+  "fa": "نازک، ظریف",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Mi piace la pizza [sottile].",
+    "en": "I like thin pizza.",
+    "de": "Ich mag dünne Pizza.",
+    "fa": "من پیتزای نازک دوست دارم."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Ho tagliato il prosciutto a fette [sottili].",
+    "en": "I cut the ham into thin slices.",
+    "de": "Ich habe den Schinken in dünne Scheiben geschnitten.",
+    "fa": "ژامبون را به برش‌های نازک بریدم."
+   },
+   {
+    "lv": "B1",
+    "it": "C'è una differenza [sottile] tra le due parole che pochi notano.",
+    "en": "There is a subtle difference between the two words that few people notice.",
+    "de": "Zwischen den beiden Wörtern gibt es einen feinen Unterschied, den nur wenige bemerken.",
+    "fa": "بین این دو کلمه تفاوت ظریفی هست که کمتر کسی متوجهش می‌شود."
+   }
+  ],
+  "fam": [
+   [
+    "assottigliare",
+    "to make thinner",
+    "dünner machen",
+    "نازک کردن"
+   ],
+   [
+    "spesso",
+    "thick",
+    "dick",
+    "ضخیم، کلفت"
+   ],
+   [
+    "l'ironia sottile",
+    "subtle irony",
+    "die feine Ironie",
+    "طنز ظریف"
+   ]
+  ],
+  "tip": {
+   "en": "Use “sottile” for things: slices, paper, walls. For people say “magro” (thin) or “snello” (slim).",
+   "de": "„Sottile“ sagt man von Dingen: Scheiben, Papier, Wände. Bei Menschen heißt es „magro“ (dünn) oder „snello“ (schlank)."
+  },
+  "adj": [
+   [
+    "mf",
+    "sottile",
+    "sottili"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein dünner Faden"
+   ],
+   [
+    "f",
+    "eine dünne Scheibe"
+   ],
+   [
+    "n",
+    "ein dünnes Papier"
+   ]
+  ],
+  "de_comp": "dünn, dünner, am dünnsten"
+ },
+ {
+  "id": "rotto",
+  "lv": "A2",
+  "topic": "Describing things",
+  "w": "rotto",
+  "w2": "rotta",
+  "say": "rót·to",
+  "pos": "adjective",
+  "en": "broken",
+  "de": "kaputt, zerbrochen",
+  "fa": "شکسته، خراب",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "L'ascensore è [rotto] anche oggi.",
+    "en": "The lift is broken again today.",
+    "de": "Der Aufzug ist heute schon wieder kaputt.",
+    "fa": "آسانسور امروز هم خراب است."
+   },
+   {
+    "lv": "A2",
+    "it": "Mia nonna è caduta e adesso ha un braccio [rotto].",
+    "en": "My grandmother fell and now she has a broken arm.",
+    "de": "Meine Oma ist gestürzt und hat jetzt einen gebrochenen Arm.",
+    "fa": "مادربزرگم زمین خورده و حالا دستش شکسته است."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Se la lavatrice è di nuovo [rotta], conviene comprarne una nuova.",
+    "en": "If the washing machine is broken again, it's better to buy a new one.",
+    "de": "Wenn die Waschmaschine schon wieder kaputt ist, kauft man besser eine neue.",
+    "fa": "اگر ماشین لباسشویی دوباره خراب شده، بهتر است یکی نو بخریم."
+   }
+  ],
+  "fam": [
+   [
+    "rompere",
+    "to break",
+    "kaputt machen, zerbrechen",
+    "شکستن"
+   ],
+   [
+    "la rottura",
+    "break, breakage",
+    "der Bruch",
+    "شکستگی"
+   ],
+   [
+    "guasto",
+    "out of order",
+    "defekt",
+    "خراب، از کار افتاده"
+   ]
+  ],
+  "tip": {
+   "en": "“Rotto” is the past participle of “rompere”: “ho rotto il bicchiere”. On signs for machines that do not work you will see “guasto”.",
+   "de": "„Rotto“ ist das Partizip von „rompere“: „ho rotto il bicchiere“. Auf Schildern an defekten Automaten steht „guasto“."
+  },
+  "adj": [
+   [
+    "m",
+    "rotto",
+    "rotti"
+   ],
+   [
+    "f",
+    "rotta",
+    "rotte"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein kaputter Stuhl"
+   ],
+   [
+    "f",
+    "eine kaputte Uhr"
+   ],
+   [
+    "n",
+    "ein kaputtes Fahrrad"
+   ]
+  ],
+  "de_comp": ""
+ },
+ {
+  "id": "perfetto",
+  "lv": "A2",
+  "topic": "Describing things",
+  "w": "perfetto",
+  "w2": "perfetta",
+  "say": "per·fèt·to",
+  "pos": "adjective",
+  "en": "perfect",
+  "de": "perfekt, vollkommen",
+  "fa": "عالی، بی‌نقص",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Questo vestito è [perfetto] per te.",
+    "en": "This dress is perfect for you.",
+    "de": "Dieses Kleid ist perfekt für dich.",
+    "fa": "این لباس برای تو عالی است."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Abbiamo passato una giornata [perfetta] al mare.",
+    "en": "We spent a perfect day at the seaside.",
+    "de": "Wir haben einen perfekten Tag am Meer verbracht.",
+    "fa": "یک روز عالی را کنار دریا گذراندیم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Il tuo italiano non deve essere [perfetto], basta che ti capiscano.",
+    "en": "Your Italian doesn't have to be perfect, as long as people understand you.",
+    "de": "Dein Italienisch muss nicht perfekt sein, Hauptsache, man versteht dich.",
+    "fa": "ایتالیایی‌ات لازم نیست بی‌نقص باشد، کافی است حرفت را بفهمند."
+   }
+  ],
+  "fam": [
+   [
+    "perfettamente",
+    "perfectly",
+    "perfekt, vollkommen",
+    "کاملاً، به‌طور کامل"
+   ],
+   [
+    "la perfezione",
+    "perfection",
+    "die Perfektion",
+    "کمال"
+   ],
+   [
+    "imperfetto",
+    "imperfect, flawed",
+    "unvollkommen",
+    "ناقص، دارای عیب"
+   ]
+  ],
+  "tip": {
+   "en": "“Perfetto!” on its own is a very common answer: “Great, that works!” The past tense “imperfetto” is the same word with im-.",
+   "de": "„Perfetto!“ allein ist eine sehr häufige Antwort: „Super, passt!“ Die Zeitform „imperfetto“ ist dasselbe Wort mit im-."
+  },
+  "adj": [
+   [
+    "m",
+    "perfetto",
+    "perfetti"
+   ],
+   [
+    "f",
+    "perfetta",
+    "perfette"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein perfekter Tag"
+   ],
+   [
+    "f",
+    "eine perfekte Lösung"
+   ],
+   [
+    "n",
+    "ein perfektes Wochenende"
+   ]
+  ],
+  "de_comp": ""
+ },
+ {
+  "id": "terribile",
+  "lv": "A2",
+  "topic": "Describing things",
+  "w": "terribile",
+  "say": "ter·rì·bi·le",
+  "pos": "adjective",
+  "en": "terrible, awful",
+  "de": "schrecklich, furchtbar",
+  "fa": "وحشتناک، افتضاح",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Oggi fa un caldo [terribile].",
+    "en": "It's terribly hot today.",
+    "de": "Heute ist es schrecklich heiß.",
+    "fa": "امروز گرما وحشتناک است."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Ieri avevo un mal di testa [terribile].",
+    "en": "Yesterday I had a terrible headache.",
+    "de": "Gestern hatte ich schreckliche Kopfschmerzen.",
+    "fa": "دیروز سردرد وحشتناکی داشتم."
+   },
+   {
+    "lv": "B1",
+    "it": "Ha appena ricevuto una notizia [terribile] e non riesce a parlare.",
+    "en": "She has just received some terrible news and can't speak.",
+    "de": "Sie hat gerade eine schreckliche Nachricht bekommen und kann nicht sprechen.",
+    "fa": "همین الان خبر وحشتناکی به او رسیده و نمی‌تواند حرف بزند."
+   }
+  ],
+  "fam": [
+   [
+    "terribilmente",
+    "terribly",
+    "furchtbar, schrecklich",
+    "به‌شدت، خیلی زیاد"
+   ],
+   [
+    "il terrore",
+    "terror",
+    "der Terror, das Entsetzen",
+    "وحشت"
+   ],
+   [
+    "spaventoso",
+    "frightening",
+    "erschreckend",
+    "ترسناک"
+   ]
+  ],
+  "tip": {
+   "en": "Same word for masculine and feminine; only the plural changes to “terribili”. For taste or looks Italians often prefer “orribile”.",
+   "de": "Maskulin und feminin sind gleich, nur der Plural heißt „terribili“. Bei Geschmack oder Aussehen sagt man oft lieber „orribile“."
+  },
+  "adj": [
+   [
+    "mf",
+    "terribile",
+    "terribili"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein schrecklicher Tag"
+   ],
+   [
+    "f",
+    "eine schreckliche Nachricht"
+   ],
+   [
+    "n",
+    "ein schreckliches Wetter"
+   ]
+  ],
+  "de_comp": "schrecklich, schrecklicher, am schrecklichsten"
+ },
+ {
+  "id": "orribile",
+  "lv": "A2",
+  "topic": "Describing things",
+  "w": "orribile",
+  "say": "or·rì·bi·le",
+  "pos": "adjective",
+  "en": "horrible, awful",
+  "de": "grässlich, scheußlich",
+  "fa": "افتضاح، خیلی زشت",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Questo caffè è [orribile]!",
+    "en": "This coffee is horrible!",
+    "de": "Dieser Kaffee ist scheußlich!",
+    "fa": "این قهوه افتضاح است!"
+   },
+   {
+    "lv": "A2",
+    "it": "Mio fratello portava sempre una giacca [orribile].",
+    "en": "My brother always used to wear a horrible jacket.",
+    "de": "Mein Bruder trug immer eine scheußliche Jacke.",
+    "fa": "برادرم همیشه یک کت خیلی زشت می‌پوشید."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "È stata l'esperienza più [orribile] che io abbia mai vissuto.",
+    "en": "It was the most horrible experience I have ever had.",
+    "de": "Es war das schrecklichste Erlebnis, das ich je hatte.",
+    "fa": "بدترین تجربه‌ای بود که در عمرم داشته‌ام."
+   }
+  ],
+  "fam": [
+   [
+    "l'orrore",
+    "horror",
+    "das Entsetzen",
+    "وحشت"
+   ],
+   [
+    "il film dell'orrore",
+    "horror film",
+    "der Horrorfilm",
+    "فیلم ترسناک"
+   ],
+   [
+    "bellissimo",
+    "very beautiful",
+    "wunderschön",
+    "خیلی زیبا"
+   ]
+  ],
+  "tip": {
+   "en": "Good for strong dislike: food, weather, clothes, a day. It has no -issimo form, because it is already extreme.",
+   "de": "Gut für starke Abneigung: Essen, Wetter, Kleidung, ein Tag. Es gibt keine Form auf -issimo, weil das Wort schon extrem ist."
+  },
+  "adj": [
+   [
+    "mf",
+    "orribile",
+    "orribili"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein scheußlicher Film"
+   ],
+   [
+    "f",
+    "eine scheußliche Farbe"
+   ],
+   [
+    "n",
+    "ein scheußliches Hemd"
+   ]
+  ],
+  "de_comp": "scheußlich, scheußlicher, am scheußlichsten"
+ },
+ {
+  "id": "ottimo",
+  "lv": "A2",
+  "topic": "Describing things",
+  "w": "ottimo",
+  "w2": "ottima",
+  "say": "òt·ti·mo",
+  "pos": "adjective",
+  "en": "excellent, very good",
+  "de": "ausgezeichnet, sehr gut",
+  "fa": "عالی، خیلی خوب",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "In questo ristorante il pesce è [ottimo].",
+    "en": "The fish is excellent in this restaurant.",
+    "de": "In diesem Restaurant ist der Fisch ausgezeichnet.",
+    "fa": "ماهی این رستوران عالی است."
+   },
+   {
+    "lv": "A2",
+    "it": "Hai avuto un'[ottima] idea ieri sera.",
+    "en": "You had an excellent idea last night.",
+    "de": "Du hattest gestern Abend eine ausgezeichnete Idee.",
+    "fa": "دیشب فکر خیلی خوبی کردی."
+   },
+   {
+    "lv": "B1",
+    "it": "Mi hanno detto che è un [ottimo] medico, molto paziente con i bambini.",
+    "en": "I was told that he is an excellent doctor, very patient with children.",
+    "de": "Man hat mir gesagt, dass er ein ausgezeichneter Arzt ist, sehr geduldig mit Kindern.",
+    "fa": "به من گفته‌اند که پزشک خیلی خوبی است و با بچه‌ها بسیار صبور است."
+   }
+  ],
+  "fam": [
+   [
+    "ottimamente",
+    "excellently",
+    "ausgezeichnet",
+    "به‌خوبی، عالی"
+   ],
+   [
+    "l'ottimista",
+    "optimist",
+    "der Optimist, die Optimistin",
+    "آدم خوش‌بین"
+   ],
+   [
+    "pessimo",
+    "very bad",
+    "sehr schlecht",
+    "خیلی بد"
+   ]
+  ],
+  "tip": {
+   "en": "“Ottimo” already means “very good”, so never say “molto ottimo”. It is the same as “buonissimo” and usually stands before the noun.",
+   "de": "„Ottimo“ heißt schon „sehr gut“, also nie „molto ottimo“ sagen. Es bedeutet dasselbe wie „buonissimo“ und steht meist vor dem Nomen."
+  },
+  "adj": [
+   [
+    "m",
+    "ottimo",
+    "ottimi"
+   ],
+   [
+    "f",
+    "ottima",
+    "ottime"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein ausgezeichneter Wein"
+   ],
+   [
+    "f",
+    "eine ausgezeichnete Idee"
+   ],
+   [
+    "n",
+    "ein ausgezeichnetes Essen"
+   ]
+  ],
+  "de_comp": ""
+ },
+ {
+  "id": "pessimo",
+  "lv": "A2",
+  "topic": "Describing things",
+  "w": "pessimo",
+  "w2": "pessima",
+  "say": "pès·si·mo",
+  "pos": "adjective",
+  "en": "very bad, awful",
+  "de": "sehr schlecht, miserabel",
+  "fa": "خیلی بد، افتضاح",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Oggi il tempo è [pessimo].",
+    "en": "The weather is awful today.",
+    "de": "Heute ist das Wetter miserabel.",
+    "fa": "امروز هوا خیلی بد است."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "L'albergo era bello, ma il servizio era [pessimo].",
+    "en": "The hotel was nice, but the service was awful.",
+    "de": "Das Hotel war schön, aber der Service war miserabel.",
+    "fa": "هتل قشنگ بود، ولی خدماتش افتضاح بود."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Credo che sia una [pessima] idea partire con questa neve.",
+    "en": "I think it's a very bad idea to leave in this snow.",
+    "de": "Ich glaube, es ist eine sehr schlechte Idee, bei diesem Schnee loszufahren.",
+    "fa": "فکر می‌کنم با این برف راه افتادن فکر خیلی بدی است."
+   }
+  ],
+  "fam": [
+   [
+    "il pessimista",
+    "pessimist",
+    "der Pessimist",
+    "آدم بدبین"
+   ],
+   [
+    "di pessimo umore",
+    "in a very bad mood",
+    "sehr schlecht gelaunt",
+    "خیلی بداخلاق، بدخلق"
+   ],
+   [
+    "ottimo",
+    "excellent",
+    "ausgezeichnet",
+    "عالی"
+   ]
+  ],
+  "tip": {
+   "en": "“Pessimo” is the strong form of “cattivo”, just as “ottimo” is the strong form of “buono”. Do not add “molto”.",
+   "de": "„Pessimo“ ist die starke Form von „cattivo“, so wie „ottimo“ die von „buono“. Kein „molto“ davor."
+  },
+  "adj": [
+   [
+    "m",
+    "pessimo",
+    "pessimi"
+   ],
+   [
+    "f",
+    "pessima",
+    "pessime"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein miserabler Service"
+   ],
+   [
+    "f",
+    "eine miserable Idee"
+   ],
+   [
+    "n",
+    "ein miserables Hotel"
+   ]
+  ],
+  "de_comp": ""
+ },
+ {
+  "id": "migliore",
+  "lv": "A2",
+  "topic": "Describing things",
+  "w": "migliore",
+  "say": "mi·glió·re",
+  "pos": "adjective",
+  "en": "better, best",
+  "de": "besser, beste",
+  "fa": "بهتر، بهترین",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Sofia è la mia [migliore] amica.",
+    "en": "Sofia is my best friend.",
+    "de": "Sofia ist meine beste Freundin.",
+    "fa": "سوفیا بهترین دوست من است."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Questa pizzeria è [migliore] di quella in centro.",
+    "en": "This pizzeria is better than the one in the centre.",
+    "de": "Diese Pizzeria ist besser als die im Zentrum.",
+    "fa": "این پیتزافروشی از آن یکی که در مرکز شهر است بهتر است."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "È il [migliore] film che io abbia visto quest'anno.",
+    "en": "It's the best film I've seen this year.",
+    "de": "Das ist der beste Film, den ich dieses Jahr gesehen habe.",
+    "fa": "این بهترین فیلمی است که امسال دیده‌ام."
+   }
+  ],
+  "fam": [
+   [
+    "migliorare",
+    "to improve",
+    "verbessern, sich verbessern",
+    "بهتر شدن، بهتر کردن"
+   ],
+   [
+    "il miglioramento",
+    "improvement",
+    "die Verbesserung",
+    "بهبود"
+   ],
+   [
+    "meglio",
+    "better (adverb)",
+    "besser (Adverb)",
+    "بهتر (قید)"
+   ]
+  ],
+  "tip": {
+   "en": "“Migliore” describes a noun, “meglio” goes with a verb: “un vino migliore”, but “canto meglio”. With the article it means “the best”.",
+   "de": "„Migliore“ beschreibt ein Nomen, „meglio“ ein Verb: „un vino migliore“, aber „canto meglio“. Mit Artikel heißt es „der beste“."
+  },
+  "adj": [
+   [
+    "mf",
+    "migliore",
+    "migliori"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein besserer Platz"
+   ],
+   [
+    "f",
+    "eine bessere Idee"
+   ],
+   [
+    "n",
+    "ein besseres Ergebnis"
+   ]
+  ],
+  "de_comp": "gut, besser, am besten"
+ },
+ {
+  "id": "peggiore",
+  "lv": "A2",
+  "topic": "Describing things",
+  "w": "peggiore",
+  "say": "peg·gió·re",
+  "pos": "adjective",
+  "en": "worse, worst",
+  "de": "schlechter, schlechteste",
+  "fa": "بدتر، بدترین",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Il lunedì è il giorno [peggiore] della settimana.",
+    "en": "Monday is the worst day of the week.",
+    "de": "Montag ist der schlimmste Tag der Woche.",
+    "fa": "دوشنبه بدترین روز هفته است."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Il secondo film era [peggiore] del primo.",
+    "en": "The second film was worse than the first.",
+    "de": "Der zweite Film war schlechter als der erste.",
+    "fa": "فیلم دوم از اولی بدتر بود."
+   },
+   {
+    "lv": "B1",
+    "it": "Anche nei momenti [peggiori] lui trovava qualcosa per farci ridere.",
+    "en": "Even at the worst moments he found something to make us laugh.",
+    "de": "Selbst in den schlimmsten Momenten fand er etwas, um uns zum Lachen zu bringen.",
+    "fa": "حتی در بدترین لحظه‌ها هم چیزی پیدا می‌کرد که ما را بخنداند."
+   }
+  ],
+  "fam": [
+   [
+    "peggiorare",
+    "to get worse",
+    "sich verschlechtern",
+    "بدتر شدن"
+   ],
+   [
+    "peggio",
+    "worse (adverb)",
+    "schlechter (Adverb)",
+    "بدتر (قید)"
+   ],
+   [
+    "nel peggiore dei casi",
+    "in the worst case",
+    "im schlimmsten Fall",
+    "در بدترین حالت"
+   ]
+  ],
+  "tip": {
+   "en": "“Peggiore” goes with nouns, “peggio” with verbs: “un voto peggiore”, but “oggi sto peggio”.",
+   "de": "„Peggiore“ steht beim Nomen, „peggio“ beim Verb: „un voto peggiore“, aber „oggi sto peggio“."
+  },
+  "adj": [
+   [
+    "mf",
+    "peggiore",
+    "peggiori"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein schlechterer Platz"
+   ],
+   [
+    "f",
+    "eine schlechtere Note"
+   ],
+   [
+    "n",
+    "ein schlechteres Ergebnis"
+   ]
+  ],
+  "de_comp": "schlecht, schlechter, am schlechtesten"
+ },
+ {
+  "id": "magro",
+  "lv": "A2",
+  "topic": "Describing things",
+  "w": "magro",
+  "w2": "magra",
+  "say": "mà·gro",
+  "pos": "adjective",
+  "en": "thin, lean",
+  "de": "dünn, mager",
+  "fa": "لاغر، کم‌چرب",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Mio zio è alto e [magro].",
+    "en": "My uncle is tall and thin.",
+    "de": "Mein Onkel ist groß und dünn.",
+    "fa": "عمویم قدبلند و لاغر است."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Da bambino ero molto [magro] e mangiavo poco.",
+    "en": "As a child I was very thin and ate little.",
+    "de": "Als Kind war ich sehr dünn und habe wenig gegessen.",
+    "fa": "در کودکی خیلی لاغر بودم و کم غذا می‌خوردم."
+   },
+   {
+    "lv": "B1",
+    "it": "Il medico mi ha consigliato di mangiare carne [magra] e più verdura.",
+    "en": "The doctor advised me to eat lean meat and more vegetables.",
+    "de": "Der Arzt hat mir geraten, mageres Fleisch und mehr Gemüse zu essen.",
+    "fa": "دکتر به من توصیه کرد گوشت کم‌چرب و سبزیجات بیشتری بخورم."
+   }
+  ],
+  "fam": [
+   [
+    "dimagrire",
+    "to lose weight",
+    "abnehmen",
+    "لاغر شدن"
+   ],
+   [
+    "la carne magra",
+    "lean meat",
+    "das magere Fleisch",
+    "گوشت کم‌چرب"
+   ],
+   [
+    "snello",
+    "slim",
+    "schlank",
+    "خوش‌اندام، باریک‌اندام"
+   ]
+  ],
+  "tip": {
+   "en": "“Magro” is neutral or a little negative; “snello” is a compliment. German “mager” is similar but sounds stronger.",
+   "de": "„Magro“ ist neutral oder leicht negativ, „snello“ ist ein Kompliment. Deutsch „mager“ klingt bei Menschen stärker als „magro“."
+  },
+  "adj": [
+   [
+    "m",
+    "magro",
+    "magri"
+   ],
+   [
+    "f",
+    "magra",
+    "magre"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein dünner Mann"
+   ],
+   [
+    "f",
+    "eine dünne Frau"
+   ],
+   [
+    "n",
+    "ein dünnes Kind"
+   ]
+  ],
+  "de_comp": "dünn, dünner, am dünnsten"
+ },
+ {
+  "id": "grasso",
+  "lv": "A2",
+  "topic": "Describing things",
+  "w": "grasso",
+  "w2": "grassa",
+  "say": "gràs·so",
+  "pos": "adjective",
+  "en": "fat, fatty",
+  "de": "dick, fett",
+  "fa": "چاق، چرب",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Il gatto di Paolo è molto [grasso].",
+    "en": "Paolo's cat is very fat.",
+    "de": "Paolos Kater ist sehr dick.",
+    "fa": "گربه‌ی پائولو خیلی چاق است."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "La carne era troppo [grassa] e non l'ho finita.",
+    "en": "The meat was too fatty and I didn't finish it.",
+    "de": "Das Fleisch war zu fett und ich habe es nicht aufgegessen.",
+    "fa": "گوشت زیادی چرب بود و تمامش نکردم."
+   },
+   {
+    "lv": "B1",
+    "it": "Dovresti evitare i cibi [grassi] finché non stai meglio.",
+    "en": "You should avoid fatty foods until you feel better.",
+    "de": "Du solltest fettes Essen meiden, bis es dir besser geht.",
+    "fa": "بهتر است تا وقتی حالت خوب نشده، غذاهای چرب نخوری."
+   }
+  ],
+  "fam": [
+   [
+    "il grasso",
+    "fat",
+    "das Fett",
+    "چربی"
+   ],
+   [
+    "ingrassare",
+    "to put on weight",
+    "zunehmen",
+    "چاق شدن"
+   ],
+   [
+    "il martedì grasso",
+    "Shrove Tuesday",
+    "der Faschingsdienstag",
+    "سه‌شنبه‌ی کارناوال"
+   ]
+  ],
+  "tip": {
+   "en": "For people “grasso” can hurt. Italians often soften it: “robusto”, “in carne” or “un po' sovrappeso”.",
+   "de": "Bei Menschen kann „grasso“ verletzen. Man sagt es oft sanfter: „robusto“, „in carne“ oder „un po' sovrappeso“."
+  },
+  "adj": [
+   [
+    "m",
+    "grasso",
+    "grassi"
+   ],
+   [
+    "f",
+    "grassa",
+    "grasse"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein dicker Kater"
+   ],
+   [
+    "f",
+    "eine fette Wurst"
+   ],
+   [
+    "n",
+    "ein fettes Essen"
+   ]
+  ],
+  "de_comp": "dick, dicker, am dicksten"
+ },
+ {
+  "id": "biondo",
+  "lv": "A2",
+  "topic": "Describing things",
+  "w": "biondo",
+  "w2": "bionda",
+  "say": "bión·do",
+  "pos": "adjective",
+  "en": "blond, fair-haired",
+  "de": "blond",
+  "fa": "بور، بلوند",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Mia sorella è [bionda] e ha gli occhi verdi.",
+    "en": "My sister is blonde and has green eyes.",
+    "de": "Meine Schwester ist blond und hat grüne Augen.",
+    "fa": "خواهرم بور است و چشم‌های سبز دارد."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Da piccolo avevo i capelli [biondi], ora sono castani.",
+    "en": "When I was little I had blond hair, now it's brown.",
+    "de": "Als kleiner Junge hatte ich blonde Haare, jetzt sind sie braun.",
+    "fa": "بچه که بودم موهایم بور بود، حالا قهوه‌ای است."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Il ragazzo [biondo] che hai salutato è il figlio del mio capo.",
+    "en": "The blond boy you said hello to is my boss's son.",
+    "de": "Der blonde Junge, den du gegrüßt hast, ist der Sohn meines Chefs.",
+    "fa": "پسر موبوری که به او سلام کردی پسر رئیسم است."
+   }
+  ],
+  "fam": [
+   [
+    "i capelli biondi",
+    "blond hair",
+    "die blonden Haare",
+    "موهای بور"
+   ],
+   [
+    "la birra bionda",
+    "lager",
+    "das helle Bier",
+    "آبجوی روشن"
+   ],
+   [
+    "bruno",
+    "dark-haired",
+    "dunkelhaarig",
+    "موتیره"
+   ]
+  ],
+  "tip": {
+   "en": "“Capelli” is plural in Italian, so the colour is plural too: “capelli biondi”. A “birra bionda” is a light-coloured beer.",
+   "de": "„Capelli“ steht im Plural, also auch die Farbe: „capelli biondi“. Eine „birra bionda“ ist ein helles Bier."
+  },
+  "adj": [
+   [
+    "m",
+    "biondo",
+    "biondi"
+   ],
+   [
+    "f",
+    "bionda",
+    "bionde"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein blonder Junge"
+   ],
+   [
+    "f",
+    "eine blonde Frau"
+   ],
+   [
+    "n",
+    "ein blondes Mädchen"
+   ]
+  ],
+  "de_comp": "blond, blonder, am blondesten"
+ },
+ {
+  "id": "castano",
+  "lv": "A2",
+  "topic": "Describing things",
+  "w": "castano",
+  "w2": "castana",
+  "say": "ca·stà·no",
+  "pos": "adjective",
+  "en": "brown (hair or eyes)",
+  "de": "braun, kastanienbraun",
+  "fa": "قهوه‌ای (مو یا چشم)",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Davide ha gli occhi [castani].",
+    "en": "Davide has brown eyes.",
+    "de": "Davide hat braune Augen.",
+    "fa": "داویده چشم‌های قهوه‌ای دارد."
+   },
+   {
+    "lv": "A2",
+    "it": "Prima ero bionda, adesso ho i capelli [castani].",
+    "en": "I used to be blonde, now I have brown hair.",
+    "de": "Früher war ich blond, jetzt habe ich braune Haare.",
+    "fa": "قبلاً موهایم بور بود، حالا قهوه‌ای است."
+   },
+   {
+    "lv": "B1",
+    "it": "La ragazza [castana] che parla con Paolo studia medicina a Pisa.",
+    "en": "The brown-haired girl talking to Paolo is studying medicine in Pisa.",
+    "de": "Die braunhaarige junge Frau, die mit Paolo spricht, studiert in Pisa Medizin.",
+    "fa": "دختر موقهوه‌ای که با پائولو حرف می‌زند در پیزا پزشکی می‌خواند."
+   }
+  ],
+  "fam": [
+   [
+    "la castagna",
+    "chestnut",
+    "die Kastanie",
+    "شاه‌بلوط"
+   ],
+   [
+    "marrone",
+    "brown (objects)",
+    "braun (Dinge)",
+    "قهوه‌ای (اشیا)"
+   ],
+   [
+    "castano chiaro",
+    "light brown",
+    "hellbraun",
+    "قهوه‌ای روشن"
+   ]
+  ],
+  "tip": {
+   "en": "Use “castano” for hair and “marrone” for things such as shoes or bags. For eyes both are possible.",
+   "de": "„Castano“ sagt man bei Haaren, „marrone“ bei Dingen wie Schuhen oder Taschen. Bei Augen geht beides."
+  },
+  "adj": [
+   [
+    "m",
+    "castano",
+    "castani"
+   ],
+   [
+    "f",
+    "castana",
+    "castane"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein brauner Bart"
+   ],
+   [
+    "f",
+    "eine braune Haarfarbe"
+   ],
+   [
+    "n",
+    "ein braunes Auge"
+   ]
+  ],
+  "de_comp": ""
+ },
+ {
+  "id": "riccio",
+  "lv": "A2",
+  "topic": "Describing things",
+  "w": "riccio",
+  "w2": "riccia",
+  "say": "rìc·cio",
+  "pos": "adjective",
+  "en": "curly",
+  "de": "lockig",
+  "fa": "فر، مجعد",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Leila ha i capelli neri e [ricci].",
+    "en": "Leila has black, curly hair.",
+    "de": "Leila hat schwarze, lockige Haare.",
+    "fa": "لیلا موهای سیاه و فر دارد."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Mio nonno da giovane era [riccio] e aveva i baffi.",
+    "en": "When he was young my grandfather had curly hair and a moustache.",
+    "de": "Mein Opa hatte als junger Mann Locken und einen Schnurrbart.",
+    "fa": "پدربزرگم در جوانی موهایش فر بود و سبیل داشت."
+   },
+   {
+    "lv": "B1",
+    "it": "Con questa umidità i miei capelli diventano ancora più [ricci].",
+    "en": "With this humidity my hair gets even curlier.",
+    "de": "Bei dieser Feuchtigkeit werden meine Haare noch lockiger.",
+    "fa": "با این رطوبت موهایم فرتر هم می‌شود."
+   }
+  ],
+  "fam": [
+   [
+    "il riccio",
+    "curl; hedgehog",
+    "die Locke; der Igel",
+    "فر مو؛ جوجه‌تیغی"
+   ],
+   [
+    "il riccio di mare",
+    "sea urchin",
+    "der Seeigel",
+    "توتیای دریایی"
+   ],
+   [
+    "liscio",
+    "straight, smooth",
+    "glatt",
+    "صاف"
+   ]
+  ],
+  "tip": {
+   "en": "“Il riccio” as a noun is a curl, but also a hedgehog. You can say “è riccio” of a person: he has curly hair.",
+   "de": "„Il riccio“ als Nomen ist eine Locke, aber auch ein Igel. Man kann von einer Person sagen „è riccio“: Er hat lockige Haare."
+  },
+  "adj": [
+   [
+    "m",
+    "riccio",
+    "ricci"
+   ],
+   [
+    "f",
+    "riccia",
+    "ricce"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein lockiger Junge"
+   ],
+   [
+    "f",
+    "eine lockige Frau"
+   ],
+   [
+    "n",
+    "ein lockiges Kind"
+   ]
+  ],
+  "de_comp": "lockig, lockiger, am lockigsten"
+ },
+ {
+  "id": "calvo",
+  "lv": "A2",
+  "topic": "Describing things",
+  "w": "calvo",
+  "w2": "calva",
+  "say": "càl·vo",
+  "pos": "adjective",
+  "en": "bald",
+  "de": "kahl, glatzköpfig",
+  "fa": "کچل، تاس",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Mio padre è [calvo] e porta gli occhiali.",
+    "en": "My father is bald and wears glasses.",
+    "de": "Mein Vater hat eine Glatze und trägt eine Brille.",
+    "fa": "پدرم کچل است و عینک می‌زند."
+   },
+   {
+    "lv": "A2",
+    "it": "Mio marito è diventato [calvo] a trent'anni.",
+    "en": "My husband went bald at thirty.",
+    "de": "Mein Mann hat mit dreißig eine Glatze bekommen.",
+    "fa": "شوهرم در سی‌سالگی کچل شد."
+   },
+   {
+    "lv": "B1",
+    "it": "Nel quadro si vede un uomo [calvo] che legge una lettera.",
+    "en": "In the painting you can see a bald man reading a letter.",
+    "de": "Auf dem Bild sieht man einen kahlköpfigen Mann, der einen Brief liest.",
+    "fa": "در تابلو مرد کچلی دیده می‌شود که نامه‌ای می‌خواند."
+   }
+  ],
+  "fam": [
+   [
+    "la calvizie",
+    "baldness",
+    "die Kahlheit",
+    "کچلی، طاسی"
+   ],
+   [
+    "pelato",
+    "bald, shaven-headed",
+    "glatzköpfig",
+    "کچل، سر تراشیده"
+   ],
+   [
+    "perdere i capelli",
+    "to lose one's hair",
+    "Haare verlieren",
+    "ریختن مو"
+   ]
+  ],
+  "tip": {
+   "en": "In everyday speech “pelato” is just as common. In the kitchen, though, “i pelati” are tinned peeled tomatoes!",
+   "de": "Im Alltag sagt man genauso oft „pelato“. In der Küche sind „i pelati“ aber geschälte Dosentomaten!"
+  },
+  "adj": [
+   [
+    "m",
+    "calvo",
+    "calvi"
+   ],
+   [
+    "f",
+    "calva",
+    "calve"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein glatzköpfiger Mann"
+   ],
+   [
+    "f",
+    "eine kahle Stelle"
+   ],
+   [
+    "n",
+    "ein kahles Haupt"
+   ]
+  ],
+  "de_comp": ""
+ },
+ {
+  "id": "muscoloso",
+  "lv": "A2",
+  "topic": "Describing things",
+  "w": "muscoloso",
+  "w2": "muscolosa",
+  "say": "mu·sco·ló·so",
+  "pos": "adjective",
+  "en": "muscular",
+  "de": "muskulös",
+  "fa": "عضلانی",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Mio cugino è alto e [muscoloso].",
+    "en": "My cousin is tall and muscular.",
+    "de": "Mein Cousin ist groß und muskulös.",
+    "fa": "پسرعمویم قدبلند و عضلانی است."
+   },
+   {
+    "lv": "A2",
+    "it": "La nuotatrice aveva le spalle larghe e [muscolose].",
+    "en": "The swimmer had broad, muscular shoulders.",
+    "de": "Die Schwimmerin hatte breite, muskulöse Schultern.",
+    "fa": "شناگر شانه‌های پهن و عضلانی داشت."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Vado in palestra per stare bene, non per diventare [muscoloso].",
+    "en": "I go to the gym to feel good, not to become muscular.",
+    "de": "Ich gehe ins Fitnessstudio, um mich wohlzufühlen, nicht um muskulös zu werden.",
+    "fa": "برای اینکه حالم خوب باشد باشگاه می‌روم، نه برای اینکه عضلانی شوم."
+   }
+  ],
+  "fam": [
+   [
+    "il muscolo",
+    "muscle",
+    "der Muskel",
+    "عضله"
+   ],
+   [
+    "la palestra",
+    "gym",
+    "das Fitnessstudio",
+    "باشگاه ورزشی"
+   ],
+   [
+    "forte",
+    "strong",
+    "stark",
+    "قوی"
+   ]
+  ],
+  "tip": {
+   "en": "The ending -oso means “full of”: muscoloso, famoso, pericoloso. It often matches German -ig, -lich or -ös.",
+   "de": "Die Endung -oso heißt „voll von“: muscoloso, famoso, pericoloso. Im Deutschen entspricht ihr oft -ig, -lich oder -ös."
+  },
+  "adj": [
+   [
+    "m",
+    "muscoloso",
+    "muscolosi"
+   ],
+   [
+    "f",
+    "muscolosa",
+    "muscolose"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein muskulöser Mann"
+   ],
+   [
+    "f",
+    "eine muskulöse Frau"
+   ],
+   [
+    "n",
+    "ein muskulöses Bein"
+   ]
+  ],
+  "de_comp": "muskulös, muskulöser, am muskulösesten"
+ },
+ {
+  "id": "rumore",
+  "lv": "A2",
+  "topic": "Describing things",
+  "w": "il rumore",
+  "say": "ru·mó·re",
+  "pos": "noun",
+  "en": "noise, sound",
+  "de": "das Geräusch, der Lärm",
+  "fa": "صدا، سروصدا",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "I bambini fanno troppo [rumore].",
+    "en": "The children are making too much noise.",
+    "de": "Die Kinder machen zu viel Lärm.",
+    "fa": "بچه‌ها خیلی سروصدا می‌کنند."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Stanotte ho sentito uno strano [rumore] in cucina.",
+    "en": "Last night I heard a strange noise in the kitchen.",
+    "de": "Heute Nacht habe ich ein seltsames Geräusch in der Küche gehört.",
+    "fa": "دیشب صدای عجیبی از آشپزخانه شنیدم."
+   },
+   {
+    "lv": "B1",
+    "it": "Abbiamo cambiato casa perché non sopportavamo più il [rumore] del traffico.",
+    "en": "We moved because we couldn't stand the traffic noise any more.",
+    "de": "Wir sind umgezogen, weil wir den Verkehrslärm nicht mehr ertragen haben.",
+    "fa": "خانه‌مان را عوض کردیم چون دیگر سروصدای ماشین‌ها را تحمل نمی‌کردیم."
+   }
+  ],
+  "fam": [
+   [
+    "rumoroso",
+    "noisy",
+    "laut",
+    "پرسروصدا"
+   ],
+   [
+    "fare rumore",
+    "to make noise",
+    "Lärm machen",
+    "سروصدا کردن"
+   ],
+   [
+    "il silenzio",
+    "silence",
+    "die Stille",
+    "سکوت"
+   ]
+  ],
+  "tip": {
+   "en": "“Rumore” covers any noise, soft or loud. It does not mean “rumour”: that is “una voce” or “un pettegolezzo”.",
+   "de": "„Rumore“ ist jedes Geräusch, leise oder laut. Ein Gerücht heißt dagegen „una voce“ oder „un pettegolezzo“."
+  },
+  "it": [
+   [
+    "m",
+    "il rumore",
+    "i rumori",
+    "un rumore"
+   ]
+  ],
+  "de_f": [
+   [
+    "n",
+    "das Geräusch",
+    "die Geräusche",
+    "ein Geräusch"
+   ],
+   [
+    "m",
+    "der Lärm",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "silenzioso",
+  "lv": "A2",
+  "topic": "Describing things",
+  "w": "silenzioso",
+  "w2": "silenziosa",
+  "say": "si·len·zió·so",
+  "pos": "adjective",
+  "en": "silent, quiet",
+  "de": "still, leise",
+  "fa": "ساکت، بی‌صدا",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "La biblioteca è un posto [silenzioso].",
+    "en": "The library is a quiet place.",
+    "de": "Die Bibliothek ist ein stiller Ort.",
+    "fa": "کتابخانه جای ساکتی است."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Abbiamo comprato una lavastoviglie molto [silenziosa].",
+    "en": "We bought a very quiet dishwasher.",
+    "de": "Wir haben eine sehr leise Spülmaschine gekauft.",
+    "fa": "یک ماشین ظرفشویی خیلی بی‌صدا خریدیم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Di notte le strade diventano così [silenziose] che si sente il fiume.",
+    "en": "At night the streets become so quiet that you can hear the river.",
+    "de": "Nachts werden die Straßen so still, dass man den Fluss hört.",
+    "fa": "شب‌ها خیابان‌ها آن‌قدر ساکت می‌شوند که صدای رودخانه شنیده می‌شود."
+   }
+  ],
+  "fam": [
+   [
+    "il silenzio",
+    "silence",
+    "die Stille",
+    "سکوت"
+   ],
+   [
+    "in silenzio",
+    "in silence",
+    "schweigend",
+    "در سکوت"
+   ],
+   [
+    "rumoroso",
+    "noisy",
+    "laut",
+    "پرسروصدا"
+   ]
+  ],
+  "tip": {
+   "en": "For “quiet” in the sense of calm, use “tranquillo”: “una zona tranquilla”. “Silenzioso” is about having no sound.",
+   "de": "Für „ruhig“ im Sinn von entspannt sagt man „tranquillo“: „una zona tranquilla“. „Silenzioso“ heißt: ohne Geräusche."
+  },
+  "adj": [
+   [
+    "m",
+    "silenzioso",
+    "silenziosi"
+   ],
+   [
+    "f",
+    "silenziosa",
+    "silenziose"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein stiller Ort"
+   ],
+   [
+    "f",
+    "eine stille Straße"
+   ],
+   [
+    "n",
+    "ein stilles Haus"
+   ]
+  ],
+  "de_comp": "still, stiller, am stillsten"
+ },
+ {
+  "id": "pericoloso",
+  "lv": "A2",
+  "topic": "Describing things",
+  "w": "pericoloso",
+  "w2": "pericolosa",
+  "say": "pe·ri·co·ló·so",
+  "pos": "adjective",
+  "en": "dangerous",
+  "de": "gefährlich",
+  "fa": "خطرناک",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Questa strada è [pericolosa] di notte.",
+    "en": "This road is dangerous at night.",
+    "de": "Diese Straße ist nachts gefährlich.",
+    "fa": "این جاده شب‌ها خطرناک است."
+   },
+   {
+    "lv": "A2",
+    "it": "Mio figlio voleva fare uno sport [pericoloso], ma ho detto di no.",
+    "en": "My son wanted to do a dangerous sport, but I said no.",
+    "de": "Mein Sohn wollte eine gefährliche Sportart machen, aber ich habe Nein gesagt.",
+    "fa": "پسرم می‌خواست یک ورزش خطرناک انجام دهد، ولی گفتم نه."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Non pensavo che fosse così [pericoloso] nuotare in questo fiume.",
+    "en": "I didn't think it was so dangerous to swim in this river.",
+    "de": "Ich hätte nicht gedacht, dass es so gefährlich ist, in diesem Fluss zu schwimmen.",
+    "fa": "فکر نمی‌کردم شنا کردن در این رودخانه این‌قدر خطرناک باشد."
+   }
+  ],
+  "fam": [
+   [
+    "il pericolo",
+    "danger",
+    "die Gefahr",
+    "خطر"
+   ],
+   [
+    "pericolosamente",
+    "dangerously",
+    "gefährlich",
+    "به‌طور خطرناکی"
+   ],
+   [
+    "sicuro",
+    "safe",
+    "sicher",
+    "امن"
+   ]
+  ],
+  "tip": {
+   "en": "After “è pericoloso” use the infinitive without a preposition: “è pericoloso guidare stanchi”.",
+   "de": "Nach „è pericoloso“ folgt der Infinitiv ohne Präposition: „è pericoloso guidare stanchi“."
+  },
+  "adj": [
+   [
+    "m",
+    "pericoloso",
+    "pericolosi"
+   ],
+   [
+    "f",
+    "pericolosa",
+    "pericolose"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein gefährlicher Weg"
+   ],
+   [
+    "f",
+    "eine gefährliche Kurve"
+   ],
+   [
+    "n",
+    "ein gefährliches Tier"
+   ]
+  ],
+  "de_comp": "gefährlich, gefährlicher, am gefährlichsten"
+ },
+ {
+  "id": "sicuro",
+  "lv": "A2",
+  "topic": "Describing things",
+  "w": "sicuro",
+  "w2": "sicura",
+  "say": "si·cù·ro",
+  "pos": "adjective",
+  "en": "sure, safe",
+  "de": "sicher",
+  "fa": "مطمئن، امن",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Sei [sicura] che il museo è aperto?",
+    "en": "Are you sure the museum is open?",
+    "de": "Bist du sicher, dass das Museum geöffnet ist?",
+    "fa": "مطمئنی که موزه باز است؟"
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Abbiamo lasciato le valigie in un posto [sicuro].",
+    "en": "We left the suitcases in a safe place.",
+    "de": "Wir haben die Koffer an einem sicheren Ort gelassen.",
+    "fa": "چمدان‌ها را در جای امنی گذاشتیم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Non sono [sicuro] che lui abbia capito quello che volevo dire.",
+    "en": "I'm not sure he understood what I meant.",
+    "de": "Ich bin nicht sicher, ob er verstanden hat, was ich sagen wollte.",
+    "fa": "مطمئن نیستم منظورم را فهمیده باشد."
+   }
+  ],
+  "fam": [
+   [
+    "la sicurezza",
+    "safety, security",
+    "die Sicherheit",
+    "امنیت، ایمنی"
+   ],
+   [
+    "sicuramente",
+    "surely, certainly",
+    "sicherlich",
+    "حتماً، مطمئناً"
+   ],
+   [
+    "di sicuro",
+    "for sure",
+    "ganz bestimmt",
+    "قطعاً"
+   ]
+  ],
+  "tip": {
+   "en": "Like German “sicher”, it means both “sure” and “safe”. After “non sono sicuro che” use the subjunctive.",
+   "de": "Wie „sicher“ bedeutet es „überzeugt“ und „ungefährlich“. Nach „non sono sicuro che“ steht der Congiuntivo."
+  },
+  "adj": [
+   [
+    "m",
+    "sicuro",
+    "sicuri"
+   ],
+   [
+    "f",
+    "sicura",
+    "sicure"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein sicherer Ort"
+   ],
+   [
+    "f",
+    "eine sichere Stadt"
+   ],
+   [
+    "n",
+    "ein sicheres Auto"
+   ]
+  ],
+  "de_comp": "sicher, sicherer, am sichersten"
+ },
+ {
+  "id": "semplice",
+  "lv": "A2",
+  "topic": "Describing things",
+  "w": "semplice",
+  "say": "sém·pli·ce",
+  "pos": "adjective",
+  "en": "simple, easy",
+  "de": "einfach, schlicht",
+  "fa": "ساده، آسان",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Questa ricetta è molto [semplice].",
+    "en": "This recipe is very simple.",
+    "de": "Dieses Rezept ist sehr einfach.",
+    "fa": "این دستور پخت خیلی ساده است."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Il professore ha fatto due domande [semplici].",
+    "en": "The teacher asked two simple questions.",
+    "de": "Der Lehrer hat zwei einfache Fragen gestellt.",
+    "fa": "استاد دو سؤال ساده پرسید."
+   },
+   {
+    "lv": "B1",
+    "it": "Se lui spiegasse le cose in modo più [semplice], lo capirebbero tutti.",
+    "en": "If he explained things more simply, everyone would understand him.",
+    "de": "Wenn er die Dinge einfacher erklären würde, würden ihn alle verstehen.",
+    "fa": "اگر او مسائل را ساده‌تر توضیح می‌داد، همه حرفش را می‌فهمیدند."
+   }
+  ],
+  "fam": [
+   [
+    "semplicemente",
+    "simply",
+    "einfach",
+    "به‌سادگی، صرفاً"
+   ],
+   [
+    "la semplicità",
+    "simplicity",
+    "die Einfachheit",
+    "سادگی"
+   ],
+   [
+    "semplificare",
+    "to simplify",
+    "vereinfachen",
+    "ساده کردن"
+   ]
+  ],
+  "tip": {
+   "en": "Position matters: “una semplice domanda” is just a question, “una domanda semplice” is an easy one.",
+   "de": "Die Stellung ist wichtig: „una semplice domanda“ ist nur eine Frage, „una domanda semplice“ ist eine leichte Frage."
+  },
+  "adj": [
+   [
+    "mf",
+    "semplice",
+    "semplici"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein einfacher Satz"
+   ],
+   [
+    "f",
+    "eine einfache Frage"
+   ],
+   [
+    "n",
+    "ein einfaches Rezept"
+   ]
+  ],
+  "de_comp": "einfach, einfacher, am einfachsten"
+ },
+ {
+  "id": "complicato",
+  "lv": "A2",
+  "topic": "Describing things",
+  "w": "complicato",
+  "w2": "complicata",
+  "say": "com·pli·cà·to",
+  "pos": "adjective",
+  "en": "complicated",
+  "de": "kompliziert",
+  "fa": "پیچیده",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Questo gioco è troppo [complicato] per me.",
+    "en": "This game is too complicated for me.",
+    "de": "Dieses Spiel ist mir zu kompliziert.",
+    "fa": "این بازی برای من زیادی پیچیده است."
+   },
+   {
+    "lv": "A2",
+    "it": "Le istruzioni erano così [complicate] che ho chiamato mia figlia.",
+    "en": "The instructions were so complicated that I called my daughter.",
+    "de": "Die Anleitung war so kompliziert, dass ich meine Tochter angerufen habe.",
+    "fa": "دستورالعمل آن‌قدر پیچیده بود که به دخترم زنگ زدم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Tra noi la situazione è più [complicata] di quanto sembri.",
+    "en": "The situation between us is more complicated than it seems.",
+    "de": "Die Situation zwischen uns ist komplizierter, als sie scheint.",
+    "fa": "وضعیت بین ما پیچیده‌تر از آن است که به نظر می‌رسد."
+   }
+  ],
+  "fam": [
+   [
+    "complicare",
+    "to complicate",
+    "komplizieren",
+    "پیچیده کردن"
+   ],
+   [
+    "la complicazione",
+    "complication",
+    "die Komplikation",
+    "پیچیدگی، عارضه"
+   ],
+   [
+    "semplice",
+    "simple",
+    "einfach",
+    "ساده"
+   ]
+  ],
+  "tip": {
+   "en": "“È complicato” is also a polite way to avoid a long explanation, just like “it's complicated”.",
+   "de": "„È complicato“ sagt man auch höflich, wenn man nicht viel erklären möchte, genau wie „es ist kompliziert“."
+  },
+  "adj": [
+   [
+    "m",
+    "complicato",
+    "complicati"
+   ],
+   [
+    "f",
+    "complicata",
+    "complicate"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein komplizierter Fall"
+   ],
+   [
+    "f",
+    "eine komplizierte Frage"
+   ],
+   [
+    "n",
+    "ein kompliziertes Problem"
+   ]
+  ],
+  "de_comp": "kompliziert, komplizierter, am kompliziertesten"
+ },
+ {
+  "id": "tipico",
+  "lv": "A2",
+  "topic": "Describing things",
+  "w": "tipico",
+  "w2": "tipica",
+  "say": "tì·pi·co",
+  "pos": "adjective",
+  "en": "typical, traditional",
+  "de": "typisch",
+  "fa": "سنتی، مخصوصِ یک جا",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "La polenta è un piatto [tipico] del nord.",
+    "en": "Polenta is a typical northern dish.",
+    "de": "Polenta ist ein typisches Gericht aus dem Norden.",
+    "fa": "پولنتا یک غذای سنتی شمال ایتالیاست."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "In vacanza abbiamo provato tutti i dolci [tipici] siciliani.",
+    "en": "On holiday we tried all the typical Sicilian desserts.",
+    "de": "Im Urlaub haben wir alle typischen sizilianischen Süßspeisen probiert.",
+    "fa": "در تعطیلات همه‌ی شیرینی‌های سنتی سیسیل را امتحان کردیم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Arrivare tardi e poi scusarsi con un sorriso è [tipico] di lui.",
+    "en": "Arriving late and then apologising with a smile is typical of him.",
+    "de": "Zu spät kommen und sich dann mit einem Lächeln entschuldigen, das ist typisch für ihn.",
+    "fa": "دیر آمدن و بعد با لبخند عذرخواهی کردن از عادت‌های همیشگی اوست."
+   }
+  ],
+  "fam": [
+   [
+    "tipicamente",
+    "typically",
+    "typischerweise",
+    "به‌طور معمول"
+   ],
+   [
+    "il tipo",
+    "type, kind; guy",
+    "der Typ",
+    "نوع؛ طرف، یارو"
+   ],
+   [
+    "il piatto tipico",
+    "traditional local dish",
+    "das typische Gericht",
+    "غذای محلی"
+   ]
+  ],
+  "tip": {
+   "en": "Plural: masculine “tipici” (soft c), feminine “tipiche” (hard k). “Typical of” is “tipico di”, not “per”.",
+   "de": "Plural: maskulin „tipici“ (weiches c), feminin „tipiche“ (hartes k). „Typisch für“ heißt „tipico di“, nicht „per“."
+  },
+  "adj": [
+   [
+    "m",
+    "tipico",
+    "tipici"
+   ],
+   [
+    "f",
+    "tipica",
+    "tipiche"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein typischer Fehler"
+   ],
+   [
+    "f",
+    "eine typische Speise"
+   ],
+   [
+    "n",
+    "ein typisches Gericht"
+   ]
+  ],
+  "de_comp": "typisch, typischer, am typischsten"
+ },
+ {
+  "id": "internazionale",
+  "lv": "A2",
+  "topic": "Describing things",
+  "w": "internazionale",
+  "say": "in·ter·na·zio·nà·le",
+  "pos": "adjective",
+  "en": "international",
+  "de": "international",
+  "fa": "بین‌المللی",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Lavoro in una scuola [internazionale].",
+    "en": "I work at an international school.",
+    "de": "Ich arbeite an einer internationalen Schule.",
+    "fa": "من در یک مدرسه‌ی بین‌المللی کار می‌کنم."
+   },
+   {
+    "lv": "A2",
+    "it": "A Torino siamo andate a un festival [internazionale] del cinema.",
+    "en": "In Turin we went to an international film festival.",
+    "de": "In Turin waren wir auf einem internationalen Filmfestival.",
+    "fa": "در تورین به یک جشنواره‌ی بین‌المللی فیلم رفتیم."
+   },
+   {
+    "lv": "B1",
+    "it": "Vorrei lavorare per un'organizzazione [internazionale] che si occupi di ambiente.",
+    "en": "I'd like to work for an international organisation that deals with the environment.",
+    "de": "Ich würde gern für eine internationale Organisation arbeiten, die sich um die Umwelt kümmert.",
+    "fa": "دوست دارم برای یک سازمان بین‌المللی کار کنم که به محیط زیست می‌پردازد."
+   }
+  ],
+  "fam": [
+   [
+    "la nazione",
+    "nation",
+    "die Nation",
+    "ملت، کشور"
+   ],
+   [
+    "nazionale",
+    "national",
+    "national",
+    "ملی"
+   ],
+   [
+    "il volo internazionale",
+    "international flight",
+    "der Auslandsflug",
+    "پرواز خارجی"
+   ]
+  ],
+  "tip": {
+   "en": "The z is pronounced “ts”: na-tsio-NA-le. It has one form for masculine and feminine; the plural is “internazionali”.",
+   "de": "Das z spricht man wie „ts“: na-tsio-NA-le. Maskulin und feminin sind gleich, der Plural heißt „internazionali“."
+  },
+  "adj": [
+   [
+    "mf",
+    "internazionale",
+    "internazionali"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein internationaler Flughafen"
+   ],
+   [
+    "f",
+    "eine internationale Firma"
+   ],
+   [
+    "n",
+    "ein internationales Festival"
+   ]
+  ],
+  "de_comp": "international, internationaler, am internationalsten"
+ },
+ {
+  "id": "privato",
+  "lv": "A2",
+  "topic": "Describing things",
+  "w": "privato",
+  "w2": "privata",
+  "say": "pri·và·to",
+  "pos": "adjective",
+  "en": "private",
+  "de": "privat",
+  "fa": "خصوصی، شخصی",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Questa è una spiaggia [privata].",
+    "en": "This is a private beach.",
+    "de": "Das ist ein Privatstrand.",
+    "fa": "این یک ساحل خصوصی است."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Per l'esame ho preso alcune lezioni [private].",
+    "en": "I took some private lessons for the exam.",
+    "de": "Für die Prüfung habe ich ein paar Privatstunden genommen.",
+    "fa": "برای امتحان چند کلاس خصوصی گرفتم."
+   },
+   {
+    "lv": "B1",
+    "it": "Non parla mai della sua vita [privata] con i colleghi.",
+    "en": "She never talks about her private life with her colleagues.",
+    "de": "Sie spricht mit den Kollegen nie über ihr Privatleben.",
+    "fa": "هیچ‌وقت درباره‌ی زندگی شخصی‌اش با همکارانش حرف نمی‌زند."
+   }
+  ],
+  "fam": [
+   [
+    "la vita privata",
+    "private life",
+    "das Privatleben",
+    "زندگی شخصی"
+   ],
+   [
+    "in privato",
+    "in private",
+    "unter vier Augen",
+    "به‌طور خصوصی"
+   ],
+   [
+    "pubblico",
+    "public",
+    "öffentlich",
+    "عمومی"
+   ]
+  ],
+  "tip": {
+   "en": "German often makes one word where Italian uses noun + adjective: “Privatleben” is “vita privata”, “Privatstunde” is “lezione privata”.",
+   "de": "Wo das Deutsche ein Wort bildet, stehen im Italienischen Nomen und Adjektiv: Privatleben = „vita privata“, Privatstunde = „lezione privata“."
+  },
+  "adj": [
+   [
+    "m",
+    "privato",
+    "privati"
+   ],
+   [
+    "f",
+    "privata",
+    "private"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein privater Parkplatz"
+   ],
+   [
+    "f",
+    "eine private Schule"
+   ],
+   [
+    "n",
+    "ein privates Gespräch"
+   ]
+  ],
+  "de_comp": ""
+ },
+ {
+  "id": "forma",
+  "lv": "A2",
+  "topic": "Describing things",
+  "w": "la forma",
+  "say": "fór·ma",
+  "pos": "noun",
+  "en": "shape, form",
+  "de": "die Form",
+  "fa": "شکل، فرم",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Questo biscotto ha la [forma] di una stella.",
+    "en": "This biscuit is star-shaped.",
+    "de": "Dieser Keks hat die Form eines Sterns.",
+    "fa": "این بیسکویت به شکل ستاره است."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Da quando vado in piscina sono in ottima [forma].",
+    "en": "Since I started swimming I've been in great shape.",
+    "de": "Seit ich schwimmen gehe, bin ich in Topform.",
+    "fa": "از وقتی استخر می‌روم، بدنم کاملاً روی فرم است."
+   },
+   {
+    "lv": "B1",
+    "it": "In città si trovano nuove [forme] di trasporto, come i monopattini elettrici.",
+    "en": "In the city you can find new forms of transport, such as electric scooters.",
+    "de": "In der Stadt gibt es neue Formen von Verkehrsmitteln, zum Beispiel E-Scooter.",
+    "fa": "در شهر شکل‌های تازه‌ای از حمل‌ونقل پیدا می‌شود، مثل اسکوترهای برقی."
+   }
+  ],
+  "fam": [
+   [
+    "formare",
+    "to form",
+    "bilden, formen",
+    "تشکیل دادن"
+   ],
+   [
+    "essere in forma",
+    "to be fit",
+    "fit sein, in Form sein",
+    "روی فرم بودن"
+   ],
+   [
+    "il formaggio",
+    "cheese",
+    "der Käse",
+    "پنیر"
+   ]
+  ],
+  "tip": {
+   "en": "“Essere in forma” means to be fit. For a paper form to fill in, use “il modulo”, not “la forma”.",
+   "de": "„Essere in forma“ heißt fit sein. Ein Formular zum Ausfüllen ist aber „il modulo“, nicht „la forma“."
+  },
+  "it": [
+   [
+    "f",
+    "la forma",
+    "le forme",
+    "una forma"
+   ]
+  ],
+  "de_f": [
+   [
+    "f",
+    "die Form",
+    "die Formen",
+    "eine Form"
+   ]
+  ]
+ },
+ {
+  "id": "misura",
+  "lv": "A2",
+  "topic": "Describing things",
+  "w": "la misura",
+  "say": "mi·sù·ra",
+  "pos": "noun",
+  "en": "size, measurement, measure",
+  "de": "die Größe, das Maß, die Maßnahme",
+  "fa": "اندازه، سایز، اقدام",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Che [misura] ha questa camicia?",
+    "en": "What size is this shirt?",
+    "de": "Welche Größe hat dieses Hemd?",
+    "fa": "این پیراهن چه سایزی است؟"
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Ho preso le [misure] della finestra per le tende.",
+    "en": "I took the measurements of the window for the curtains.",
+    "de": "Ich habe das Fenster für die Vorhänge ausgemessen.",
+    "fa": "اندازه‌ی پنجره را برای پرده‌ها گرفتم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Il comune ha adottato nuove [misure] contro l'inquinamento.",
+    "en": "The city council has adopted new measures against pollution.",
+    "de": "Die Stadt hat neue Maßnahmen gegen die Umweltverschmutzung ergriffen.",
+    "fa": "شهرداری اقدامات تازه‌ای علیه آلودگی انجام داده است."
+   }
+  ],
+  "fam": [
+   [
+    "misurare",
+    "to measure",
+    "messen",
+    "اندازه گرفتن"
+   ],
+   [
+    "su misura",
+    "made to measure",
+    "maßgeschneidert",
+    "سفارشی، به اندازه‌ی شخص"
+   ],
+   [
+    "la taglia",
+    "clothes size",
+    "die Kleidergröße",
+    "سایز لباس"
+   ]
+  ],
+  "tip": {
+   "en": "For clothes sizes shops usually say “taglia”, for shoes “numero”. “Misura” is more general.",
+   "de": "Für Kleidergrößen sagt man im Laden meist „taglia“, für Schuhe „numero“. „Misura“ ist allgemeiner."
+  },
+  "it": [
+   [
+    "f",
+    "la misura",
+    "le misure",
+    "una misura"
+   ]
+  ],
+  "de_f": [
+   [
+    "f",
+    "die Größe",
+    "die Größen",
+    "eine Größe"
+   ],
+   [
+    "n",
+    "das Maß",
+    "die Maße",
+    "ein Maß"
+   ],
+   [
+    "f",
+    "die Maßnahme",
+    "die Maßnahmen",
+    "eine Maßnahme"
+   ]
+  ]
+ },
+ {
+  "id": "peso",
+  "lv": "A2",
+  "topic": "Describing things",
+  "w": "il peso",
+  "say": "pé·so",
+  "pos": "noun",
+  "en": "weight",
+  "de": "das Gewicht",
+  "fa": "وزن",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Qual è il [peso] di questa valigia?",
+    "en": "What is the weight of this suitcase?",
+    "de": "Welches Gewicht hat dieser Koffer?",
+    "fa": "وزن این چمدان چقدر است؟"
+   },
+   {
+    "lv": "A2",
+    "it": "Durante le vacanze ho preso un po' di [peso].",
+    "en": "I put on a bit of weight during the holidays.",
+    "de": "In den Ferien habe ich etwas zugenommen.",
+    "fa": "در تعطیلات کمی وزن اضافه کردم."
+   },
+   {
+    "lv": "B1",
+    "it": "Le sue parole hanno sempre avuto un grande [peso] in famiglia.",
+    "en": "Her words have always carried great weight in the family.",
+    "de": "Ihre Worte hatten in der Familie immer großes Gewicht.",
+    "fa": "حرف‌های او همیشه در خانواده وزن زیادی داشته است."
+   }
+  ],
+  "fam": [
+   [
+    "pesare",
+    "to weigh",
+    "wiegen",
+    "وزن کردن، وزن داشتن"
+   ],
+   [
+    "pesante",
+    "heavy",
+    "schwer",
+    "سنگین"
+   ],
+   [
+    "perdere peso",
+    "to lose weight",
+    "abnehmen",
+    "وزن کم کردن"
+   ]
+  ],
+  "tip": {
+   "en": "To say how heavy something is, the verb is easier: “pesa due chili”. “Fare pesi” means to lift weights at the gym.",
+   "de": "Um zu sagen, wie schwer etwas ist, nimmt man eher das Verb: „pesa due chili“. „Fare pesi“ heißt Gewichte stemmen."
+  },
+  "it": [
+   [
+    "m",
+    "il peso",
+    "i pesi",
+    "un peso"
+   ]
+  ],
+  "de_f": [
+   [
+    "n",
+    "das Gewicht",
+    "die Gewichte",
+    "ein Gewicht"
+   ]
+  ]
+ },
+ {
+  "id": "altezza",
+  "lv": "A2",
+  "topic": "Describing things",
+  "w": "l'altezza",
+  "say": "al·téz·za",
+  "pos": "noun",
+  "en": "height",
+  "de": "die Höhe, die Körpergröße",
+  "fa": "ارتفاع، قد",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "L'[altezza] di questo muro è due metri.",
+    "en": "The height of this wall is two metres.",
+    "de": "Die Höhe dieser Mauer beträgt zwei Meter.",
+    "fa": "ارتفاع این دیوار دو متر است."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Mi hanno chiesto il peso e l'[altezza].",
+    "en": "They asked me for my weight and height.",
+    "de": "Sie haben mich nach Gewicht und Größe gefragt.",
+    "fa": "وزن و قدم را پرسیدند."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Il sentiero arriva a un'[altezza] da cui si vede tutta la valle.",
+    "en": "The path reaches a height from which you can see the whole valley.",
+    "de": "Der Weg führt auf eine Höhe, von der man das ganze Tal sieht.",
+    "fa": "این مسیر به ارتفاعی می‌رسد که از آنجا تمام دره پیداست."
+   }
+  ],
+  "fam": [
+   [
+    "alto",
+    "tall, high",
+    "groß, hoch",
+    "بلند، قدبلند"
+   ],
+   [
+    "essere all'altezza",
+    "to be up to the task",
+    "der Aufgabe gewachsen sein",
+    "از عهده برآمدن"
+   ],
+   [
+    "la larghezza",
+    "width",
+    "die Breite",
+    "عرض"
+   ]
+  ],
+  "tip": {
+   "en": "Italian uses one word for the height of a wall and of a person. In conversation you say “sono alto un metro e ottanta”.",
+   "de": "Das Italienische hat ein Wort für die Höhe einer Mauer und die Größe eines Menschen. Im Gespräch sagt man „sono alto un metro e ottanta“."
+  },
+  "it": [
+   [
+    "f",
+    "l'altezza",
+    "le altezze",
+    "un'altezza"
+   ]
+  ],
+  "de_f": [
+   [
+    "f",
+    "die Höhe",
+    "die Höhen",
+    "eine Höhe"
+   ],
+   [
+    "f",
+    "die Körpergröße",
+    "die Körpergrößen",
+    "eine Körpergröße"
+   ]
+  ]
+ },
+ {
+  "id": "adatto",
+  "lv": "B1",
+  "topic": "Describing things",
+  "w": "adatto",
+  "w2": "adatta",
+  "say": "a·dàt·to",
+  "pos": "adjective",
+  "en": "suitable, right",
+  "de": "geeignet, passend",
+  "fa": "مناسب",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Questo film è [adatto] ai bambini.",
+    "en": "This film is suitable for children.",
+    "de": "Dieser Film ist für Kinder geeignet.",
+    "fa": "این فیلم برای بچه‌ها مناسب است."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Non avevo le scarpe [adatte] per camminare in montagna.",
+    "en": "I didn't have the right shoes for walking in the mountains.",
+    "de": "Ich hatte nicht die passenden Schuhe, um in den Bergen zu wandern.",
+    "fa": "کفش مناسبی برای پیاده‌روی در کوه نداشتم."
+   },
+   {
+    "lv": "B1",
+    "it": "Stiamo cercando una persona [adatta] che sappia lavorare in gruppo.",
+    "en": "We are looking for a suitable person who can work in a team.",
+    "de": "Wir suchen eine geeignete Person, die im Team arbeiten kann.",
+    "fa": "دنبال فرد مناسبی می‌گردیم که بتواند گروهی کار کند."
+   }
+  ],
+  "fam": [
+   [
+    "adattare",
+    "to adapt",
+    "anpassen",
+    "تطبیق دادن"
+   ],
+   [
+    "adattarsi",
+    "to adapt oneself",
+    "sich anpassen",
+    "خود را وفق دادن"
+   ],
+   [
+    "inadatto",
+    "unsuitable",
+    "ungeeignet",
+    "نامناسب"
+   ]
+  ],
+  "tip": {
+   "en": "“Suitable for” is “adatto a” or “adatto per”: “adatto ai principianti”. The adjective agrees with the thing, not with the person.",
+   "de": "„Geeignet für“ heißt „adatto a“ oder „adatto per“: „adatto ai principianti“. Das Adjektiv richtet sich nach der Sache, nicht nach der Person."
+  },
+  "adj": [
+   [
+    "m",
+    "adatto",
+    "adatti"
+   ],
+   [
+    "f",
+    "adatta",
+    "adatte"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein geeigneter Ort"
+   ],
+   [
+    "f",
+    "eine geeignete Person"
+   ],
+   [
+    "n",
+    "ein geeignetes Geschenk"
+   ]
+  ],
+  "de_comp": "geeignet, geeigneter, am geeignetsten"
+ },
+ {
+  "id": "adeguato",
+  "lv": "B1",
+  "topic": "Describing things",
+  "w": "adeguato",
+  "w2": "adeguata",
+  "say": "a·de·guà·to",
+  "pos": "adjective",
+  "en": "adequate, appropriate",
+  "de": "angemessen",
+  "fa": "مناسب، کافی",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Lo stipendio è [adeguato] al lavoro.",
+    "en": "The salary is appropriate for the job.",
+    "de": "Das Gehalt ist der Arbeit angemessen.",
+    "fa": "حقوق با کار متناسب است."
+   },
+   {
+    "lv": "A2",
+    "it": "Per la cena elegante ho cercato un vestito [adeguato].",
+    "en": "I looked for an appropriate dress for the formal dinner.",
+    "de": "Für das elegante Abendessen habe ich ein angemessenes Kleid gesucht.",
+    "fa": "برای شام رسمی دنبال لباس مناسبی گشتم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Senza una preparazione [adeguata] sarebbe difficile superare questo concorso.",
+    "en": "Without adequate preparation it would be hard to pass this competitive exam.",
+    "de": "Ohne angemessene Vorbereitung wäre es schwer, dieses Auswahlverfahren zu bestehen.",
+    "fa": "بدون آمادگی کافی، قبول شدن در این آزمون استخدامی سخت می‌بود."
+   }
+  ],
+  "fam": [
+   [
+    "adeguarsi",
+    "to adapt, to comply",
+    "sich anpassen",
+    "خود را هماهنگ کردن"
+   ],
+   [
+    "adeguatamente",
+    "adequately",
+    "angemessen",
+    "به‌طور مناسب"
+   ],
+   [
+    "inadeguato",
+    "inadequate",
+    "unangemessen, unzureichend",
+    "نامناسب، ناکافی"
+   ]
+  ],
+  "tip": {
+   "en": "More formal than “adatto”: it means “up to what is needed”. It takes “a”: “adeguato alla situazione”.",
+   "de": "Formeller als „adatto“: Es heißt „so, wie es nötig ist“. Es steht mit „a“: „adeguato alla situazione“."
+  },
+  "adj": [
+   [
+    "m",
+    "adeguato",
+    "adeguati"
+   ],
+   [
+    "f",
+    "adeguata",
+    "adeguate"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein angemessener Lohn"
+   ],
+   [
+    "f",
+    "eine angemessene Antwort"
+   ],
+   [
+    "n",
+    "ein angemessenes Gehalt"
+   ]
+  ],
+  "de_comp": "angemessen, angemessener, am angemessensten"
+ },
+ {
+  "id": "prezioso",
+  "lv": "B1",
+  "topic": "Describing things",
+  "w": "prezioso",
+  "w2": "preziosa",
+  "say": "pre·zió·so",
+  "pos": "adjective",
+  "en": "precious, valuable",
+  "de": "wertvoll, kostbar",
+  "fa": "باارزش، گران‌بها",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "L'acqua è un bene [prezioso].",
+    "en": "Water is a precious resource.",
+    "de": "Wasser ist ein kostbares Gut.",
+    "fa": "آب چیز باارزشی است."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Mia nonna mi ha dato dei consigli [preziosi].",
+    "en": "My grandmother gave me some valuable advice.",
+    "de": "Meine Großmutter hat mir wertvolle Ratschläge gegeben.",
+    "fa": "مادربزرگم نصیحت‌های باارزشی به من کرد."
+   },
+   {
+    "lv": "B1",
+    "it": "Senza il tuo [prezioso] aiuto non avrei mai finito in tempo.",
+    "en": "Without your valuable help I would never have finished on time.",
+    "de": "Ohne deine wertvolle Hilfe wäre ich nie rechtzeitig fertig geworden.",
+    "fa": "بدون کمک باارزش تو هرگز به‌موقع تمامش نمی‌کردم."
+   }
+  ],
+  "fam": [
+   [
+    "il prezzo",
+    "price",
+    "der Preis",
+    "قیمت"
+   ],
+   [
+    "la pietra preziosa",
+    "gemstone",
+    "der Edelstein",
+    "سنگ قیمتی"
+   ],
+   [
+    "apprezzare",
+    "to appreciate",
+    "schätzen",
+    "قدر دانستن"
+   ]
+  ],
+  "tip": {
+   "en": "It is about value, not cost: something expensive is “caro” or “costoso”. A piece of advice or a friend can be “prezioso”.",
+   "de": "Es geht um den Wert, nicht um den Preis: Etwas Teures ist „caro“ oder „costoso“. Auch ein Rat kann „prezioso“ sein."
+  },
+  "adj": [
+   [
+    "m",
+    "prezioso",
+    "preziosi"
+   ],
+   [
+    "f",
+    "preziosa",
+    "preziose"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein wertvoller Ring"
+   ],
+   [
+    "f",
+    "eine wertvolle Hilfe"
+   ],
+   [
+    "n",
+    "ein wertvolles Geschenk"
+   ]
+  ],
+  "de_comp": "wertvoll, wertvoller, am wertvollsten"
+ },
+ {
+  "id": "raro",
+  "lv": "B1",
+  "topic": "Describing things",
+  "w": "raro",
+  "w2": "rara",
+  "say": "rà·ro",
+  "pos": "adjective",
+  "en": "rare",
+  "de": "selten",
+  "fa": "کمیاب، نادر",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Questo fiore è molto [raro].",
+    "en": "This flower is very rare.",
+    "de": "Diese Blume ist sehr selten.",
+    "fa": "این گل خیلی کمیاب است."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Mio nonno collezionava francobolli [rari].",
+    "en": "My grandfather used to collect rare stamps.",
+    "de": "Mein Großvater sammelte seltene Briefmarken.",
+    "fa": "پدربزرگم تمبرهای کمیاب جمع می‌کرد."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "È [raro] che lui si arrabbi, ma stavolta aveva ragione.",
+    "en": "It's rare for him to get angry, but this time he was right.",
+    "de": "Es kommt selten vor, dass er wütend wird, aber diesmal hatte er recht.",
+    "fa": "کم پیش می‌آید عصبانی شود، ولی این بار حق داشت."
+   }
+  ],
+  "fam": [
+   [
+    "raramente",
+    "rarely",
+    "selten",
+    "به‌ندرت"
+   ],
+   [
+    "la rarità",
+    "rarity",
+    "die Seltenheit",
+    "کمیابی، چیز نادر"
+   ],
+   [
+    "comune",
+    "common",
+    "häufig, gewöhnlich",
+    "رایج، معمولی"
+   ]
+  ],
+  "tip": {
+   "en": "Use the subjunctive after “è raro che”. The adverb is “raramente”; German “selten” covers both adjective and adverb.",
+   "de": "Nach „è raro che“ steht der Congiuntivo. Das Adverb heißt „raramente“; deutsch „selten“ ist Adjektiv und Adverb zugleich."
+  },
+  "adj": [
+   [
+    "m",
+    "raro",
+    "rari"
+   ],
+   [
+    "f",
+    "rara",
+    "rare"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein seltener Vogel"
+   ],
+   [
+    "f",
+    "eine seltene Pflanze"
+   ],
+   [
+    "n",
+    "ein seltenes Tier"
+   ]
+  ],
+  "de_comp": "selten, seltener, am seltensten"
+ },
+ {
+  "id": "evidente",
+  "lv": "B1",
+  "topic": "Describing things",
+  "w": "evidente",
+  "say": "e·vi·dèn·te",
+  "pos": "adjective",
+  "en": "evident, clear",
+  "de": "offensichtlich, deutlich",
+  "fa": "آشکار، واضح",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Il problema è [evidente] a tutti.",
+    "en": "The problem is clear to everyone.",
+    "de": "Das Problem ist für alle offensichtlich.",
+    "fa": "مشکل برای همه واضح است."
+   },
+   {
+    "lv": "A2",
+    "it": "Era [evidente] che i bambini avevano sonno.",
+    "en": "It was clear that the children were sleepy.",
+    "de": "Es war offensichtlich, dass die Kinder müde waren.",
+    "fa": "معلوم بود که بچه‌ها خوابشان می‌آید."
+   },
+   {
+    "lv": "B1",
+    "it": "È [evidente] che qualcuno ha cancellato il messaggio prima che lo leggessi.",
+    "en": "It's clear that somebody deleted the message before I read it.",
+    "de": "Es ist offensichtlich, dass jemand die Nachricht gelöscht hat, bevor ich sie lesen konnte.",
+    "fa": "واضح است که کسی پیام را قبل از اینکه بخوانمش پاک کرده."
+   }
+  ],
+  "fam": [
+   [
+    "evidentemente",
+    "evidently, obviously",
+    "offensichtlich",
+    "ظاهراً، معلوم است که"
+   ],
+   [
+    "mettere in evidenza",
+    "to highlight",
+    "hervorheben",
+    "برجسته کردن"
+   ],
+   [
+    "l'evidenziatore",
+    "highlighter",
+    "der Textmarker",
+    "ماژیک هایلایت"
+   ]
+  ],
+  "tip": {
+   "en": "After “è evidente che” use the indicative, because it is a fact: “è evidente che ha ragione”.",
+   "de": "Nach „è evidente che“ steht der Indikativ, weil es eine Tatsache ist: „è evidente che ha ragione“."
+  },
+  "adj": [
+   [
+    "mf",
+    "evidente",
+    "evidenti"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein offensichtlicher Fehler"
+   ],
+   [
+    "f",
+    "eine offensichtliche Lüge"
+   ],
+   [
+    "n",
+    "ein offensichtliches Problem"
+   ]
+  ],
+  "de_comp": ""
+ }
+]

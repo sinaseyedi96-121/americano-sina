@@ -1,0 +1,242 @@
+[
+{
+"id": "edificio",
+"word": "edificio",
+"lv": "A2",
+"topic": "City and transport"
+},
+{
+"id": "torre",
+"word": "torre",
+"lv": "A2",
+"topic": "City and transport"
+},
+{
+"id": "castello",
+"word": "castello",
+"lv": "A2",
+"topic": "City and transport"
+},
+{
+"id": "monumento",
+"word": "monumento",
+"lv": "A2",
+"topic": "City and transport"
+},
+{
+"id": "fontana",
+"word": "fontana",
+"lv": "A2",
+"topic": "City and transport"
+},
+{
+"id": "comune",
+"word": "comune",
+"lv": "A2",
+"topic": "City and transport"
+},
+{
+"id": "ufficio-postale",
+"word": "ufficio postale",
+"lv": "A2",
+"topic": "City and transport"
+},
+{
+"id": "edicola",
+"word": "edicola",
+"lv": "A2",
+"topic": "City and transport"
+},
+{
+"id": "tabaccheria",
+"word": "tabaccheria",
+"lv": "A2",
+"topic": "City and transport"
+},
+{
+"id": "corsia",
+"word": "corsia",
+"lv": "B1",
+"topic": "City and transport"
+},
+{
+"id": "sorpasso",
+"word": "sorpasso",
+"lv": "B1",
+"topic": "City and transport"
+},
+{
+"id": "sorpassare",
+"word": "sorpassare",
+"lv": "B1",
+"topic": "City and transport"
+},
+{
+"id": "frenare",
+"word": "frenare",
+"lv": "B1",
+"topic": "City and transport"
+},
+{
+"id": "freno",
+"word": "freno",
+"lv": "B1",
+"topic": "City and transport"
+},
+{
+"id": "volante",
+"word": "volante",
+"lv": "B1",
+"topic": "City and transport"
+},
+{
+"id": "ruota",
+"word": "ruota",
+"lv": "B1",
+"topic": "City and transport"
+},
+{
+"id": "gomma-a-terra",
+"word": "gomma a terra",
+"lv": "B1",
+"topic": "City and transport"
+},
+{
+"id": "motore",
+"word": "motore",
+"lv": "B1",
+"topic": "City and transport"
+},
+{
+"id": "cintura-di-sicurezza",
+"word": "cintura di sicurezza",
+"lv": "B1",
+"topic": "City and transport"
+},
+{
+"id": "incidente-stradale",
+"word": "incidente stradale",
+"lv": "B1",
+"topic": "City and transport"
+},
+{
+"id": "multa",
+"word": "multa",
+"lv": "B1",
+"topic": "City and transport"
+},
+{
+"id": "limite-di-velocita",
+"word": "limite di velocità",
+"lv": "B1",
+"topic": "City and transport"
+},
+{
+"id": "senso-unico",
+"word": "senso unico",
+"lv": "B1",
+"topic": "City and transport"
+},
+{
+"id": "divieto",
+"word": "divieto",
+"lv": "B1",
+"topic": "City and transport"
+},
+{
+"id": "vietato",
+"word": "vietato",
+"lv": "B1",
+"topic": "City and transport"
+},
+{
+"id": "rotonda",
+"word": "rotonda",
+"lv": "B1",
+"topic": "City and transport"
+},
+{
+"id": "casello",
+"word": "casello",
+"lv": "B1",
+"topic": "City and transport"
+},
+{
+"id": "pedaggio",
+"word": "pedaggio",
+"lv": "B1",
+"topic": "City and transport"
+},
+{
+"id": "distributore",
+"word": "distributore",
+"lv": "B1",
+"topic": "City and transport"
+},
+{
+"id": "elettrica",
+"word": "elettrica",
+"lv": "B1",
+"topic": "City and transport"
+},
+{
+"id": "noleggiare",
+"word": "noleggiare",
+"lv": "B1",
+"topic": "City and transport"
+},
+{
+"id": "noleggio",
+"word": "noleggio",
+"lv": "B1",
+"topic": "City and transport"
+},
+{
+"id": "passeggero",
+"word": "passeggero",
+"lv": "B1",
+"topic": "City and transport"
+},
+{
+"id": "conducente",
+"word": "conducente",
+"lv": "B1",
+"topic": "City and transport"
+},
+{
+"id": "pedone",
+"word": "pedone",
+"lv": "B1",
+"topic": "City and transport"
+},
+{
+"id": "ciclista",
+"word": "ciclista",
+"lv": "B1",
+"topic": "City and transport"
+},
+{
+"id": "pista-ciclabile",
+"word": "pista ciclabile",
+"lv": "B1",
+"topic": "City and transport"
+},
+{
+"id": "mezzi-pubblici",
+"word": "mezzi pubblici",
+"lv": "B1",
+"topic": "City and transport"
+},
+{
+"id": "abbonamento",
+"word": "abbonamento",
+"lv": "B1",
+"topic": "City and transport"
+},
+{
+"id": "tangenziale",
+"word": "tangenziale",
+"lv": "B1",
+"topic": "City and transport"
+}
+]

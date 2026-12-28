@@ -1,0 +1,242 @@
+[
+{
+"id": "povero",
+"word": "povero",
+"lv": "B1",
+"topic": "Shopping and money"
+},
+{
+"id": "addebitare",
+"word": "addebitare",
+"lv": "B1",
+"topic": "Shopping and money"
+},
+{
+"id": "budget",
+"word": "budget",
+"lv": "B1",
+"topic": "Shopping and money"
+},
+{
+"id": "inflazione",
+"word": "inflazione",
+"lv": "B1",
+"topic": "Shopping and money"
+},
+{
+"id": "permettersi",
+"word": "permettersi",
+"lv": "B1",
+"topic": "Shopping and money"
+},
+{
+"id": "felice",
+"word": "felice",
+"lv": "A1",
+"topic": "Feelings and character"
+},
+{
+"id": "triste",
+"word": "triste",
+"lv": "A1",
+"topic": "Feelings and character"
+},
+{
+"id": "contento",
+"word": "contento",
+"lv": "A1",
+"topic": "Feelings and character"
+},
+{
+"id": "simpatico",
+"word": "simpatico",
+"lv": "A1",
+"topic": "Feelings and character"
+},
+{
+"id": "gentile",
+"word": "gentile",
+"lv": "A1",
+"topic": "Feelings and character"
+},
+{
+"id": "bravo",
+"word": "bravo",
+"lv": "A1",
+"topic": "Feelings and character"
+},
+{
+"id": "amare",
+"word": "amare",
+"lv": "A1",
+"topic": "Feelings and character"
+},
+{
+"id": "piacere",
+"word": "piacere",
+"lv": "A1",
+"topic": "Feelings and character"
+},
+{
+"id": "odiare",
+"word": "odiare",
+"lv": "A1",
+"topic": "Feelings and character"
+},
+{
+"id": "ridere",
+"word": "ridere",
+"lv": "A1",
+"topic": "Feelings and character"
+},
+{
+"id": "piangere",
+"word": "piangere",
+"lv": "A1",
+"topic": "Feelings and character"
+},
+{
+"id": "sentire",
+"word": "sentire",
+"lv": "A1",
+"topic": "Feelings and character"
+},
+{
+"id": "sentirsi",
+"word": "sentirsi",
+"lv": "A1",
+"topic": "Feelings and character"
+},
+{
+"id": "paura",
+"word": "paura",
+"lv": "A1",
+"topic": "Feelings and character"
+},
+{
+"id": "amore",
+"word": "amore",
+"lv": "A1",
+"topic": "Feelings and character"
+},
+{
+"id": "bacio",
+"word": "bacio",
+"lv": "A1",
+"topic": "Feelings and character"
+},
+{
+"id": "abbraccio",
+"word": "abbraccio",
+"lv": "A1",
+"topic": "Feelings and character"
+},
+{
+"id": "strano",
+"word": "strano",
+"lv": "A1",
+"topic": "Feelings and character"
+},
+{
+"id": "arrabbiato",
+"word": "arrabbiato",
+"lv": "A2",
+"topic": "Feelings and character"
+},
+{
+"id": "nervoso",
+"word": "nervoso",
+"lv": "A2",
+"topic": "Feelings and character"
+},
+{
+"id": "preoccupato",
+"word": "preoccupato",
+"lv": "A2",
+"topic": "Feelings and character"
+},
+{
+"id": "tranquillo",
+"word": "tranquillo",
+"lv": "A2",
+"topic": "Feelings and character"
+},
+{
+"id": "timido",
+"word": "timido",
+"lv": "A2",
+"topic": "Feelings and character"
+},
+{
+"id": "allegro",
+"word": "allegro",
+"lv": "A2",
+"topic": "Feelings and character"
+},
+{
+"id": "antipatico",
+"word": "antipatico",
+"lv": "A2",
+"topic": "Feelings and character"
+},
+{
+"id": "intelligente",
+"word": "intelligente",
+"lv": "A2",
+"topic": "Feelings and character"
+},
+{
+"id": "stupido",
+"word": "stupido",
+"lv": "A2",
+"topic": "Feelings and character"
+},
+{
+"id": "pigro",
+"word": "pigro",
+"lv": "A2",
+"topic": "Feelings and character"
+},
+{
+"id": "divertente",
+"word": "divertente",
+"lv": "A2",
+"topic": "Feelings and character"
+},
+{
+"id": "noioso",
+"word": "noioso",
+"lv": "A2",
+"topic": "Feelings and character"
+},
+{
+"id": "serio",
+"word": "serio",
+"lv": "A2",
+"topic": "Feelings and character"
+},
+{
+"id": "sincero",
+"word": "sincero",
+"lv": "A2",
+"topic": "Feelings and character"
+},
+{
+"id": "curioso",
+"word": "curioso",
+"lv": "A2",
+"topic": "Feelings and character"
+},
+{
+"id": "geloso",
+"word": "geloso",
+"lv": "A2",
+"topic": "Feelings and character"
+},
+{
+"id": "innamorato",
+"word": "innamorato",
+"lv": "A2",
+"topic": "Feelings and character"
+}
+]

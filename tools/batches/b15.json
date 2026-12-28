@@ -1,0 +1,242 @@
+[
+{
+"id": "blu",
+"word": "blu",
+"lv": "A1",
+"topic": "Clothes"
+},
+{
+"id": "verde",
+"word": "verde",
+"lv": "A1",
+"topic": "Clothes"
+},
+{
+"id": "giallo",
+"word": "giallo",
+"lv": "A1",
+"topic": "Clothes"
+},
+{
+"id": "bianco",
+"word": "bianco",
+"lv": "A1",
+"topic": "Clothes"
+},
+{
+"id": "nero",
+"word": "nero",
+"lv": "A1",
+"topic": "Clothes"
+},
+{
+"id": "portare",
+"word": "portare",
+"lv": "A1",
+"topic": "Clothes"
+},
+{
+"id": "mettersi",
+"word": "mettersi",
+"lv": "A1",
+"topic": "Clothes"
+},
+{
+"id": "elegante",
+"word": "elegante",
+"lv": "A1",
+"topic": "Clothes"
+},
+{
+"id": "ombrello",
+"word": "ombrello",
+"lv": "A1",
+"topic": "Clothes"
+},
+{
+"id": "maglione",
+"word": "maglione",
+"lv": "A2",
+"topic": "Clothes"
+},
+{
+"id": "felpa",
+"word": "felpa",
+"lv": "A2",
+"topic": "Clothes"
+},
+{
+"id": "sciarpa",
+"word": "sciarpa",
+"lv": "A2",
+"topic": "Clothes"
+},
+{
+"id": "guanto",
+"word": "guanto",
+"lv": "A2",
+"topic": "Clothes"
+},
+{
+"id": "calza",
+"word": "calza",
+"lv": "A2",
+"topic": "Clothes"
+},
+{
+"id": "stivale",
+"word": "stivale",
+"lv": "A2",
+"topic": "Clothes"
+},
+{
+"id": "sandalo",
+"word": "sandalo",
+"lv": "A2",
+"topic": "Clothes"
+},
+{
+"id": "cintura",
+"word": "cintura",
+"lv": "A2",
+"topic": "Clothes"
+},
+{
+"id": "cravatta",
+"word": "cravatta",
+"lv": "A2",
+"topic": "Clothes"
+},
+{
+"id": "giubbotto",
+"word": "giubbotto",
+"lv": "A2",
+"topic": "Clothes"
+},
+{
+"id": "berretto",
+"word": "berretto",
+"lv": "A2",
+"topic": "Clothes"
+},
+{
+"id": "pigiama",
+"word": "pigiama",
+"lv": "A2",
+"topic": "Clothes"
+},
+{
+"id": "costume-da-bagno",
+"word": "costume da bagno",
+"lv": "A2",
+"topic": "Clothes"
+},
+{
+"id": "biancheria",
+"word": "biancheria",
+"lv": "A2",
+"topic": "Clothes"
+},
+{
+"id": "mutande",
+"word": "mutande",
+"lv": "A2",
+"topic": "Clothes"
+},
+{
+"id": "reggiseno",
+"word": "reggiseno",
+"lv": "A2",
+"topic": "Clothes"
+},
+{
+"id": "occhiali-da-sole",
+"word": "occhiali da sole",
+"lv": "A2",
+"topic": "Clothes"
+},
+{
+"id": "orologio",
+"word": "orologio",
+"lv": "A2",
+"topic": "Clothes"
+},
+{
+"id": "gioiello",
+"word": "gioiello",
+"lv": "A2",
+"topic": "Clothes"
+},
+{
+"id": "anello",
+"word": "anello",
+"lv": "A2",
+"topic": "Clothes"
+},
+{
+"id": "collana",
+"word": "collana",
+"lv": "A2",
+"topic": "Clothes"
+},
+{
+"id": "orecchino",
+"word": "orecchino",
+"lv": "A2",
+"topic": "Clothes"
+},
+{
+"id": "tasca",
+"word": "tasca",
+"lv": "A2",
+"topic": "Clothes"
+},
+{
+"id": "bottone",
+"word": "bottone",
+"lv": "A2",
+"topic": "Clothes"
+},
+{
+"id": "taglia",
+"word": "taglia",
+"lv": "A2",
+"topic": "Clothes"
+},
+{
+"id": "numero-di-scarpe",
+"word": "numero di scarpe",
+"lv": "A2",
+"topic": "Clothes"
+},
+{
+"id": "grigio",
+"word": "grigio",
+"lv": "A2",
+"topic": "Clothes"
+},
+{
+"id": "marrone",
+"word": "marrone",
+"lv": "A2",
+"topic": "Clothes"
+},
+{
+"id": "rosa",
+"word": "rosa",
+"lv": "A2",
+"topic": "Clothes"
+},
+{
+"id": "viola",
+"word": "viola",
+"lv": "A2",
+"topic": "Clothes"
+},
+{
+"id": "arancione",
+"word": "arancione",
+"lv": "A2",
+"topic": "Clothes"
+}
+]

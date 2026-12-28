@@ -1,0 +1,242 @@
+[
+{
+"id": "vendere",
+"word": "vendere",
+"lv": "A1",
+"topic": "Shopping and money"
+},
+{
+"id": "caro",
+"word": "caro",
+"lv": "A1",
+"topic": "Shopping and money"
+},
+{
+"id": "economico",
+"word": "economico",
+"lv": "A1",
+"topic": "Shopping and money"
+},
+{
+"id": "cassa",
+"word": "cassa",
+"lv": "A1",
+"topic": "Shopping and money"
+},
+{
+"id": "carta-di-credito",
+"word": "carta di credito",
+"lv": "A1",
+"topic": "Shopping and money"
+},
+{
+"id": "contanti",
+"word": "contanti",
+"lv": "A1",
+"topic": "Shopping and money"
+},
+{
+"id": "aperto",
+"word": "aperto",
+"lv": "A1",
+"topic": "Shopping and money"
+},
+{
+"id": "chiuso",
+"word": "chiuso",
+"lv": "A1",
+"topic": "Shopping and money"
+},
+{
+"id": "quanto",
+"word": "quanto",
+"lv": "A1",
+"topic": "Shopping and money"
+},
+{
+"id": "cosa",
+"word": "cosa",
+"lv": "A1",
+"topic": "Shopping and money"
+},
+{
+"id": "regalare",
+"word": "regalare",
+"lv": "A1",
+"topic": "Shopping and money"
+},
+{
+"id": "spesa",
+"word": "spesa",
+"lv": "A1",
+"topic": "Shopping and money"
+},
+{
+"id": "sconto",
+"word": "sconto",
+"lv": "A2",
+"topic": "Shopping and money"
+},
+{
+"id": "offerta",
+"word": "offerta",
+"lv": "A2",
+"topic": "Shopping and money"
+},
+{
+"id": "resto",
+"word": "resto",
+"lv": "A2",
+"topic": "Shopping and money"
+},
+{
+"id": "moneta",
+"word": "moneta",
+"lv": "A2",
+"topic": "Shopping and money"
+},
+{
+"id": "banconota",
+"word": "banconota",
+"lv": "A2",
+"topic": "Shopping and money"
+},
+{
+"id": "portafoglio",
+"word": "portafoglio",
+"lv": "A2",
+"topic": "Shopping and money"
+},
+{
+"id": "bancomat",
+"word": "bancomat",
+"lv": "A2",
+"topic": "Shopping and money"
+},
+{
+"id": "carrello",
+"word": "carrello",
+"lv": "A2",
+"topic": "Shopping and money"
+},
+{
+"id": "reparto",
+"word": "reparto",
+"lv": "A2",
+"topic": "Shopping and money"
+},
+{
+"id": "vetrina",
+"word": "vetrina",
+"lv": "A2",
+"topic": "Shopping and money"
+},
+{
+"id": "centro-commerciale",
+"word": "centro commerciale",
+"lv": "A2",
+"topic": "Shopping and money"
+},
+{
+"id": "libreria",
+"word": "libreria",
+"lv": "A2",
+"topic": "Shopping and money"
+},
+{
+"id": "panetteria",
+"word": "panetteria",
+"lv": "A2",
+"topic": "Shopping and money"
+},
+{
+"id": "macelleria",
+"word": "macelleria",
+"lv": "A2",
+"topic": "Shopping and money"
+},
+{
+"id": "pescheria",
+"word": "pescheria",
+"lv": "A2",
+"topic": "Shopping and money"
+},
+{
+"id": "fruttivendolo",
+"word": "fruttivendolo",
+"lv": "A2",
+"topic": "Shopping and money"
+},
+{
+"id": "farmacista",
+"word": "farmacista",
+"lv": "A2",
+"topic": "Shopping and money"
+},
+{
+"id": "fila",
+"word": "fila",
+"lv": "A2",
+"topic": "Shopping and money"
+},
+{
+"id": "gratis",
+"word": "gratis",
+"lv": "A2",
+"topic": "Shopping and money"
+},
+{
+"id": "cambio",
+"word": "cambio",
+"lv": "A2",
+"topic": "Shopping and money"
+},
+{
+"id": "restituire",
+"word": "restituire",
+"lv": "A2",
+"topic": "Shopping and money"
+},
+{
+"id": "spendere",
+"word": "spendere",
+"lv": "A2",
+"topic": "Shopping and money"
+},
+{
+"id": "risparmiare",
+"word": "risparmiare",
+"lv": "A2",
+"topic": "Shopping and money"
+},
+{
+"id": "prestare",
+"word": "prestare",
+"lv": "A2",
+"topic": "Shopping and money"
+},
+{
+"id": "qualita",
+"word": "qualità",
+"lv": "A2",
+"topic": "Shopping and money"
+},
+{
+"id": "marca",
+"word": "marca",
+"lv": "A2",
+"topic": "Shopping and money"
+},
+{
+"id": "pacco",
+"word": "pacco",
+"lv": "A2",
+"topic": "Shopping and money"
+},
+{
+"id": "pacchetto",
+"word": "pacchetto",
+"lv": "A2",
+"topic": "Shopping and money"
+}
+]

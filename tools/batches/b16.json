@@ -1,0 +1,242 @@
+[
+{
+"id": "azzurro",
+"word": "azzurro",
+"lv": "A2",
+"topic": "Clothes"
+},
+{
+"id": "chiaro",
+"word": "chiaro",
+"lv": "A2",
+"topic": "Clothes"
+},
+{
+"id": "scuro",
+"word": "scuro",
+"lv": "A2",
+"topic": "Clothes"
+},
+{
+"id": "stretto",
+"word": "stretto",
+"lv": "A2",
+"topic": "Clothes"
+},
+{
+"id": "largo",
+"word": "largo",
+"lv": "A2",
+"topic": "Clothes"
+},
+{
+"id": "corto",
+"word": "corto",
+"lv": "A2",
+"topic": "Clothes"
+},
+{
+"id": "lungo",
+"word": "lungo",
+"lv": "A2",
+"topic": "Clothes"
+},
+{
+"id": "cotone",
+"word": "cotone",
+"lv": "A2",
+"topic": "Clothes"
+},
+{
+"id": "lana",
+"word": "lana",
+"lv": "A2",
+"topic": "Clothes"
+},
+{
+"id": "seta",
+"word": "seta",
+"lv": "A2",
+"topic": "Clothes"
+},
+{
+"id": "vestirsi",
+"word": "vestirsi",
+"lv": "A2",
+"topic": "Clothes"
+},
+{
+"id": "spogliarsi",
+"word": "spogliarsi",
+"lv": "A2",
+"topic": "Clothes"
+},
+{
+"id": "provare",
+"word": "provare",
+"lv": "A2",
+"topic": "Clothes"
+},
+{
+"id": "togliersi",
+"word": "togliersi",
+"lv": "A2",
+"topic": "Clothes"
+},
+{
+"id": "camerino",
+"word": "camerino",
+"lv": "A2",
+"topic": "Clothes"
+},
+{
+"id": "saldi",
+"word": "saldi",
+"lv": "A2",
+"topic": "Clothes"
+},
+{
+"id": "moda",
+"word": "moda",
+"lv": "A2",
+"topic": "Clothes"
+},
+{
+"id": "gilet",
+"word": "gilet",
+"lv": "B1",
+"topic": "Clothes"
+},
+{
+"id": "smoking",
+"word": "smoking",
+"lv": "B1",
+"topic": "Clothes"
+},
+{
+"id": "tailleur",
+"word": "tailleur",
+"lv": "B1",
+"topic": "Clothes"
+},
+{
+"id": "impermeabile",
+"word": "impermeabile",
+"lv": "B1",
+"topic": "Clothes"
+},
+{
+"id": "tacco",
+"word": "tacco",
+"lv": "B1",
+"topic": "Clothes"
+},
+{
+"id": "scarpe-da-ginnastica",
+"word": "scarpe da ginnastica",
+"lv": "B1",
+"topic": "Clothes"
+},
+{
+"id": "ciabatta",
+"word": "ciabatta",
+"lv": "B1",
+"topic": "Clothes"
+},
+{
+"id": "tuta",
+"word": "tuta",
+"lv": "B1",
+"topic": "Clothes"
+},
+{
+"id": "canottiera",
+"word": "canottiera",
+"lv": "B1",
+"topic": "Clothes"
+},
+{
+"id": "cerniera",
+"word": "cerniera",
+"lv": "B1",
+"topic": "Clothes"
+},
+{
+"id": "manica",
+"word": "manica",
+"lv": "B1",
+"topic": "Clothes"
+},
+{
+"id": "colletto",
+"word": "colletto",
+"lv": "B1",
+"topic": "Clothes"
+},
+{
+"id": "cappuccio",
+"word": "cappuccio",
+"lv": "B1",
+"topic": "Clothes"
+},
+{
+"id": "stoffa",
+"word": "stoffa",
+"lv": "B1",
+"topic": "Clothes"
+},
+{
+"id": "tessuto",
+"word": "tessuto",
+"lv": "B1",
+"topic": "Clothes"
+},
+{
+"id": "lino",
+"word": "lino",
+"lv": "B1",
+"topic": "Clothes"
+},
+{
+"id": "velluto",
+"word": "velluto",
+"lv": "B1",
+"topic": "Clothes"
+},
+{
+"id": "fodera",
+"word": "fodera",
+"lv": "B1",
+"topic": "Clothes"
+},
+{
+"id": "cucire",
+"word": "cucire",
+"lv": "B1",
+"topic": "Clothes"
+},
+{
+"id": "ago",
+"word": "ago",
+"lv": "B1",
+"topic": "Clothes"
+},
+{
+"id": "filo",
+"word": "filo",
+"lv": "B1",
+"topic": "Clothes"
+},
+{
+"id": "sarto",
+"word": "sarto",
+"lv": "B1",
+"topic": "Clothes"
+},
+{
+"id": "rammendare",
+"word": "rammendare",
+"lv": "B1",
+"topic": "Clothes"
+}
+]

@@ -1,0 +1,242 @@
+[
+{
+"id": "scatola",
+"word": "scatola",
+"lv": "A2",
+"topic": "Shopping and money"
+},
+{
+"id": "sacchetto",
+"word": "sacchetto",
+"lv": "A2",
+"topic": "Shopping and money"
+},
+{
+"id": "etto",
+"word": "etto",
+"lv": "A2",
+"topic": "Shopping and money"
+},
+{
+"id": "esaurito",
+"word": "esaurito",
+"lv": "A2",
+"topic": "Shopping and money"
+},
+{
+"id": "nuovo",
+"word": "nuovo",
+"lv": "A2",
+"topic": "Shopping and money"
+},
+{
+"id": "usato",
+"word": "usato",
+"lv": "A2",
+"topic": "Shopping and money"
+},
+{
+"id": "bonifico",
+"word": "bonifico",
+"lv": "B1",
+"topic": "Shopping and money"
+},
+{
+"id": "conto-corrente",
+"word": "conto corrente",
+"lv": "B1",
+"topic": "Shopping and money"
+},
+{
+"id": "prelevare",
+"word": "prelevare",
+"lv": "B1",
+"topic": "Shopping and money"
+},
+{
+"id": "versamento",
+"word": "versamento",
+"lv": "B1",
+"topic": "Shopping and money"
+},
+{
+"id": "debito",
+"word": "debito",
+"lv": "B1",
+"topic": "Shopping and money"
+},
+{
+"id": "credito",
+"word": "credito",
+"lv": "B1",
+"topic": "Shopping and money"
+},
+{
+"id": "prestito",
+"word": "prestito",
+"lv": "B1",
+"topic": "Shopping and money"
+},
+{
+"id": "rata",
+"word": "rata",
+"lv": "B1",
+"topic": "Shopping and money"
+},
+{
+"id": "interesse",
+"word": "interesse",
+"lv": "B1",
+"topic": "Shopping and money"
+},
+{
+"id": "tassa",
+"word": "tassa",
+"lv": "B1",
+"topic": "Shopping and money"
+},
+{
+"id": "fattura",
+"word": "fattura",
+"lv": "B1",
+"topic": "Shopping and money"
+},
+{
+"id": "garanzia",
+"word": "garanzia",
+"lv": "B1",
+"topic": "Shopping and money"
+},
+{
+"id": "reclamo",
+"word": "reclamo",
+"lv": "B1",
+"topic": "Shopping and money"
+},
+{
+"id": "difetto",
+"word": "difetto",
+"lv": "B1",
+"topic": "Shopping and money"
+},
+{
+"id": "difettoso",
+"word": "difettoso",
+"lv": "B1",
+"topic": "Shopping and money"
+},
+{
+"id": "sostituzione",
+"word": "sostituzione",
+"lv": "B1",
+"topic": "Shopping and money"
+},
+{
+"id": "reso",
+"word": "reso",
+"lv": "B1",
+"topic": "Shopping and money"
+},
+{
+"id": "spedizione",
+"word": "spedizione",
+"lv": "B1",
+"topic": "Shopping and money"
+},
+{
+"id": "corriere",
+"word": "corriere",
+"lv": "B1",
+"topic": "Shopping and money"
+},
+{
+"id": "consumatore",
+"word": "consumatore",
+"lv": "B1",
+"topic": "Shopping and money"
+},
+{
+"id": "consumo",
+"word": "consumo",
+"lv": "B1",
+"topic": "Shopping and money"
+},
+{
+"id": "pubblicita",
+"word": "pubblicità",
+"lv": "B1",
+"topic": "Shopping and money"
+},
+{
+"id": "acquisto",
+"word": "acquisto",
+"lv": "B1",
+"topic": "Shopping and money"
+},
+{
+"id": "acquistare",
+"word": "acquistare",
+"lv": "B1",
+"topic": "Shopping and money"
+},
+{
+"id": "conveniente",
+"word": "conveniente",
+"lv": "B1",
+"topic": "Shopping and money"
+},
+{
+"id": "convenienza",
+"word": "convenienza",
+"lv": "B1",
+"topic": "Shopping and money"
+},
+{
+"id": "fregatura",
+"word": "fregatura",
+"lv": "B1",
+"topic": "Shopping and money"
+},
+{
+"id": "truffa",
+"word": "truffa",
+"lv": "B1",
+"topic": "Shopping and money"
+},
+{
+"id": "truffare",
+"word": "truffare",
+"lv": "B1",
+"topic": "Shopping and money"
+},
+{
+"id": "tirchio",
+"word": "tirchio",
+"lv": "B1",
+"topic": "Shopping and money"
+},
+{
+"id": "generoso",
+"word": "generoso",
+"lv": "B1",
+"topic": "Shopping and money"
+},
+{
+"id": "ricchezza",
+"word": "ricchezza",
+"lv": "B1",
+"topic": "Shopping and money"
+},
+{
+"id": "poverta",
+"word": "povertà",
+"lv": "B1",
+"topic": "Shopping and money"
+},
+{
+"id": "ricco",
+"word": "ricco",
+"lv": "B1",
+"topic": "Shopping and money"
+}
+]

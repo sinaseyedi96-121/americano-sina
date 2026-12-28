@@ -1,0 +1,242 @@
+[
+{
+"id": "deviazione",
+"word": "deviazione",
+"lv": "B1",
+"topic": "City and transport"
+},
+{
+"id": "lavori-in-corso",
+"word": "lavori in corso",
+"lv": "B1",
+"topic": "City and transport"
+},
+{
+"id": "ingorgo",
+"word": "ingorgo",
+"lv": "B1",
+"topic": "City and transport"
+},
+{
+"id": "pendolare",
+"word": "pendolare",
+"lv": "B1",
+"topic": "City and transport"
+},
+{
+"id": "frequente",
+"word": "frequente",
+"lv": "B1",
+"topic": "City and transport"
+},
+{
+"id": "affollato",
+"word": "affollato",
+"lv": "B1",
+"topic": "City and transport"
+},
+{
+"id": "vuoto",
+"word": "vuoto",
+"lv": "B1",
+"topic": "City and transport"
+},
+{
+"id": "capolinea",
+"word": "capolinea",
+"lv": "B1",
+"topic": "City and transport"
+},
+{
+"id": "isola-pedonale",
+"word": "isola pedonale",
+"lv": "B1",
+"topic": "City and transport"
+},
+{
+"id": "zona",
+"word": "zona",
+"lv": "B1",
+"topic": "City and transport"
+},
+{
+"id": "raggiungibile",
+"word": "raggiungibile",
+"lv": "B1",
+"topic": "City and transport"
+},
+{
+"id": "tragitto",
+"word": "tragitto",
+"lv": "B1",
+"topic": "City and transport"
+},
+{
+"id": "percorso",
+"word": "percorso",
+"lv": "B1",
+"topic": "City and transport"
+},
+{
+"id": "accelerare",
+"word": "accelerare",
+"lv": "B1",
+"topic": "City and transport"
+},
+{
+"id": "viaggio",
+"word": "viaggio",
+"lv": "A1",
+"topic": "Travel and holidays"
+},
+{
+"id": "viaggiare",
+"word": "viaggiare",
+"lv": "A1",
+"topic": "Travel and holidays"
+},
+{
+"id": "vacanza",
+"word": "vacanza",
+"lv": "A1",
+"topic": "Travel and holidays"
+},
+{
+"id": "mare",
+"word": "mare",
+"lv": "A1",
+"topic": "Travel and holidays"
+},
+{
+"id": "spiaggia",
+"word": "spiaggia",
+"lv": "A1",
+"topic": "Travel and holidays"
+},
+{
+"id": "montagna",
+"word": "montagna",
+"lv": "A1",
+"topic": "Travel and holidays"
+},
+{
+"id": "valigia",
+"word": "valigia",
+"lv": "A1",
+"topic": "Travel and holidays"
+},
+{
+"id": "passaporto",
+"word": "passaporto",
+"lv": "A1",
+"topic": "Travel and holidays"
+},
+{
+"id": "aereo",
+"word": "aereo",
+"lv": "A1",
+"topic": "Travel and holidays"
+},
+{
+"id": "aeroporto",
+"word": "aeroporto",
+"lv": "A1",
+"topic": "Travel and holidays"
+},
+{
+"id": "paese",
+"word": "paese",
+"lv": "A1",
+"topic": "Travel and holidays"
+},
+{
+"id": "mondo",
+"word": "mondo",
+"lv": "A1",
+"topic": "Travel and holidays"
+},
+{
+"id": "italia",
+"word": "Italia",
+"lv": "A1",
+"topic": "Travel and holidays"
+},
+{
+"id": "turista",
+"word": "turista",
+"lv": "A1",
+"topic": "Travel and holidays"
+},
+{
+"id": "visitare",
+"word": "visitare",
+"lv": "A1",
+"topic": "Travel and holidays"
+},
+{
+"id": "foto",
+"word": "foto",
+"lv": "A1",
+"topic": "Travel and holidays"
+},
+{
+"id": "camera-singola",
+"word": "camera singola",
+"lv": "A1",
+"topic": "Travel and holidays"
+},
+{
+"id": "camera-doppia",
+"word": "camera doppia",
+"lv": "A1",
+"topic": "Travel and holidays"
+},
+{
+"id": "tornare",
+"word": "tornare",
+"lv": "A1",
+"topic": "Travel and holidays"
+},
+{
+"id": "volo",
+"word": "volo",
+"lv": "A2",
+"topic": "Travel and holidays"
+},
+{
+"id": "bagaglio",
+"word": "bagaglio",
+"lv": "A2",
+"topic": "Travel and holidays"
+},
+{
+"id": "bagaglio-a-mano",
+"word": "bagaglio a mano",
+"lv": "A2",
+"topic": "Travel and holidays"
+},
+{
+"id": "dogana",
+"word": "dogana",
+"lv": "A2",
+"topic": "Travel and holidays"
+},
+{
+"id": "documento",
+"word": "documento",
+"lv": "A2",
+"topic": "Travel and holidays"
+},
+{
+"id": "carta-d-identita",
+"word": "carta d'identità",
+"lv": "A2",
+"topic": "Travel and holidays"
+},
+{
+"id": "imbarco",
+"word": "imbarco",
+"lv": "A2",
+"topic": "Travel and holidays"
+}
+]

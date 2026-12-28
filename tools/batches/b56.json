@@ -1,0 +1,242 @@
+[
+{
+"id": "opinione",
+"word": "opinione",
+"lv": "A2",
+"topic": "Thinking and opinions"
+},
+{
+"id": "consiglio",
+"word": "consiglio",
+"lv": "A2",
+"topic": "Thinking and opinions"
+},
+{
+"id": "pensiero",
+"word": "pensiero",
+"lv": "A2",
+"topic": "Thinking and opinions"
+},
+{
+"id": "dubbio",
+"word": "dubbio",
+"lv": "A2",
+"topic": "Thinking and opinions"
+},
+{
+"id": "possibilita",
+"word": "possibilità",
+"lv": "A2",
+"topic": "Thinking and opinions"
+},
+{
+"id": "differenza",
+"word": "differenza",
+"lv": "A2",
+"topic": "Thinking and opinions"
+},
+{
+"id": "motivo",
+"word": "motivo",
+"lv": "A2",
+"topic": "Thinking and opinions"
+},
+{
+"id": "scopo",
+"word": "scopo",
+"lv": "A2",
+"topic": "Thinking and opinions"
+},
+{
+"id": "esempio",
+"word": "esempio",
+"lv": "A2",
+"topic": "Thinking and opinions"
+},
+{
+"id": "soluzione",
+"word": "soluzione",
+"lv": "A2",
+"topic": "Thinking and opinions"
+},
+{
+"id": "avere-ragione",
+"word": "avere ragione",
+"lv": "A2",
+"topic": "Thinking and opinions"
+},
+{
+"id": "avere-torto",
+"word": "avere torto",
+"lv": "A2",
+"topic": "Thinking and opinions"
+},
+{
+"id": "verita",
+"word": "verità",
+"lv": "A2",
+"topic": "Thinking and opinions"
+},
+{
+"id": "segreto",
+"word": "segreto",
+"lv": "A2",
+"topic": "Thinking and opinions"
+},
+{
+"id": "punto-di-vista",
+"word": "punto di vista",
+"lv": "A2",
+"topic": "Thinking and opinions"
+},
+{
+"id": "immaginare",
+"word": "immaginare",
+"lv": "A2",
+"topic": "Thinking and opinions"
+},
+{
+"id": "immaginazione",
+"word": "immaginazione",
+"lv": "A2",
+"topic": "Thinking and opinions"
+},
+{
+"id": "capace",
+"word": "capace",
+"lv": "A2",
+"topic": "Thinking and opinions"
+},
+{
+"id": "ricordarsi",
+"word": "ricordarsi",
+"lv": "A2",
+"topic": "Thinking and opinions"
+},
+{
+"id": "sicuramente",
+"word": "sicuramente",
+"lv": "A2",
+"topic": "Thinking and opinions"
+},
+{
+"id": "probabilmente",
+"word": "probabilmente",
+"lv": "A2",
+"topic": "Thinking and opinions"
+},
+{
+"id": "importanza",
+"word": "importanza",
+"lv": "A2",
+"topic": "Thinking and opinions"
+},
+{
+"id": "interessare",
+"word": "interessare",
+"lv": "A2",
+"topic": "Thinking and opinions"
+},
+{
+"id": "interessarsi",
+"word": "interessarsi",
+"lv": "A2",
+"topic": "Thinking and opinions"
+},
+{
+"id": "affermare",
+"word": "affermare",
+"lv": "B1",
+"topic": "Thinking and opinions"
+},
+{
+"id": "opporsi",
+"word": "opporsi",
+"lv": "B1",
+"topic": "Thinking and opinions"
+},
+{
+"id": "criticare",
+"word": "criticare",
+"lv": "B1",
+"topic": "Thinking and opinions"
+},
+{
+"id": "critica",
+"word": "critica",
+"lv": "B1",
+"topic": "Thinking and opinions"
+},
+{
+"id": "approvare",
+"word": "approvare",
+"lv": "B1",
+"topic": "Thinking and opinions"
+},
+{
+"id": "apprezzare",
+"word": "apprezzare",
+"lv": "B1",
+"topic": "Thinking and opinions"
+},
+{
+"id": "giudicare",
+"word": "giudicare",
+"lv": "B1",
+"topic": "Thinking and opinions"
+},
+{
+"id": "giudizio",
+"word": "giudizio",
+"lv": "B1",
+"topic": "Thinking and opinions"
+},
+{
+"id": "paragonare",
+"word": "paragonare",
+"lv": "B1",
+"topic": "Thinking and opinions"
+},
+{
+"id": "confronto",
+"word": "confronto",
+"lv": "B1",
+"topic": "Thinking and opinions"
+},
+{
+"id": "confrontare",
+"word": "confrontare",
+"lv": "B1",
+"topic": "Thinking and opinions"
+},
+{
+"id": "dubitare",
+"word": "dubitare",
+"lv": "B1",
+"topic": "Thinking and opinions"
+},
+{
+"id": "supporre",
+"word": "supporre",
+"lv": "B1",
+"topic": "Thinking and opinions"
+},
+{
+"id": "ipotesi",
+"word": "ipotesi",
+"lv": "B1",
+"topic": "Thinking and opinions"
+},
+{
+"id": "prevedere",
+"word": "prevedere",
+"lv": "B1",
+"topic": "Thinking and opinions"
+},
+{
+"id": "previsione",
+"word": "previsione",
+"lv": "B1",
+"topic": "Thinking and opinions"
+}
+]

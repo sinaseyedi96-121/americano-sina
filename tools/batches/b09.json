@@ -1,0 +1,242 @@
+[
+{
+"id": "montare",
+"word": "montare",
+"lv": "B1",
+"topic": "Home"
+},
+{
+"id": "appendere",
+"word": "appendere",
+"lv": "B1",
+"topic": "Home"
+},
+{
+"id": "perdere-acqua",
+"word": "perdere acqua",
+"lv": "B1",
+"topic": "Home"
+},
+{
+"id": "guasto",
+"word": "guasto",
+"lv": "B1",
+"topic": "Home"
+},
+{
+"id": "accogliente",
+"word": "accogliente",
+"lv": "B1",
+"topic": "Home"
+},
+{
+"id": "spazioso",
+"word": "spazioso",
+"lv": "B1",
+"topic": "Home"
+},
+{
+"id": "rumoroso",
+"word": "rumoroso",
+"lv": "B1",
+"topic": "Home"
+},
+{
+"id": "luminoso",
+"word": "luminoso",
+"lv": "B1",
+"topic": "Home"
+},
+{
+"id": "coinquilino",
+"word": "coinquilino",
+"lv": "B1",
+"topic": "Home"
+},
+{
+"id": "cibo",
+"word": "cibo",
+"lv": "A1",
+"topic": "Food and drink"
+},
+{
+"id": "pane",
+"word": "pane",
+"lv": "A1",
+"topic": "Food and drink"
+},
+{
+"id": "pasta",
+"word": "pasta",
+"lv": "A1",
+"topic": "Food and drink"
+},
+{
+"id": "riso",
+"word": "riso",
+"lv": "A1",
+"topic": "Food and drink"
+},
+{
+"id": "pizza",
+"word": "pizza",
+"lv": "A1",
+"topic": "Food and drink"
+},
+{
+"id": "carne",
+"word": "carne",
+"lv": "A1",
+"topic": "Food and drink"
+},
+{
+"id": "pesce",
+"word": "pesce",
+"lv": "A1",
+"topic": "Food and drink"
+},
+{
+"id": "pollo",
+"word": "pollo",
+"lv": "A1",
+"topic": "Food and drink"
+},
+{
+"id": "uovo",
+"word": "uovo",
+"lv": "A1",
+"topic": "Food and drink"
+},
+{
+"id": "formaggio",
+"word": "formaggio",
+"lv": "A1",
+"topic": "Food and drink"
+},
+{
+"id": "latte",
+"word": "latte",
+"lv": "A1",
+"topic": "Food and drink"
+},
+{
+"id": "burro",
+"word": "burro",
+"lv": "A1",
+"topic": "Food and drink"
+},
+{
+"id": "olio",
+"word": "olio",
+"lv": "A1",
+"topic": "Food and drink"
+},
+{
+"id": "sale",
+"word": "sale",
+"lv": "A1",
+"topic": "Food and drink"
+},
+{
+"id": "zucchero",
+"word": "zucchero",
+"lv": "A1",
+"topic": "Food and drink"
+},
+{
+"id": "frutta",
+"word": "frutta",
+"lv": "A1",
+"topic": "Food and drink"
+},
+{
+"id": "verdura",
+"word": "verdura",
+"lv": "A1",
+"topic": "Food and drink"
+},
+{
+"id": "mela",
+"word": "mela",
+"lv": "A1",
+"topic": "Food and drink"
+},
+{
+"id": "arancia",
+"word": "arancia",
+"lv": "A1",
+"topic": "Food and drink"
+},
+{
+"id": "banana",
+"word": "banana",
+"lv": "A1",
+"topic": "Food and drink"
+},
+{
+"id": "limone",
+"word": "limone",
+"lv": "A1",
+"topic": "Food and drink"
+},
+{
+"id": "pomodoro",
+"word": "pomodoro",
+"lv": "A1",
+"topic": "Food and drink"
+},
+{
+"id": "patata",
+"word": "patata",
+"lv": "A1",
+"topic": "Food and drink"
+},
+{
+"id": "insalata",
+"word": "insalata",
+"lv": "A1",
+"topic": "Food and drink"
+},
+{
+"id": "caffe",
+"word": "caffè",
+"lv": "A1",
+"topic": "Food and drink"
+},
+{
+"id": "te",
+"word": "tè",
+"lv": "A1",
+"topic": "Food and drink"
+},
+{
+"id": "vino",
+"word": "vino",
+"lv": "A1",
+"topic": "Food and drink"
+},
+{
+"id": "birra",
+"word": "birra",
+"lv": "A1",
+"topic": "Food and drink"
+},
+{
+"id": "succo",
+"word": "succo",
+"lv": "A1",
+"topic": "Food and drink"
+},
+{
+"id": "gelato",
+"word": "gelato",
+"lv": "A1",
+"topic": "Food and drink"
+},
+{
+"id": "dolce",
+"word": "dolce",
+"lv": "A1",
+"topic": "Food and drink"
+}
+]

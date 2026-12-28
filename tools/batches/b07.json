@@ -1,0 +1,242 @@
+[
+{
+"id": "pavimento",
+"word": "pavimento",
+"lv": "A2",
+"topic": "Home"
+},
+{
+"id": "soffitto",
+"word": "soffitto",
+"lv": "A2",
+"topic": "Home"
+},
+{
+"id": "parete",
+"word": "parete",
+"lv": "A2",
+"topic": "Home"
+},
+{
+"id": "tappeto",
+"word": "tappeto",
+"lv": "A2",
+"topic": "Home"
+},
+{
+"id": "tenda",
+"word": "tenda",
+"lv": "A2",
+"topic": "Home"
+},
+{
+"id": "cuscino",
+"word": "cuscino",
+"lv": "A2",
+"topic": "Home"
+},
+{
+"id": "coperta",
+"word": "coperta",
+"lv": "A2",
+"topic": "Home"
+},
+{
+"id": "lenzuolo",
+"word": "lenzuolo",
+"lv": "A2",
+"topic": "Home"
+},
+{
+"id": "asciugamano",
+"word": "asciugamano",
+"lv": "A2",
+"topic": "Home"
+},
+{
+"id": "sapone",
+"word": "sapone",
+"lv": "A2",
+"topic": "Home"
+},
+{
+"id": "lavandino",
+"word": "lavandino",
+"lv": "A2",
+"topic": "Home"
+},
+{
+"id": "lavatrice",
+"word": "lavatrice",
+"lv": "A2",
+"topic": "Home"
+},
+{
+"id": "lavastoviglie",
+"word": "lavastoviglie",
+"lv": "A2",
+"topic": "Home"
+},
+{
+"id": "forno",
+"word": "forno",
+"lv": "A2",
+"topic": "Home"
+},
+{
+"id": "fornello",
+"word": "fornello",
+"lv": "A2",
+"topic": "Home"
+},
+{
+"id": "cassetto",
+"word": "cassetto",
+"lv": "A2",
+"topic": "Home"
+},
+{
+"id": "scrivania",
+"word": "scrivania",
+"lv": "A2",
+"topic": "Home"
+},
+{
+"id": "scaffale",
+"word": "scaffale",
+"lv": "A2",
+"topic": "Home"
+},
+{
+"id": "poltrona",
+"word": "poltrona",
+"lv": "A2",
+"topic": "Home"
+},
+{
+"id": "quadro",
+"word": "quadro",
+"lv": "A2",
+"topic": "Home"
+},
+{
+"id": "garage",
+"word": "garage",
+"lv": "A2",
+"topic": "Home"
+},
+{
+"id": "cantina",
+"word": "cantina",
+"lv": "A2",
+"topic": "Home"
+},
+{
+"id": "terrazza",
+"word": "terrazza",
+"lv": "A2",
+"topic": "Home"
+},
+{
+"id": "corridoio",
+"word": "corridoio",
+"lv": "A2",
+"topic": "Home"
+},
+{
+"id": "ingresso",
+"word": "ingresso",
+"lv": "A2",
+"topic": "Home"
+},
+{
+"id": "campanello",
+"word": "campanello",
+"lv": "A2",
+"topic": "Home"
+},
+{
+"id": "luce",
+"word": "luce",
+"lv": "A2",
+"topic": "Home"
+},
+{
+"id": "riscaldamento",
+"word": "riscaldamento",
+"lv": "A2",
+"topic": "Home"
+},
+{
+"id": "aria-condizionata",
+"word": "aria condizionata",
+"lv": "A2",
+"topic": "Home"
+},
+{
+"id": "bucato",
+"word": "bucato",
+"lv": "A2",
+"topic": "Home"
+},
+{
+"id": "spazzatura",
+"word": "spazzatura",
+"lv": "A2",
+"topic": "Home"
+},
+{
+"id": "mobile",
+"word": "mobile",
+"lv": "A2",
+"topic": "Home"
+},
+{
+"id": "arredato",
+"word": "arredato",
+"lv": "A2",
+"topic": "Home"
+},
+{
+"id": "affittare",
+"word": "affittare",
+"lv": "A2",
+"topic": "Home"
+},
+{
+"id": "spolverare",
+"word": "spolverare",
+"lv": "A2",
+"topic": "Home"
+},
+{
+"id": "stirare",
+"word": "stirare",
+"lv": "A2",
+"topic": "Home"
+},
+{
+"id": "accendere",
+"word": "accendere",
+"lv": "A2",
+"topic": "Home"
+},
+{
+"id": "spegnere",
+"word": "spegnere",
+"lv": "A2",
+"topic": "Home"
+},
+{
+"id": "apparecchiare",
+"word": "apparecchiare",
+"lv": "A2",
+"topic": "Home"
+},
+{
+"id": "idraulico",
+"word": "idraulico",
+"lv": "A2",
+"topic": "Home"
+}
+]

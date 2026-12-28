@@ -1,0 +1,242 @@
+[
+{
+"id": "stare-bene",
+"word": "stare bene",
+"lv": "A1",
+"topic": "Body and health"
+},
+{
+"id": "dormire",
+"word": "dormire",
+"lv": "A1",
+"topic": "Body and health"
+},
+{
+"id": "stanco",
+"word": "stanco",
+"lv": "A1",
+"topic": "Body and health"
+},
+{
+"id": "acqua",
+"word": "acqua",
+"lv": "A1",
+"topic": "Body and health"
+},
+{
+"id": "sano",
+"word": "sano",
+"lv": "A1",
+"topic": "Body and health"
+},
+{
+"id": "faccia",
+"word": "faccia",
+"lv": "A2",
+"topic": "Body and health"
+},
+{
+"id": "viso",
+"word": "viso",
+"lv": "A2",
+"topic": "Body and health"
+},
+{
+"id": "collo",
+"word": "collo",
+"lv": "A2",
+"topic": "Body and health"
+},
+{
+"id": "spalla",
+"word": "spalla",
+"lv": "A2",
+"topic": "Body and health"
+},
+{
+"id": "gola",
+"word": "gola",
+"lv": "A2",
+"topic": "Body and health"
+},
+{
+"id": "dito",
+"word": "dito",
+"lv": "A2",
+"topic": "Body and health"
+},
+{
+"id": "ginocchio",
+"word": "ginocchio",
+"lv": "A2",
+"topic": "Body and health"
+},
+{
+"id": "pelle",
+"word": "pelle",
+"lv": "A2",
+"topic": "Body and health"
+},
+{
+"id": "cuore",
+"word": "cuore",
+"lv": "A2",
+"topic": "Body and health"
+},
+{
+"id": "stomaco",
+"word": "stomaco",
+"lv": "A2",
+"topic": "Body and health"
+},
+{
+"id": "febbre",
+"word": "febbre",
+"lv": "A2",
+"topic": "Body and health"
+},
+{
+"id": "tosse",
+"word": "tosse",
+"lv": "A2",
+"topic": "Body and health"
+},
+{
+"id": "raffreddore",
+"word": "raffreddore",
+"lv": "A2",
+"topic": "Body and health"
+},
+{
+"id": "influenza",
+"word": "influenza",
+"lv": "A2",
+"topic": "Body and health"
+},
+{
+"id": "mal-di-testa",
+"word": "mal di testa",
+"lv": "A2",
+"topic": "Body and health"
+},
+{
+"id": "dolore",
+"word": "dolore",
+"lv": "A2",
+"topic": "Body and health"
+},
+{
+"id": "ricetta",
+"word": "ricetta",
+"lv": "A2",
+"topic": "Body and health"
+},
+{
+"id": "medicina",
+"word": "medicina",
+"lv": "A2",
+"topic": "Body and health"
+},
+{
+"id": "pastiglia",
+"word": "pastiglia",
+"lv": "A2",
+"topic": "Body and health"
+},
+{
+"id": "dentista",
+"word": "dentista",
+"lv": "A2",
+"topic": "Body and health"
+},
+{
+"id": "infermiere",
+"word": "infermiere",
+"lv": "A2",
+"topic": "Body and health"
+},
+{
+"id": "pronto-soccorso",
+"word": "pronto soccorso",
+"lv": "A2",
+"topic": "Body and health"
+},
+{
+"id": "ambulanza",
+"word": "ambulanza",
+"lv": "A2",
+"topic": "Body and health"
+},
+{
+"id": "malattia",
+"word": "malattia",
+"lv": "A2",
+"topic": "Body and health"
+},
+{
+"id": "ferita",
+"word": "ferita",
+"lv": "A2",
+"topic": "Body and health"
+},
+{
+"id": "caviglia",
+"word": "caviglia",
+"lv": "A2",
+"topic": "Body and health"
+},
+{
+"id": "labbro",
+"word": "labbro",
+"lv": "A2",
+"topic": "Body and health"
+},
+{
+"id": "lingua",
+"word": "lingua",
+"lv": "A2",
+"topic": "Body and health"
+},
+{
+"id": "sangue",
+"word": "sangue",
+"lv": "A2",
+"topic": "Body and health"
+},
+{
+"id": "gonfio",
+"word": "gonfio",
+"lv": "A2",
+"topic": "Body and health"
+},
+{
+"id": "riposarsi",
+"word": "riposarsi",
+"lv": "A2",
+"topic": "Body and health"
+},
+{
+"id": "ammalarsi",
+"word": "ammalarsi",
+"lv": "A2",
+"topic": "Body and health"
+},
+{
+"id": "guarire",
+"word": "guarire",
+"lv": "A2",
+"topic": "Body and health"
+},
+{
+"id": "respirare",
+"word": "respirare",
+"lv": "A2",
+"topic": "Body and health"
+},
+{
+"id": "tossire",
+"word": "tossire",
+"lv": "A2",
+"topic": "Body and health"
+}
+]

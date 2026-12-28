@@ -1,0 +1,242 @@
+[
+{
+"id": "persona",
+"word": "persona",
+"lv": "A1",
+"topic": "People and family"
+},
+{
+"id": "gente",
+"word": "gente",
+"lv": "A1",
+"topic": "People and family"
+},
+{
+"id": "uomo",
+"word": "uomo",
+"lv": "A1",
+"topic": "People and family"
+},
+{
+"id": "donna",
+"word": "donna",
+"lv": "A1",
+"topic": "People and family"
+},
+{
+"id": "ragazzo",
+"word": "ragazzo",
+"lv": "A1",
+"topic": "People and family"
+},
+{
+"id": "ragazza",
+"word": "ragazza",
+"lv": "A1",
+"topic": "People and family"
+},
+{
+"id": "bambino",
+"word": "bambino",
+"lv": "A1",
+"topic": "People and family"
+},
+{
+"id": "bambina",
+"word": "bambina",
+"lv": "A1",
+"topic": "People and family"
+},
+{
+"id": "amico",
+"word": "amico",
+"lv": "A1",
+"topic": "People and family"
+},
+{
+"id": "signore",
+"word": "signore",
+"lv": "A1",
+"topic": "People and family"
+},
+{
+"id": "signora",
+"word": "signora",
+"lv": "A1",
+"topic": "People and family"
+},
+{
+"id": "famiglia",
+"word": "famiglia",
+"lv": "A1",
+"topic": "People and family"
+},
+{
+"id": "madre",
+"word": "madre",
+"lv": "A1",
+"topic": "People and family"
+},
+{
+"id": "padre",
+"word": "padre",
+"lv": "A1",
+"topic": "People and family"
+},
+{
+"id": "mamma",
+"word": "mamma",
+"lv": "A1",
+"topic": "People and family"
+},
+{
+"id": "papa",
+"word": "papà",
+"lv": "A1",
+"topic": "People and family"
+},
+{
+"id": "figlio",
+"word": "figlio",
+"lv": "A1",
+"topic": "People and family"
+},
+{
+"id": "figlia",
+"word": "figlia",
+"lv": "A1",
+"topic": "People and family"
+},
+{
+"id": "fratello",
+"word": "fratello",
+"lv": "A1",
+"topic": "People and family"
+},
+{
+"id": "sorella",
+"word": "sorella",
+"lv": "A1",
+"topic": "People and family"
+},
+{
+"id": "nonno",
+"word": "nonno",
+"lv": "A1",
+"topic": "People and family"
+},
+{
+"id": "nonna",
+"word": "nonna",
+"lv": "A1",
+"topic": "People and family"
+},
+{
+"id": "zio",
+"word": "zio",
+"lv": "A1",
+"topic": "People and family"
+},
+{
+"id": "zia",
+"word": "zia",
+"lv": "A1",
+"topic": "People and family"
+},
+{
+"id": "cugino",
+"word": "cugino",
+"lv": "A1",
+"topic": "People and family"
+},
+{
+"id": "marito",
+"word": "marito",
+"lv": "A1",
+"topic": "People and family"
+},
+{
+"id": "moglie",
+"word": "moglie",
+"lv": "A1",
+"topic": "People and family"
+},
+{
+"id": "genitori",
+"word": "genitori",
+"lv": "A1",
+"topic": "People and family"
+},
+{
+"id": "nome",
+"word": "nome",
+"lv": "A1",
+"topic": "People and family"
+},
+{
+"id": "cognome",
+"word": "cognome",
+"lv": "A1",
+"topic": "People and family"
+},
+{
+"id": "eta",
+"word": "età",
+"lv": "A1",
+"topic": "People and family"
+},
+{
+"id": "anno",
+"word": "anno",
+"lv": "A1",
+"topic": "People and family"
+},
+{
+"id": "nato",
+"word": "nato",
+"lv": "A1",
+"topic": "People and family"
+},
+{
+"id": "sposato",
+"word": "sposato",
+"lv": "A1",
+"topic": "People and family"
+},
+{
+"id": "giovane",
+"word": "giovane",
+"lv": "A1",
+"topic": "People and family"
+},
+{
+"id": "vecchio",
+"word": "vecchio",
+"lv": "A1",
+"topic": "People and family"
+},
+{
+"id": "chiamarsi",
+"word": "chiamarsi",
+"lv": "A1",
+"topic": "People and family"
+},
+{
+"id": "conoscere",
+"word": "conoscere",
+"lv": "A1",
+"topic": "People and family"
+},
+{
+"id": "abitare",
+"word": "abitare",
+"lv": "A1",
+"topic": "People and family"
+},
+{
+"id": "vivere",
+"word": "vivere",
+"lv": "A1",
+"topic": "People and family"
+}
+]

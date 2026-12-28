@@ -1,0 +1,242 @@
+[
+{
+"id": "torta",
+"word": "torta",
+"lv": "A1",
+"topic": "Food and drink"
+},
+{
+"id": "cioccolato",
+"word": "cioccolato",
+"lv": "A1",
+"topic": "Food and drink"
+},
+{
+"id": "biscotto",
+"word": "biscotto",
+"lv": "A1",
+"topic": "Food and drink"
+},
+{
+"id": "colazione",
+"word": "colazione",
+"lv": "A1",
+"topic": "Food and drink"
+},
+{
+"id": "pranzo",
+"word": "pranzo",
+"lv": "A1",
+"topic": "Food and drink"
+},
+{
+"id": "cena",
+"word": "cena",
+"lv": "A1",
+"topic": "Food and drink"
+},
+{
+"id": "mangiare",
+"word": "mangiare",
+"lv": "A1",
+"topic": "Food and drink"
+},
+{
+"id": "bere",
+"word": "bere",
+"lv": "A1",
+"topic": "Food and drink"
+},
+{
+"id": "fame",
+"word": "fame",
+"lv": "A1",
+"topic": "Food and drink"
+},
+{
+"id": "sete",
+"word": "sete",
+"lv": "A1",
+"topic": "Food and drink"
+},
+{
+"id": "buono",
+"word": "buono",
+"lv": "A1",
+"topic": "Food and drink"
+},
+{
+"id": "caldo",
+"word": "caldo",
+"lv": "A1",
+"topic": "Food and drink"
+},
+{
+"id": "freddo",
+"word": "freddo",
+"lv": "A1",
+"topic": "Food and drink"
+},
+{
+"id": "panino",
+"word": "panino",
+"lv": "A1",
+"topic": "Food and drink"
+},
+{
+"id": "prosciutto",
+"word": "prosciutto",
+"lv": "A1",
+"topic": "Food and drink"
+},
+{
+"id": "pepe",
+"word": "pepe",
+"lv": "A2",
+"topic": "Food and drink"
+},
+{
+"id": "aceto",
+"word": "aceto",
+"lv": "A2",
+"topic": "Food and drink"
+},
+{
+"id": "aglio",
+"word": "aglio",
+"lv": "A2",
+"topic": "Food and drink"
+},
+{
+"id": "cipolla",
+"word": "cipolla",
+"lv": "A2",
+"topic": "Food and drink"
+},
+{
+"id": "carota",
+"word": "carota",
+"lv": "A2",
+"topic": "Food and drink"
+},
+{
+"id": "zucchina",
+"word": "zucchina",
+"lv": "A2",
+"topic": "Food and drink"
+},
+{
+"id": "melanzana",
+"word": "melanzana",
+"lv": "A2",
+"topic": "Food and drink"
+},
+{
+"id": "peperone",
+"word": "peperone",
+"lv": "A2",
+"topic": "Food and drink"
+},
+{
+"id": "fungo",
+"word": "fungo",
+"lv": "A2",
+"topic": "Food and drink"
+},
+{
+"id": "spinaci",
+"word": "spinaci",
+"lv": "A2",
+"topic": "Food and drink"
+},
+{
+"id": "lattuga",
+"word": "lattuga",
+"lv": "A2",
+"topic": "Food and drink"
+},
+{
+"id": "cetriolo",
+"word": "cetriolo",
+"lv": "A2",
+"topic": "Food and drink"
+},
+{
+"id": "fagioli",
+"word": "fagioli",
+"lv": "A2",
+"topic": "Food and drink"
+},
+{
+"id": "piselli",
+"word": "piselli",
+"lv": "A2",
+"topic": "Food and drink"
+},
+{
+"id": "fragola",
+"word": "fragola",
+"lv": "A2",
+"topic": "Food and drink"
+},
+{
+"id": "uva",
+"word": "uva",
+"lv": "A2",
+"topic": "Food and drink"
+},
+{
+"id": "pesca",
+"word": "pesca",
+"lv": "A2",
+"topic": "Food and drink"
+},
+{
+"id": "pera",
+"word": "pera",
+"lv": "A2",
+"topic": "Food and drink"
+},
+{
+"id": "ciliegia",
+"word": "ciliegia",
+"lv": "A2",
+"topic": "Food and drink"
+},
+{
+"id": "anguria",
+"word": "anguria",
+"lv": "A2",
+"topic": "Food and drink"
+},
+{
+"id": "albicocca",
+"word": "albicocca",
+"lv": "A2",
+"topic": "Food and drink"
+},
+{
+"id": "manzo",
+"word": "manzo",
+"lv": "A2",
+"topic": "Food and drink"
+},
+{
+"id": "maiale",
+"word": "maiale",
+"lv": "A2",
+"topic": "Food and drink"
+},
+{
+"id": "vitello",
+"word": "vitello",
+"lv": "A2",
+"topic": "Food and drink"
+},
+{
+"id": "salsiccia",
+"word": "salsiccia",
+"lv": "A2",
+"topic": "Food and drink"
+}
+]

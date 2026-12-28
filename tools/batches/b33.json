@@ -1,0 +1,242 @@
+[
+{
+"id": "attimo",
+"word": "attimo",
+"lv": "B1",
+"topic": "Time and numbers"
+},
+{
+"id": "periodo",
+"word": "periodo",
+"lv": "B1",
+"topic": "Time and numbers"
+},
+{
+"id": "all-improvviso",
+"word": "all'improvviso",
+"lv": "B1",
+"topic": "Time and numbers"
+},
+{
+"id": "improvvisamente",
+"word": "improvvisamente",
+"lv": "B1",
+"topic": "Time and numbers"
+},
+{
+"id": "nel-giro-di",
+"word": "nel giro di",
+"lv": "B1",
+"topic": "Time and numbers"
+},
+{
+"id": "entro",
+"word": "entro",
+"lv": "B1",
+"topic": "Time and numbers"
+},
+{
+"id": "fin-da",
+"word": "fin da",
+"lv": "B1",
+"topic": "Time and numbers"
+},
+{
+"id": "d-ora-in-poi",
+"word": "d'ora in poi",
+"lv": "B1",
+"topic": "Time and numbers"
+},
+{
+"id": "prima-o-poi",
+"word": "prima o poi",
+"lv": "B1",
+"topic": "Time and numbers"
+},
+{
+"id": "ogni-tanto",
+"word": "ogni tanto",
+"lv": "B1",
+"topic": "Time and numbers"
+},
+{
+"id": "di-rado",
+"word": "di rado",
+"lv": "B1",
+"topic": "Time and numbers"
+},
+{
+"id": "a-lungo",
+"word": "a lungo",
+"lv": "B1",
+"topic": "Time and numbers"
+},
+{
+"id": "contemporaneamente",
+"word": "contemporaneamente",
+"lv": "B1",
+"topic": "Time and numbers"
+},
+{
+"id": "precedente",
+"word": "precedente",
+"lv": "B1",
+"topic": "Time and numbers"
+},
+{
+"id": "successivo",
+"word": "successivo",
+"lv": "B1",
+"topic": "Time and numbers"
+},
+{
+"id": "attuale",
+"word": "attuale",
+"lv": "B1",
+"topic": "Time and numbers"
+},
+{
+"id": "attualmente",
+"word": "attualmente",
+"lv": "B1",
+"topic": "Time and numbers"
+},
+{
+"id": "recente",
+"word": "recente",
+"lv": "B1",
+"topic": "Time and numbers"
+},
+{
+"id": "recentemente",
+"word": "recentemente",
+"lv": "B1",
+"topic": "Time and numbers"
+},
+{
+"id": "futuro",
+"word": "futuro",
+"lv": "B1",
+"topic": "Time and numbers"
+},
+{
+"id": "passato",
+"word": "passato",
+"lv": "B1",
+"topic": "Time and numbers"
+},
+{
+"id": "presente",
+"word": "presente",
+"lv": "B1",
+"topic": "Time and numbers"
+},
+{
+"id": "frequenza",
+"word": "frequenza",
+"lv": "B1",
+"topic": "Time and numbers"
+},
+{
+"id": "anticipo",
+"word": "anticipo",
+"lv": "B1",
+"topic": "Time and numbers"
+},
+{
+"id": "in-anticipo",
+"word": "in anticipo",
+"lv": "B1",
+"topic": "Time and numbers"
+},
+{
+"id": "rinviare",
+"word": "rinviare",
+"lv": "B1",
+"topic": "Time and numbers"
+},
+{
+"id": "prolungare",
+"word": "prolungare",
+"lv": "B1",
+"topic": "Time and numbers"
+},
+{
+"id": "trascorrere",
+"word": "trascorrere",
+"lv": "B1",
+"topic": "Time and numbers"
+},
+{
+"id": "quantita",
+"word": "quantità",
+"lv": "B1",
+"topic": "Time and numbers"
+},
+{
+"id": "percentuale",
+"word": "percentuale",
+"lv": "B1",
+"topic": "Time and numbers"
+},
+{
+"id": "media",
+"word": "media",
+"lv": "B1",
+"topic": "Time and numbers"
+},
+{
+"id": "circa",
+"word": "circa",
+"lv": "B1",
+"topic": "Time and numbers"
+},
+{
+"id": "almeno",
+"word": "almeno",
+"lv": "B1",
+"topic": "Time and numbers"
+},
+{
+"id": "cifra",
+"word": "cifra",
+"lv": "B1",
+"topic": "Time and numbers"
+},
+{
+"id": "soldi",
+"word": "soldi",
+"lv": "A1",
+"topic": "Shopping and money"
+},
+{
+"id": "euro",
+"word": "euro",
+"lv": "A1",
+"topic": "Shopping and money"
+},
+{
+"id": "prezzo",
+"word": "prezzo",
+"lv": "A1",
+"topic": "Shopping and money"
+},
+{
+"id": "comprare",
+"word": "comprare",
+"lv": "A1",
+"topic": "Shopping and money"
+},
+{
+"id": "pagare",
+"word": "pagare",
+"lv": "A1",
+"topic": "Shopping and money"
+},
+{
+"id": "costare",
+"word": "costare",
+"lv": "A1",
+"topic": "Shopping and money"
+}
+]

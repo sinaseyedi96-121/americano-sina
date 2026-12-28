@@ -1,0 +1,3346 @@
+[
+ {
+  "id": "ovvio",
+  "lv": "B1",
+  "topic": "Describing things",
+  "w": "ovvio",
+  "w2": "ovvia",
+  "say": "òv·vio",
+  "pos": "adjective",
+  "en": "obvious",
+  "de": "offensichtlich, klar",
+  "fa": "بدیهی، واضح",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "La risposta è [ovvia].",
+    "en": "The answer is obvious.",
+    "de": "Die Antwort ist klar.",
+    "fa": "جواب واضح است."
+   },
+   {
+    "lv": "A2",
+    "it": "Per me era [ovvio] che lui non voleva venire.",
+    "en": "It was obvious to me that he didn't want to come.",
+    "de": "Für mich war klar, dass er nicht kommen wollte.",
+    "fa": "برای من واضح بود که او نمی‌خواست بیاید."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Quello che per te è [ovvio] non lo è per tutti.",
+    "en": "What is obvious to you is not obvious to everyone.",
+    "de": "Was für dich selbstverständlich ist, ist es nicht für alle.",
+    "fa": "چیزی که برای تو بدیهی است، برای همه بدیهی نیست."
+   }
+  ],
+  "fam": [
+   [
+    "ovviamente",
+    "obviously, of course",
+    "natürlich, selbstverständlich",
+    "البته، مسلماً"
+   ],
+   [
+    "è ovvio che",
+    "it is obvious that",
+    "es ist klar, dass",
+    "بدیهی است که"
+   ],
+   [
+    "evidente",
+    "evident, clear",
+    "offensichtlich",
+    "آشکار"
+   ]
+  ],
+  "tip": {
+   "en": "Italians often answer “Ovvio!” meaning “Of course!”. It can sound a bit cheeky; “certo!” is friendlier.",
+   "de": "Italiener antworten oft „Ovvio!“ im Sinn von „Ist doch klar!“. Das kann etwas frech klingen; „certo!“ ist freundlicher."
+  },
+  "adj": [
+   [
+    "m",
+    "ovvio",
+    "ovvi"
+   ],
+   [
+    "f",
+    "ovvia",
+    "ovvie"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein offensichtlicher Grund"
+   ],
+   [
+    "f",
+    "eine offensichtliche Antwort"
+   ],
+   [
+    "n",
+    "ein offensichtliches Ergebnis"
+   ]
+  ],
+  "de_comp": ""
+ },
+ {
+  "id": "incredibile",
+  "lv": "B1",
+  "topic": "Describing things",
+  "w": "incredibile",
+  "say": "in·cre·dì·bi·le",
+  "pos": "adjective",
+  "en": "incredible, unbelievable",
+  "de": "unglaublich",
+  "fa": "باورنکردنی",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Da qui la vista è [incredibile]!",
+    "en": "The view from here is incredible!",
+    "de": "Die Aussicht von hier ist unglaublich!",
+    "fa": "منظره از اینجا باورنکردنی است!"
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Durante il viaggio ci sono successe cose [incredibili].",
+    "en": "Incredible things happened to us during the trip.",
+    "de": "Auf der Reise sind uns unglaubliche Dinge passiert.",
+    "fa": "در طول سفر اتفاق‌های باورنکردنی برایمان افتاد."
+   },
+   {
+    "lv": "B1",
+    "it": "È [incredibile] che nessuno si sia accorto dell'errore.",
+    "en": "It's incredible that nobody noticed the mistake.",
+    "de": "Es ist unglaublich, dass niemand den Fehler bemerkt hat.",
+    "fa": "باورکردنی نیست که هیچ‌کس متوجه اشتباه نشده."
+   }
+  ],
+  "fam": [
+   [
+    "incredibilmente",
+    "incredibly",
+    "unglaublich",
+    "به طرز باورنکردنی"
+   ],
+   [
+    "credere",
+    "to believe",
+    "glauben",
+    "باور کردن"
+   ],
+   [
+    "credibile",
+    "credible",
+    "glaubwürdig",
+    "باورپذیر"
+   ]
+  ],
+  "tip": {
+   "en": "Built from “credere” (to believe): in- + credibile. As in English, it can be praise or criticism; the tone tells you which.",
+   "de": "Gebildet aus „credere“ (glauben): in- + credibile. Es kann Lob oder Kritik sein, das hört man am Ton."
+  },
+  "adj": [
+   [
+    "mf",
+    "incredibile",
+    "incredibili"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein unglaublicher Zufall"
+   ],
+   [
+    "f",
+    "eine unglaubliche Geschichte"
+   ],
+   [
+    "n",
+    "ein unglaubliches Glück"
+   ]
+  ],
+  "de_comp": "unglaublich, unglaublicher, am unglaublichsten"
+ },
+ {
+  "id": "notevole",
+  "lv": "B1",
+  "topic": "Describing things",
+  "w": "notevole",
+  "say": "no·té·vo·le",
+  "pos": "adjective",
+  "en": "remarkable, considerable",
+  "de": "bemerkenswert, beachtlich",
+  "fa": "چشمگیر، قابل توجه",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Questo è un risultato [notevole].",
+    "en": "This is a remarkable result.",
+    "de": "Das ist ein beachtliches Ergebnis.",
+    "fa": "این نتیجه‌ی چشمگیری است."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "In un anno ha fatto progressi [notevoli] in italiano.",
+    "en": "In one year she has made considerable progress in Italian.",
+    "de": "In einem Jahr hat sie beachtliche Fortschritte in Italienisch gemacht.",
+    "fa": "در یک سال پیشرفت چشمگیری در ایتالیایی کرده است."
+   },
+   {
+    "lv": "B1",
+    "it": "Tra i due preventivi c'è una differenza [notevole] che andrebbe spiegata.",
+    "en": "There is a considerable difference between the two quotes that should be explained.",
+    "de": "Zwischen den beiden Kostenvoranschlägen gibt es einen beträchtlichen Unterschied, den man erklären müsste.",
+    "fa": "بین دو پیش‌فاکتور تفاوت قابل توجهی هست که باید توضیح داده شود."
+   }
+  ],
+  "fam": [
+   [
+    "notare",
+    "to notice",
+    "bemerken",
+    "متوجه شدن"
+   ],
+   [
+    "notevolmente",
+    "considerably",
+    "beträchtlich",
+    "به‌طور چشمگیر"
+   ],
+   [
+    "la nota",
+    "note",
+    "die Notiz, die Note",
+    "یادداشت، نت"
+   ]
+  ],
+  "tip": {
+   "en": "From “notare” (to notice): something worth noticing. It is common in writing and news about size, quality or progress.",
+   "de": "Von „notare“ (bemerken): etwas, das man bemerken sollte. Häufig in Texten und Nachrichten über Größe, Qualität oder Fortschritt."
+  },
+  "adj": [
+   [
+    "mf",
+    "notevole",
+    "notevoli"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein beachtlicher Erfolg"
+   ],
+   [
+    "f",
+    "eine beachtliche Leistung"
+   ],
+   [
+    "n",
+    "ein beachtliches Ergebnis"
+   ]
+  ],
+  "de_comp": "beachtlich, beachtlicher, am beachtlichsten"
+ },
+ {
+  "id": "inaspettato",
+  "lv": "B1",
+  "topic": "Describing things",
+  "w": "inaspettato",
+  "w2": "inaspettata",
+  "say": "i·na·spet·tà·to",
+  "pos": "adjective",
+  "en": "unexpected",
+  "de": "unerwartet",
+  "fa": "غیرمنتظره",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Che bella sorpresa [inaspettata]!",
+    "en": "What a lovely, unexpected surprise!",
+    "de": "Was für eine schöne, unerwartete Überraschung!",
+    "fa": "چه سورپرایز قشنگ و غیرمنتظره‌ای!"
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Ieri abbiamo ricevuto una visita [inaspettata].",
+    "en": "Yesterday we had an unexpected visit.",
+    "de": "Gestern haben wir unerwarteten Besuch bekommen.",
+    "fa": "دیروز مهمان سرزده داشتیم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "L'aiuto è arrivato in modo [inaspettato], proprio quando stavamo per rinunciare.",
+    "en": "Help arrived unexpectedly, just when we were about to give up.",
+    "de": "Die Hilfe kam unerwartet, gerade als wir aufgeben wollten.",
+    "fa": "کمک به شکلی غیرمنتظره رسید، درست وقتی می‌خواستیم تسلیم شویم."
+   }
+  ],
+  "fam": [
+   [
+    "aspettare",
+    "to wait (for)",
+    "warten (auf)",
+    "منتظر ماندن"
+   ],
+   [
+    "aspettarsi",
+    "to expect",
+    "erwarten",
+    "انتظار داشتن"
+   ],
+   [
+    "all'improvviso",
+    "suddenly",
+    "plötzlich",
+    "ناگهان"
+   ]
+  ],
+  "tip": {
+   "en": "Compare “aspettare” (to wait) and “aspettarsi” (to expect): “non me lo aspettavo” means “I didn't expect it”.",
+   "de": "Vergleiche „aspettare“ (warten) und „aspettarsi“ (erwarten): „non me lo aspettavo“ heißt „das habe ich nicht erwartet“."
+  },
+  "adj": [
+   [
+    "m",
+    "inaspettato",
+    "inaspettati"
+   ],
+   [
+    "f",
+    "inaspettata",
+    "inaspettate"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein unerwarteter Besuch"
+   ],
+   [
+    "f",
+    "eine unerwartete Nachricht"
+   ],
+   [
+    "n",
+    "ein unerwartetes Geschenk"
+   ]
+  ],
+  "de_comp": ""
+ },
+ {
+  "id": "prevedibile",
+  "lv": "B1",
+  "topic": "Describing things",
+  "w": "prevedibile",
+  "say": "pre·ve·dì·bi·le",
+  "pos": "adjective",
+  "en": "predictable",
+  "de": "vorhersehbar",
+  "fa": "قابل پیش‌بینی",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Il finale di questo film è [prevedibile].",
+    "en": "The ending of this film is predictable.",
+    "de": "Das Ende dieses Films ist vorhersehbar.",
+    "fa": "پایان این فیلم قابل پیش‌بینی است."
+   },
+   {
+    "lv": "A2",
+    "it": "La sua reazione era [prevedibile], la conosco bene.",
+    "en": "Her reaction was predictable, I know her well.",
+    "de": "Ihre Reaktion war vorhersehbar, ich kenne sie gut.",
+    "fa": "واکنشش قابل پیش‌بینی بود، او را خوب می‌شناسم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Era [prevedibile] che i prezzi sarebbero aumentati durante l'estate.",
+    "en": "It was predictable that prices would go up in the summer.",
+    "de": "Es war vorhersehbar, dass die Preise im Sommer steigen würden.",
+    "fa": "قابل پیش‌بینی بود که قیمت‌ها در تابستان بالا برود."
+   }
+  ],
+  "fam": [
+   [
+    "prevedere",
+    "to foresee, to predict",
+    "vorhersehen",
+    "پیش‌بینی کردن"
+   ],
+   [
+    "la previsione",
+    "forecast, prediction",
+    "die Vorhersage",
+    "پیش‌بینی"
+   ],
+   [
+    "imprevedibile",
+    "unpredictable",
+    "unberechenbar",
+    "غیرقابل پیش‌بینی"
+   ]
+  ],
+  "tip": {
+   "en": "Pre- (before) + vedere (to see) + -ibile (that can be): exactly like German “vorhersehbar”.",
+   "de": "Pre- (vorher) + vedere (sehen) + -ibile (-bar): genau gebaut wie „vorhersehbar“."
+  },
+  "adj": [
+   [
+    "mf",
+    "prevedibile",
+    "prevedibili"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein vorhersehbarer Fehler"
+   ],
+   [
+    "f",
+    "eine vorhersehbare Reaktion"
+   ],
+   [
+    "n",
+    "ein vorhersehbares Ende"
+   ]
+  ],
+  "de_comp": "vorhersehbar, vorhersehbarer, am vorhersehbarsten"
+ },
+ {
+  "id": "probabile",
+  "lv": "B1",
+  "topic": "Describing things",
+  "w": "probabile",
+  "say": "pro·bà·bi·le",
+  "pos": "adjective",
+  "en": "probable, likely",
+  "de": "wahrscheinlich",
+  "fa": "محتمل",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Domani la pioggia è molto [probabile].",
+    "en": "Rain is very likely tomorrow.",
+    "de": "Morgen ist Regen sehr wahrscheinlich.",
+    "fa": "احتمال باران برای فردا زیاد است."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Non c'era traffico, quindi un ritardo era poco [probabile].",
+    "en": "There was no traffic, so a delay was not very likely.",
+    "de": "Es gab keinen Verkehr, also war eine Verspätung wenig wahrscheinlich.",
+    "fa": "ترافیک نبود، پس احتمال تأخیر کم بود."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "È [probabile] che il negozio sia già chiuso a quest'ora.",
+    "en": "The shop is probably already closed at this time.",
+    "de": "Wahrscheinlich ist das Geschäft um diese Uhrzeit schon geschlossen.",
+    "fa": "احتمالاً مغازه این ساعت دیگر بسته است."
+   }
+  ],
+  "fam": [
+   [
+    "probabilmente",
+    "probably",
+    "wahrscheinlich",
+    "احتمالاً"
+   ],
+   [
+    "la probabilità",
+    "probability",
+    "die Wahrscheinlichkeit",
+    "احتمال"
+   ],
+   [
+    "improbabile",
+    "unlikely",
+    "unwahrscheinlich",
+    "نامحتمل"
+   ]
+  ],
+  "tip": {
+   "en": "“È probabile che” takes the subjunctive, but “probabilmente” takes the normal indicative: “probabilmente è chiuso”.",
+   "de": "Nach „è probabile che“ steht der Congiuntivo, bei „probabilmente“ der normale Indikativ: „probabilmente è chiuso“."
+  },
+  "adj": [
+   [
+    "mf",
+    "probabile",
+    "probabili"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein wahrscheinlicher Grund"
+   ],
+   [
+    "f",
+    "eine wahrscheinliche Ursache"
+   ],
+   [
+    "n",
+    "ein wahrscheinliches Ergebnis"
+   ]
+  ],
+  "de_comp": "wahrscheinlich, wahrscheinlicher, am wahrscheinlichsten"
+ },
+ {
+  "id": "improbabile",
+  "lv": "B1",
+  "topic": "Describing things",
+  "w": "improbabile",
+  "say": "im·pro·bà·bi·le",
+  "pos": "adjective",
+  "en": "unlikely, improbable",
+  "de": "unwahrscheinlich",
+  "fa": "نامحتمل، بعید",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Una vittoria oggi è [improbabile].",
+    "en": "A win today is unlikely.",
+    "de": "Ein Sieg ist heute unwahrscheinlich.",
+    "fa": "بردن در بازی امروز بعید است."
+   },
+   {
+    "lv": "A2",
+    "it": "Mi ha raccontato una storia davvero [improbabile].",
+    "en": "He told me a really unlikely story.",
+    "de": "Er hat mir eine wirklich unwahrscheinliche Geschichte erzählt.",
+    "fa": "داستانی تعریف کرد که باورش واقعاً سخت بود."
+   },
+   {
+    "lv": "B1",
+    "it": "È [improbabile] che loro cambino idea all'ultimo momento.",
+    "en": "It's unlikely that they will change their minds at the last moment.",
+    "de": "Es ist unwahrscheinlich, dass sie es sich im letzten Moment anders überlegen.",
+    "fa": "بعید است در لحظه‌ی آخر نظرشان عوض شود."
+   }
+  ],
+  "fam": [
+   [
+    "probabile",
+    "likely",
+    "wahrscheinlich",
+    "محتمل"
+   ],
+   [
+    "l'improbabilità",
+    "improbability",
+    "die Unwahrscheinlichkeit",
+    "نامحتمل بودن"
+   ],
+   [
+    "impossibile",
+    "impossible",
+    "unmöglich",
+    "غیرممکن"
+   ]
+  ],
+  "tip": {
+   "en": "Before p and b the prefix in- becomes im-: improbabile, impossibile, imbattibile. “Che” is followed by the subjunctive.",
+   "de": "Vor p und b wird die Vorsilbe in- zu im-: improbabile, impossibile, imbattibile. Nach „che“ steht der Congiuntivo."
+  },
+  "adj": [
+   [
+    "mf",
+    "improbabile",
+    "improbabili"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein unwahrscheinlicher Fall"
+   ],
+   [
+    "f",
+    "eine unwahrscheinliche Geschichte"
+   ],
+   [
+    "n",
+    "ein unwahrscheinliches Ergebnis"
+   ]
+  ],
+  "de_comp": "unwahrscheinlich, unwahrscheinlicher, am unwahrscheinlichsten"
+ },
+ {
+  "id": "flessibile",
+  "lv": "B1",
+  "topic": "Describing things",
+  "w": "flessibile",
+  "say": "fles·sì·bi·le",
+  "pos": "adjective",
+  "en": "flexible",
+  "de": "flexibel, biegsam",
+  "fa": "انعطاف‌پذیر",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Nel mio lavoro l'orario è [flessibile].",
+    "en": "The working hours in my job are flexible.",
+    "de": "In meinem Job sind die Arbeitszeiten flexibel.",
+    "fa": "ساعت کاری من انعطاف‌پذیر است."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Cercavamo un tubo [flessibile] per il giardino.",
+    "en": "We were looking for a flexible hose for the garden.",
+    "de": "Wir haben einen biegsamen Schlauch für den Garten gesucht.",
+    "fa": "دنبال یک شلنگ نرم برای باغچه بودیم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Se tutti fossero un po' più [flessibili], troveremmo subito una data.",
+    "en": "If everyone were a little more flexible, we'd find a date at once.",
+    "de": "Wenn alle etwas flexibler wären, würden wir sofort einen Termin finden.",
+    "fa": "اگر همه کمی انعطاف‌پذیرتر بودند، فوراً یک تاریخ پیدا می‌کردیم."
+   }
+  ],
+  "fam": [
+   [
+    "la flessibilità",
+    "flexibility",
+    "die Flexibilität",
+    "انعطاف‌پذیری"
+   ],
+   [
+    "l'orario flessibile",
+    "flexible working hours",
+    "die Gleitzeit",
+    "ساعت کاری شناور"
+   ],
+   [
+    "rigido",
+    "rigid",
+    "starr",
+    "خشک، انعطاف‌ناپذیر"
+   ]
+  ],
+  "tip": {
+   "en": "Watch the spelling: Italian has -ss-, not -x-. The same happens in “tassi” (taxi) and “complesso” (complex).",
+   "de": "Achte auf die Schreibung: Im Italienischen steht -ss- statt -x-, wie in „tassi“ (Taxi) und „complesso“ (komplex)."
+  },
+  "adj": [
+   [
+    "mf",
+    "flessibile",
+    "flessibili"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein flexibler Plan"
+   ],
+   [
+    "f",
+    "eine flexible Lösung"
+   ],
+   [
+    "n",
+    "ein flexibles Material"
+   ]
+  ],
+  "de_comp": "flexibel, flexibler, am flexibelsten"
+ },
+ {
+  "id": "rigido",
+  "lv": "B1",
+  "topic": "Describing things",
+  "w": "rigido",
+  "w2": "rigida",
+  "say": "rì·gi·do",
+  "pos": "adjective",
+  "en": "rigid, stiff, strict",
+  "de": "starr, steif, streng",
+  "fa": "سفت، خشک، سخت‌گیرانه",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Questa scuola ha regole [rigide].",
+    "en": "This school has strict rules.",
+    "de": "Diese Schule hat strenge Regeln.",
+    "fa": "این مدرسه قوانین سخت‌گیرانه‌ای دارد."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Ho comprato una valigia [rigida], così niente si rompe.",
+    "en": "I bought a hard-shell suitcase, so nothing gets broken.",
+    "de": "Ich habe einen Hartschalenkoffer gekauft, so geht nichts kaputt.",
+    "fa": "یک چمدان سخت خریدم تا چیزی نشکند."
+   },
+   {
+    "lv": "B1",
+    "it": "Mio padre è meno [rigido] di quanto fosse quando eravamo piccoli.",
+    "en": "My father is less strict than he was when we were little.",
+    "de": "Mein Vater ist weniger streng als früher, als wir klein waren.",
+    "fa": "پدرم به سخت‌گیری زمانی که بچه بودیم نیست."
+   }
+  ],
+  "fam": [
+   [
+    "la rigidità",
+    "rigidity, stiffness",
+    "die Starrheit",
+    "سفتی، خشکی"
+   ],
+   [
+    "un inverno rigido",
+    "a harsh winter",
+    "ein strenger Winter",
+    "زمستان سخت"
+   ],
+   [
+    "flessibile",
+    "flexible",
+    "flexibel",
+    "انعطاف‌پذیر"
+   ]
+  ],
+  "tip": {
+   "en": "It describes materials, people, rules and even weather: “un clima rigido” is a very cold climate.",
+   "de": "Es beschreibt Material, Menschen, Regeln und sogar das Wetter: „un clima rigido“ ist ein sehr kaltes Klima."
+  },
+  "adj": [
+   [
+    "m",
+    "rigido",
+    "rigidi"
+   ],
+   [
+    "f",
+    "rigida",
+    "rigide"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein strenger Winter"
+   ],
+   [
+    "f",
+    "eine starre Regel"
+   ],
+   [
+    "n",
+    "ein starres Material"
+   ]
+  ],
+  "de_comp": "starr, starrer, am starrsten"
+ },
+ {
+  "id": "fragile",
+  "lv": "B1",
+  "topic": "Describing things",
+  "w": "fragile",
+  "say": "frà·gi·le",
+  "pos": "adjective",
+  "en": "fragile, delicate",
+  "de": "zerbrechlich",
+  "fa": "شکننده، ظریف",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Attenzione, questo vaso è [fragile]!",
+    "en": "Careful, this vase is fragile!",
+    "de": "Vorsicht, diese Vase ist zerbrechlich!",
+    "fa": "مواظب باش، این گلدان شکستنی است!"
+   },
+   {
+    "lv": "A2",
+    "it": "Ho messo i bicchieri [fragili] in una scatola a parte.",
+    "en": "I put the fragile glasses in a separate box.",
+    "de": "Ich habe die zerbrechlichen Gläser in eine extra Schachtel gelegt.",
+    "fa": "لیوان‌های شکستنی را در یک جعبه‌ی جدا گذاشتم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Sembra una donna forte, ma in realtà è piuttosto [fragile].",
+    "en": "She seems a strong woman, but she is actually rather fragile.",
+    "de": "Sie wirkt wie eine starke Frau, aber in Wirklichkeit ist sie recht zerbrechlich.",
+    "fa": "زن قوی‌ای به نظر می‌رسد، ولی در واقع نسبتاً شکننده است."
+   }
+  ],
+  "fam": [
+   [
+    "la fragilità",
+    "fragility",
+    "die Zerbrechlichkeit",
+    "شکنندگی"
+   ],
+   [
+    "rompersi",
+    "to break",
+    "kaputtgehen, zerbrechen",
+    "شکستن"
+   ],
+   [
+    "resistente",
+    "resistant, strong",
+    "widerstandsfähig",
+    "مقاوم"
+   ]
+  ],
+  "tip": {
+   "en": "The stress is on the first syllable: FRA-gi-le, with a soft g as in “gelato”. You will see it printed on parcels.",
+   "de": "Betont wird die erste Silbe: FRA-gi-le, mit weichem g wie in „gelato“. Das Wort steht auf vielen Paketen."
+  },
+  "adj": [
+   [
+    "mf",
+    "fragile",
+    "fragili"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein zerbrechlicher Teller"
+   ],
+   [
+    "f",
+    "eine zerbrechliche Vase"
+   ],
+   [
+    "n",
+    "ein zerbrechliches Glas"
+   ]
+  ],
+  "de_comp": "zerbrechlich, zerbrechlicher, am zerbrechlichsten"
+ },
+ {
+  "id": "resistente",
+  "lv": "B1",
+  "topic": "Describing things",
+  "w": "resistente",
+  "say": "re·si·stèn·te",
+  "pos": "adjective",
+  "en": "resistant, hard-wearing",
+  "de": "widerstandsfähig, robust",
+  "fa": "مقاوم، بادوام",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Queste scarpe sono comode e [resistenti].",
+    "en": "These shoes are comfortable and hard-wearing.",
+    "de": "Diese Schuhe sind bequem und robust.",
+    "fa": "این کفش‌ها راحت و بادوام هستند."
+   },
+   {
+    "lv": "A2",
+    "it": "Mio figlio ha voluto un orologio [resistente] all'acqua.",
+    "en": "My son wanted a water-resistant watch.",
+    "de": "Mein Sohn wollte eine wasserfeste Uhr.",
+    "fa": "پسرم یک ساعت ضدآب خواست."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Cerco una pianta [resistente] che non abbia bisogno di molta luce.",
+    "en": "I'm looking for a hardy plant that doesn't need much light.",
+    "de": "Ich suche eine robuste Pflanze, die nicht viel Licht braucht.",
+    "fa": "دنبال گیاه مقاومی هستم که به نور زیاد نیاز نداشته باشد."
+   }
+  ],
+  "fam": [
+   [
+    "resistere",
+    "to resist, to hold out",
+    "widerstehen, aushalten",
+    "مقاومت کردن"
+   ],
+   [
+    "la resistenza",
+    "resistance, stamina",
+    "der Widerstand, die Ausdauer",
+    "مقاومت، استقامت"
+   ],
+   [
+    "fragile",
+    "fragile",
+    "zerbrechlich",
+    "شکننده"
+   ]
+  ],
+  "tip": {
+   "en": "“Resistant to” is “resistente a”: “resistente al calore, all'acqua, al freddo”.",
+   "de": "„Beständig gegen“ heißt „resistente a“: „resistente al calore, all'acqua, al freddo“."
+  },
+  "adj": [
+   [
+    "mf",
+    "resistente",
+    "resistenti"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein widerstandsfähiger Stoff"
+   ],
+   [
+    "f",
+    "eine widerstandsfähige Pflanze"
+   ],
+   [
+    "n",
+    "ein widerstandsfähiges Material"
+   ]
+  ],
+  "de_comp": "widerstandsfähig, widerstandsfähiger, am widerstandsfähigsten"
+ },
+ {
+  "id": "robusto",
+  "lv": "B1",
+  "topic": "Describing things",
+  "w": "robusto",
+  "w2": "robusta",
+  "say": "ro·bù·sto",
+  "pos": "adjective",
+  "en": "sturdy, strong, stout",
+  "de": "robust, kräftig",
+  "fa": "محکم، تنومند",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Il tavolo è vecchio ma [robusto].",
+    "en": "The table is old but sturdy.",
+    "de": "Der Tisch ist alt, aber robust.",
+    "fa": "میز قدیمی ولی محکم است."
+   },
+   {
+    "lv": "A2",
+    "it": "Per la montagna ho comprato degli scarponi [robusti].",
+    "en": "I bought some sturdy boots for the mountains.",
+    "de": "Für die Berge habe ich robuste Wanderschuhe gekauft.",
+    "fa": "برای کوه یک جفت پوتین محکم خریدم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Ci ha aperto un uomo [robusto] con la barba, che parlava pianissimo.",
+    "en": "A stout man with a beard, who spoke very softly, opened the door to us.",
+    "de": "Ein kräftiger Mann mit Bart, der ganz leise sprach, machte uns auf.",
+    "fa": "مرد تنومند ریشویی که خیلی آهسته حرف می‌زد در را برایمان باز کرد."
+   }
+  ],
+  "fam": [
+   [
+    "la robustezza",
+    "sturdiness",
+    "die Robustheit",
+    "استحکام"
+   ],
+   [
+    "forte",
+    "strong",
+    "stark",
+    "قوی"
+   ],
+   [
+    "gracile",
+    "frail, slight",
+    "zart, schmächtig",
+    "نحیف، ظریف"
+   ]
+  ],
+  "tip": {
+   "en": "Of people, “robusto” is often a polite way of saying heavy. A “vino robusto” is a full-bodied wine.",
+   "de": "Bei Menschen ist „robusto“ oft eine höfliche Art, „ziemlich dick“ zu sagen. Ein „vino robusto“ ist ein kräftiger Wein."
+  },
+  "adj": [
+   [
+    "m",
+    "robusto",
+    "robusti"
+   ],
+   [
+    "f",
+    "robusta",
+    "robuste"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein kräftiger Mann"
+   ],
+   [
+    "f",
+    "eine robuste Tasche"
+   ],
+   [
+    "n",
+    "ein robustes Fahrrad"
+   ]
+  ],
+  "de_comp": "robust, robuster, am robustesten"
+ },
+ {
+  "id": "ruvido",
+  "lv": "B1",
+  "topic": "Describing things",
+  "w": "ruvido",
+  "w2": "ruvida",
+  "say": "rù·vi·do",
+  "pos": "adjective",
+  "en": "rough, coarse",
+  "de": "rau",
+  "fa": "زبر، خشن",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Questo asciugamano è vecchio e [ruvido].",
+    "en": "This towel is old and rough.",
+    "de": "Dieses Handtuch ist alt und rau.",
+    "fa": "این حوله کهنه و زبر است."
+   },
+   {
+    "lv": "A2",
+    "it": "D'inverno avevo sempre le mani [ruvide].",
+    "en": "In winter my hands were always rough.",
+    "de": "Im Winter hatte ich immer raue Hände.",
+    "fa": "زمستان‌ها همیشه دست‌هایم زبر بود."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Aveva modi un po' [ruvidi], ma era un uomo generoso.",
+    "en": "His manners were a little rough, but he was a generous man.",
+    "de": "Er hatte etwas raue Umgangsformen, war aber ein großzügiger Mensch.",
+    "fa": "رفتارش کمی خشن بود، ولی مرد سخاوتمندی بود."
+   }
+  ],
+  "fam": [
+   [
+    "la ruvidezza",
+    "roughness",
+    "die Rauheit",
+    "زبری"
+   ],
+   [
+    "la carta vetrata",
+    "sandpaper",
+    "das Schleifpapier",
+    "کاغذ سنباده"
+   ],
+   [
+    "liscio",
+    "smooth",
+    "glatt",
+    "صاف"
+   ]
+  ],
+  "tip": {
+   "en": "Mostly for surfaces you touch: skin, fabric, walls. The opposite is “liscio”. A rough sea, though, is “mare mosso”.",
+   "de": "Meist für Oberflächen, die man anfasst: Haut, Stoff, Wände. Das Gegenteil ist „liscio“. Raue See heißt aber „mare mosso“."
+  },
+  "adj": [
+   [
+    "m",
+    "ruvido",
+    "ruvidi"
+   ],
+   [
+    "f",
+    "ruvida",
+    "ruvide"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein rauer Stoff"
+   ],
+   [
+    "f",
+    "eine raue Hand"
+   ],
+   [
+    "n",
+    "ein raues Papier"
+   ]
+  ],
+  "de_comp": "rau, rauer, am rauesten"
+ },
+ {
+  "id": "trasparente",
+  "lv": "B1",
+  "topic": "Describing things",
+  "w": "trasparente",
+  "say": "tra·spa·rèn·te",
+  "pos": "adjective",
+  "en": "transparent, see-through",
+  "de": "durchsichtig, transparent",
+  "fa": "شفاف",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "L'acqua del lago è [trasparente].",
+    "en": "The water of the lake is clear.",
+    "de": "Das Wasser des Sees ist klar und durchsichtig.",
+    "fa": "آب دریاچه شفاف است."
+   },
+   {
+    "lv": "A2",
+    "it": "In aeroporto ho messo i liquidi in una busta [trasparente].",
+    "en": "At the airport I put the liquids in a transparent bag.",
+    "de": "Am Flughafen habe ich die Flüssigkeiten in einen durchsichtigen Beutel gesteckt.",
+    "fa": "در فرودگاه مایعات را در یک کیسه‌ی شفاف گذاشتم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Vorrei che l'azienda fosse più [trasparente] sui costi.",
+    "en": "I wish the company were more transparent about costs.",
+    "de": "Ich wünschte, die Firma wäre bei den Kosten transparenter.",
+    "fa": "کاش شرکت درباره‌ی هزینه‌ها شفاف‌تر بود."
+   }
+  ],
+  "fam": [
+   [
+    "la trasparenza",
+    "transparency",
+    "die Transparenz",
+    "شفافیت"
+   ],
+   [
+    "il vetro",
+    "glass (material)",
+    "das Glas",
+    "شیشه"
+   ],
+   [
+    "opaco",
+    "opaque, matt",
+    "undurchsichtig, matt",
+    "مات، کدر"
+   ]
+  ],
+  "tip": {
+   "en": "Italian drops the n of “trans-” in many words: trasparente, trasporto, trasferire.",
+   "de": "Das Italienische lässt in vielen Wörtern das n von „trans-“ weg: trasparente, trasporto, trasferire."
+  },
+  "adj": [
+   [
+    "mf",
+    "trasparente",
+    "trasparenti"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein durchsichtiger Stoff"
+   ],
+   [
+    "f",
+    "eine durchsichtige Tüte"
+   ],
+   [
+    "n",
+    "ein durchsichtiges Glas"
+   ]
+  ],
+  "de_comp": "transparent, transparenter, am transparentesten"
+ },
+ {
+  "id": "opaco",
+  "lv": "B1",
+  "topic": "Describing things",
+  "w": "opaco",
+  "w2": "opaca",
+  "say": "o·pà·co",
+  "pos": "adjective",
+  "en": "matt, opaque, dull",
+  "de": "matt, undurchsichtig",
+  "fa": "مات، کدر",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Il vetro del bagno è [opaco].",
+    "en": "The bathroom window has frosted glass.",
+    "de": "Die Scheibe im Bad ist aus Milchglas.",
+    "fa": "شیشه‌ی حمام مات است."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Ho stampato le foto su carta [opaca].",
+    "en": "I printed the photos on matt paper.",
+    "de": "Ich habe die Fotos auf mattem Papier ausgedruckt.",
+    "fa": "عکس‌ها را روی کاغذ مات چاپ کردم."
+   },
+   {
+    "lv": "B1",
+    "it": "Questi bicchieri diventano [opachi] se li lavi in lavastoviglie.",
+    "en": "These glasses turn cloudy if you wash them in the dishwasher.",
+    "de": "Diese Gläser werden trüb, wenn man sie in der Spülmaschine wäscht.",
+    "fa": "این لیوان‌ها اگر در ماشین ظرفشویی شسته شوند کدر می‌شوند."
+   }
+  ],
+  "fam": [
+   [
+    "l'opacità",
+    "opacity, dullness",
+    "die Mattheit, die Trübung",
+    "ماتی، کدری"
+   ],
+   [
+    "lucido",
+    "shiny",
+    "glänzend",
+    "براق"
+   ],
+   [
+    "trasparente",
+    "transparent",
+    "durchsichtig",
+    "شفاف"
+   ]
+  ],
+  "tip": {
+   "en": "The plural keeps the hard k sound with an h: “opachi, opache”.",
+   "de": "Im Plural bleibt der harte k-Laut durch ein h erhalten: „opachi, opache“."
+  },
+  "adj": [
+   [
+    "m",
+    "opaco",
+    "opachi"
+   ],
+   [
+    "f",
+    "opaca",
+    "opache"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein matter Lack"
+   ],
+   [
+    "f",
+    "eine matte Farbe"
+   ],
+   [
+    "n",
+    "ein mattes Glas"
+   ]
+  ],
+  "de_comp": "matt, matter, am mattesten"
+ },
+ {
+  "id": "lucido",
+  "lv": "B1",
+  "topic": "Describing things",
+  "w": "lucido",
+  "w2": "lucida",
+  "say": "lù·ci·do",
+  "pos": "adjective",
+  "en": "shiny, lucid",
+  "de": "glänzend, klar (im Kopf)",
+  "fa": "براق، هوشیار",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Il pavimento è pulito e [lucido].",
+    "en": "The floor is clean and shiny.",
+    "de": "Der Boden ist sauber und glänzt.",
+    "fa": "کف زمین تمیز و براق است."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Per il matrimonio portavo un paio di scarpe nere [lucide].",
+    "en": "I wore a pair of shiny black shoes to the wedding.",
+    "de": "Zur Hochzeit trug ich ein Paar glänzende schwarze Schuhe.",
+    "fa": "برای عروسی یک جفت کفش سیاه براق پوشیده بودم."
+   },
+   {
+    "lv": "B1",
+    "it": "Ha novantacinque anni, ma è ancora perfettamente [lucida].",
+    "en": "She is ninety-five, but her mind is still perfectly clear.",
+    "de": "Sie ist fünfundneunzig, aber geistig noch völlig klar.",
+    "fa": "نودوپنج سال دارد، ولی هنوز کاملاً هوشیار است."
+   }
+  ],
+  "fam": [
+   [
+    "lucidare",
+    "to polish",
+    "polieren",
+    "برق انداختن"
+   ],
+   [
+    "la luce",
+    "light",
+    "das Licht",
+    "نور"
+   ],
+   [
+    "opaco",
+    "matt",
+    "matt",
+    "مات"
+   ]
+  ],
+  "tip": {
+   "en": "Said of a person, “lucido” means that he or she thinks clearly. Shoe polish is “il lucido da scarpe”.",
+   "de": "Von einer Person gesagt heißt „lucido“, dass sie klar denkt. Schuhcreme heißt „il lucido da scarpe“."
+  },
+  "adj": [
+   [
+    "m",
+    "lucido",
+    "lucidi"
+   ],
+   [
+    "f",
+    "lucida",
+    "lucide"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein glänzender Boden"
+   ],
+   [
+    "f",
+    "eine glänzende Oberfläche"
+   ],
+   [
+    "n",
+    "ein glänzendes Auto"
+   ]
+  ],
+  "de_comp": ""
+ },
+ {
+  "id": "appuntito",
+  "lv": "B1",
+  "topic": "Describing things",
+  "w": "appuntito",
+  "w2": "appuntita",
+  "say": "ap·pun·tì·to",
+  "pos": "adjective",
+  "en": "pointed, sharp",
+  "de": "spitz",
+  "fa": "نوک‌تیز",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "La matita non è [appuntita].",
+    "en": "The pencil isn't sharp.",
+    "de": "Der Bleistift ist nicht spitz.",
+    "fa": "مداد نوک‌تیز نیست."
+   },
+   {
+    "lv": "A2",
+    "it": "Il gatto aveva le orecchie [appuntite] e la coda lunga.",
+    "en": "The cat had pointed ears and a long tail.",
+    "de": "Die Katze hatte spitze Ohren und einen langen Schwanz.",
+    "fa": "گربه گوش‌های نوک‌تیز و دم بلندی داشت."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Fa' attenzione che i bambini non tocchino quei rami [appuntiti].",
+    "en": "Make sure the children don't touch those sharp branches.",
+    "de": "Pass auf, dass die Kinder diese spitzen Äste nicht anfassen.",
+    "fa": "مواظب باش بچه‌ها به آن شاخه‌های نوک‌تیز دست نزنند."
+   }
+  ],
+  "fam": [
+   [
+    "la punta",
+    "point, tip",
+    "die Spitze",
+    "نوک"
+   ],
+   [
+    "temperare",
+    "to sharpen (a pencil)",
+    "(einen Bleistift) spitzen",
+    "تراشیدن (مداد)"
+   ],
+   [
+    "affilato",
+    "sharp (blade)",
+    "scharf (Klinge)",
+    "تیز، برنده"
+   ]
+  ],
+  "tip": {
+   "en": "“Appuntito” has a sharp point; “affilato” has a sharp blade. A sharp knife is “un coltello affilato”.",
+   "de": "„Appuntito“ heißt spitz, „affilato“ heißt scharf geschliffen. Ein scharfes Messer ist „un coltello affilato“."
+  },
+  "adj": [
+   [
+    "m",
+    "appuntito",
+    "appuntiti"
+   ],
+   [
+    "f",
+    "appuntita",
+    "appuntite"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein spitzer Bleistift"
+   ],
+   [
+    "f",
+    "eine spitze Nase"
+   ],
+   [
+    "n",
+    "ein spitzes Messer"
+   ]
+  ],
+  "de_comp": "spitz, spitzer, am spitzesten"
+ },
+ {
+  "id": "storto",
+  "lv": "B1",
+  "topic": "Describing things",
+  "w": "storto",
+  "w2": "storta",
+  "say": "stòr·to",
+  "pos": "adjective",
+  "en": "crooked, bent",
+  "de": "schief, krumm",
+  "fa": "کج",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Il quadro in salotto è [storto].",
+    "en": "The picture in the living room is crooked.",
+    "de": "Das Bild im Wohnzimmer hängt schief.",
+    "fa": "تابلوی پذیرایی کج است."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Da bambino avevo i denti [storti] e portavo l'apparecchio.",
+    "en": "As a child I had crooked teeth and wore braces.",
+    "de": "Als Kind hatte ich schiefe Zähne und trug eine Spange.",
+    "fa": "بچه که بودم دندان‌هایم کج بود و ارتودنسی داشتم."
+   },
+   {
+    "lv": "B1",
+    "it": "Oggi mi va tutto [storto], sarebbe meglio tornare a letto.",
+    "en": "Everything is going wrong for me today, I'd better go back to bed.",
+    "de": "Heute geht mir alles schief, ich sollte besser wieder ins Bett gehen.",
+    "fa": "امروز همه‌چیز برایم خراب از آب درمی‌آید، بهتر است برگردم توی رختخواب."
+   }
+  ],
+  "fam": [
+   [
+    "andare storto",
+    "to go wrong",
+    "schiefgehen",
+    "خراب شدن، درست پیش نرفتن"
+   ],
+   [
+    "guardare storto",
+    "to give a dirty look",
+    "schief ansehen",
+    "چپ‌چپ نگاه کردن"
+   ],
+   [
+    "dritto",
+    "straight",
+    "gerade",
+    "صاف، راست"
+   ]
+  ],
+  "tip": {
+   "en": "“Andare storto” works just like German “schiefgehen”: something goes wrong. The opposite of “storto” is “dritto”.",
+   "de": "„Andare storto“ funktioniert genau wie „schiefgehen“. Das Gegenteil von „storto“ ist „dritto“ (gerade)."
+  },
+  "adj": [
+   [
+    "m",
+    "storto",
+    "storti"
+   ],
+   [
+    "f",
+    "storta",
+    "storte"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein schiefer Turm"
+   ],
+   [
+    "f",
+    "eine krumme Linie"
+   ],
+   [
+    "n",
+    "ein schiefes Bild"
+   ]
+  ],
+  "de_comp": "schief, schiefer, am schiefsten"
+ },
+ {
+  "id": "ampio",
+  "lv": "B1",
+  "topic": "Describing things",
+  "w": "ampio",
+  "w2": "ampia",
+  "say": "àm·pio",
+  "pos": "adjective",
+  "en": "wide, spacious, broad",
+  "de": "weit, geräumig",
+  "fa": "وسیع، جادار",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Il soggiorno è [ampio] e luminoso.",
+    "en": "The living room is spacious and bright.",
+    "de": "Das Wohnzimmer ist geräumig und hell.",
+    "fa": "اتاق نشیمن جادار و روشن است."
+   },
+   {
+    "lv": "A2",
+    "it": "In estate portavo spesso delle gonne [ampie] e leggere.",
+    "en": "In summer I often wore wide, light skirts.",
+    "de": "Im Sommer trug ich oft weite, leichte Röcke.",
+    "fa": "تابستان‌ها اغلب دامن‌های گشاد و سبک می‌پوشیدم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "La biblioteca offre un'[ampia] scelta di libri in lingua straniera.",
+    "en": "The library offers a wide choice of books in foreign languages.",
+    "de": "Die Bibliothek bietet eine große Auswahl an fremdsprachigen Büchern.",
+    "fa": "کتابخانه مجموعه‌ی گسترده‌ای از کتاب‌های خارجی دارد."
+   }
+  ],
+  "fam": [
+   [
+    "ampliare",
+    "to extend, to expand",
+    "erweitern",
+    "گسترش دادن"
+   ],
+   [
+    "l'ampiezza",
+    "width, extent",
+    "die Weite",
+    "وسعت"
+   ],
+   [
+    "spazioso",
+    "spacious",
+    "geräumig",
+    "جادار"
+   ]
+  ],
+  "tip": {
+   "en": "“Ampio” is more elegant than “largo” or “grande”. The irregular superlative “amplissimo” is rare; say “molto ampio”.",
+   "de": "„Ampio“ klingt gewählter als „largo“ oder „grande“. Der unregelmäßige Superlativ „amplissimo“ ist selten; sag „molto ampio“."
+  },
+  "adj": [
+   [
+    "m",
+    "ampio",
+    "ampi"
+   ],
+   [
+    "f",
+    "ampia",
+    "ampie"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein weiter Rock"
+   ],
+   [
+    "f",
+    "eine geräumige Küche"
+   ],
+   [
+    "n",
+    "ein geräumiges Zimmer"
+   ]
+  ],
+  "de_comp": "geräumig, geräumiger, am geräumigsten"
+ },
+ {
+  "id": "enorme",
+  "lv": "B1",
+  "topic": "Describing things",
+  "w": "enorme",
+  "say": "e·nòr·me",
+  "pos": "adjective",
+  "en": "huge, enormous",
+  "de": "riesig, enorm",
+  "fa": "عظیم، خیلی بزرگ",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Il loro cane è [enorme]!",
+    "en": "Their dog is huge!",
+    "de": "Ihr Hund ist riesig!",
+    "fa": "سگ آن‌ها خیلی بزرگ است!"
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Abbiamo mangiato una pizza [enorme] in due.",
+    "en": "The two of us shared a huge pizza.",
+    "de": "Wir haben zu zweit eine riesige Pizza gegessen.",
+    "fa": "دونفری یک پیتزای خیلی بزرگ خوردیم."
+   },
+   {
+    "lv": "B1",
+    "it": "Mi hai fatto un favore [enorme], non so come ringraziarti.",
+    "en": "You've done me a huge favour, I don't know how to thank you.",
+    "de": "Du hast mir einen riesigen Gefallen getan, ich weiß nicht, wie ich dir danken soll.",
+    "fa": "لطف بزرگی به من کردی، نمی‌دانم چطور تشکر کنم."
+   }
+  ],
+  "fam": [
+   [
+    "enormemente",
+    "enormously",
+    "enorm",
+    "بسیار زیاد"
+   ],
+   [
+    "gigantesco",
+    "gigantic",
+    "gigantisch",
+    "غول‌آسا"
+   ],
+   [
+    "minuscolo",
+    "tiny",
+    "winzig",
+    "خیلی کوچک، ریز"
+   ]
+  ],
+  "tip": {
+   "en": "It already means “very big”, so people normally do not say “molto enorme”. Masculine and feminine are the same.",
+   "de": "Es heißt schon „sehr groß“, deshalb sagt man normalerweise nicht „molto enorme“. Maskulin und feminin sind gleich."
+  },
+  "adj": [
+   [
+    "mf",
+    "enorme",
+    "enormi"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein riesiger Hund"
+   ],
+   [
+    "f",
+    "eine riesige Pizza"
+   ],
+   [
+    "n",
+    "ein riesiges Haus"
+   ]
+  ],
+  "de_comp": ""
+ },
+ {
+  "id": "minuscolo",
+  "lv": "B1",
+  "topic": "Describing things",
+  "w": "minuscolo",
+  "w2": "minuscola",
+  "say": "mi·nù·sco·lo",
+  "pos": "adjective",
+  "en": "tiny; lower-case",
+  "de": "winzig; kleingeschrieben",
+  "fa": "خیلی کوچک، ریز؛ حرف کوچک",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Abito in un appartamento [minuscolo].",
+    "en": "I live in a tiny flat.",
+    "de": "Ich wohne in einer winzigen Wohnung.",
+    "fa": "در یک آپارتمان خیلی کوچک زندگی می‌کنم."
+   },
+   {
+    "lv": "A2",
+    "it": "Il ristorante era [minuscolo], c'erano solo quattro tavoli.",
+    "en": "The restaurant was tiny, there were only four tables.",
+    "de": "Das Restaurant war winzig, es gab nur vier Tische.",
+    "fa": "رستوران خیلی کوچک بود، فقط چهار میز داشت."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "In italiano i giorni della settimana si scrivono con la lettera [minuscola].",
+    "en": "In Italian, days of the week are written with a small letter.",
+    "de": "Im Italienischen schreibt man die Wochentage klein.",
+    "fa": "در ایتالیایی روزهای هفته را با حرف کوچک می‌نویسند."
+   }
+  ],
+  "fam": [
+   [
+    "maiuscolo",
+    "upper-case",
+    "großgeschrieben",
+    "حرف بزرگ"
+   ],
+   [
+    "la lettera minuscola",
+    "small letter",
+    "der Kleinbuchstabe",
+    "حرف کوچک"
+   ],
+   [
+    "enorme",
+    "huge",
+    "riesig",
+    "عظیم"
+   ]
+  ],
+  "tip": {
+   "en": "Two meanings: very small, and small letters. In Italian months, days, languages and nationalities as adjectives are “minuscolo”.",
+   "de": "Zwei Bedeutungen: winzig und kleingeschrieben. Monate, Tage, Sprachen und Nationalitätsadjektive schreibt man im Italienischen klein."
+  },
+  "adj": [
+   [
+    "m",
+    "minuscolo",
+    "minuscoli"
+   ],
+   [
+    "f",
+    "minuscola",
+    "minuscole"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein winziger Raum"
+   ],
+   [
+    "f",
+    "eine winzige Wohnung"
+   ],
+   [
+    "n",
+    "ein winziges Dorf"
+   ]
+  ],
+  "de_comp": "winzig, winziger, am winzigsten"
+ },
+ {
+  "id": "superficiale",
+  "lv": "B1",
+  "topic": "Describing things",
+  "w": "superficiale",
+  "say": "su·per·fi·cià·le",
+  "pos": "adjective",
+  "en": "superficial, shallow",
+  "de": "oberflächlich",
+  "fa": "سطحی",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Non è grave, la ferita è [superficiale].",
+    "en": "It's not serious, the wound is superficial.",
+    "de": "Es ist nicht schlimm, die Wunde ist oberflächlich.",
+    "fa": "چیز مهمی نیست، زخم سطحی است."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Alla festa ho fatto solo conversazioni [superficiali].",
+    "en": "At the party I only had superficial conversations.",
+    "de": "Auf der Party habe ich nur oberflächliche Gespräche geführt.",
+    "fa": "در مهمانی فقط صحبت‌های سطحی داشتم."
+   },
+   {
+    "lv": "B1",
+    "it": "All'inizio lo credevo [superficiale], invece è una persona molto attenta.",
+    "en": "At first I thought he was shallow, but he's actually a very thoughtful person.",
+    "de": "Anfangs hielt ich ihn für oberflächlich, dabei ist er ein sehr aufmerksamer Mensch.",
+    "fa": "اولش فکر می‌کردم آدم سطحی‌ای است، ولی خیلی بادقت و باتوجه است."
+   }
+  ],
+  "fam": [
+   [
+    "la superficie",
+    "surface",
+    "die Oberfläche",
+    "سطح"
+   ],
+   [
+    "superficialmente",
+    "superficially",
+    "oberflächlich",
+    "به‌طور سطحی"
+   ],
+   [
+    "profondo",
+    "deep",
+    "tief",
+    "عمیق"
+   ]
+  ],
+  "tip": {
+   "en": "Same picture in all three languages: “superficie” is the surface, German “Oberfläche”. Shallow water, however, is “acqua bassa”.",
+   "de": "Dasselbe Bild wie im Deutschen: „superficie“ ist die Oberfläche. Flaches Wasser heißt aber „acqua bassa“."
+  },
+  "adj": [
+   [
+    "mf",
+    "superficiale",
+    "superficiali"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein oberflächlicher Mensch"
+   ],
+   [
+    "f",
+    "eine oberflächliche Wunde"
+   ],
+   [
+    "n",
+    "ein oberflächliches Gespräch"
+   ]
+  ],
+  "de_comp": "oberflächlich, oberflächlicher, am oberflächlichsten"
+ },
+ {
+  "id": "intenso",
+  "lv": "B1",
+  "topic": "Describing things",
+  "w": "intenso",
+  "w2": "intensa",
+  "say": "in·tèn·so",
+  "pos": "adjective",
+  "en": "intense, busy",
+  "de": "intensiv, stark",
+  "fa": "شدید، پرفشار",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Questo caffè ha un sapore [intenso].",
+    "en": "This coffee has an intense flavour.",
+    "de": "Dieser Kaffee hat einen intensiven Geschmack.",
+    "fa": "این قهوه طعم تندوقوی‌ای دارد."
+   },
+   {
+    "lv": "A2",
+    "it": "È stata una settimana [intensa] e adesso ho bisogno di riposo.",
+    "en": "It was a busy week and now I need a rest.",
+    "de": "Es war eine anstrengende Woche und jetzt brauche ich Ruhe.",
+    "fa": "هفته‌ی پرکاری بود و حالا به استراحت نیاز دارم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Il dolore era così [intenso] che ho dovuto chiamare il medico.",
+    "en": "The pain was so intense that I had to call the doctor.",
+    "de": "Der Schmerz war so stark, dass ich den Arzt rufen musste.",
+    "fa": "درد آن‌قدر شدید بود که مجبور شدم به دکتر زنگ بزنم."
+   }
+  ],
+  "fam": [
+   [
+    "l'intensità",
+    "intensity",
+    "die Intensität",
+    "شدت"
+   ],
+   [
+    "intensamente",
+    "intensely",
+    "intensiv",
+    "به‌شدت"
+   ],
+   [
+    "il corso intensivo",
+    "intensive course",
+    "der Intensivkurs",
+    "دوره‌ی فشرده"
+   ]
+  ],
+  "tip": {
+   "en": "A “corso intensivo” is an intensive course, but a tiring, full day is “una giornata intensa”.",
+   "de": "Ein Intensivkurs ist ein „corso intensivo“, aber ein voller, anstrengender Tag ist „una giornata intensa“."
+  },
+  "adj": [
+   [
+    "m",
+    "intenso",
+    "intensi"
+   ],
+   [
+    "f",
+    "intensa",
+    "intense"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein intensiver Duft"
+   ],
+   [
+    "f",
+    "eine intensive Farbe"
+   ],
+   [
+    "n",
+    "ein intensives Gespräch"
+   ]
+  ],
+  "de_comp": "intensiv, intensiver, am intensivsten"
+ },
+ {
+  "id": "efficace",
+  "lv": "B1",
+  "topic": "Describing things",
+  "w": "efficace",
+  "say": "ef·fi·cà·ce",
+  "pos": "adjective",
+  "en": "effective",
+  "de": "wirksam, effektiv",
+  "fa": "مؤثر",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Questa medicina è molto [efficace].",
+    "en": "This medicine is very effective.",
+    "de": "Dieses Medikament ist sehr wirksam.",
+    "fa": "این دارو خیلی مؤثر است."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Ho trovato un metodo [efficace] per imparare i verbi.",
+    "en": "I've found an effective method for learning verbs.",
+    "de": "Ich habe eine wirksame Methode gefunden, um Verben zu lernen.",
+    "fa": "روش مؤثری برای یاد گرفتن فعل‌ها پیدا کردم."
+   },
+   {
+    "lv": "B1",
+    "it": "Credo che un messaggio breve sia più [efficace] di un lungo discorso.",
+    "en": "I think a short message is more effective than a long speech.",
+    "de": "Ich glaube, eine kurze Nachricht ist wirksamer als eine lange Rede.",
+    "fa": "فکر می‌کنم یک پیام کوتاه از یک سخنرانی طولانی مؤثرتر است."
+   }
+  ],
+  "fam": [
+   [
+    "l'efficacia",
+    "effectiveness",
+    "die Wirksamkeit",
+    "اثربخشی"
+   ],
+   [
+    "efficacemente",
+    "effectively",
+    "wirksam",
+    "به‌طور مؤثر"
+   ],
+   [
+    "efficiente",
+    "efficient",
+    "effizient",
+    "کارآمد"
+   ]
+  ],
+  "tip": {
+   "en": "“Efficace” gets the result (effective); “efficiente” works quickly without waste (efficient).",
+   "de": "„Efficace“ erreicht das Ziel (wirksam); „efficiente“ arbeitet schnell und ohne Verschwendung (effizient)."
+  },
+  "adj": [
+   [
+    "mf",
+    "efficace",
+    "efficaci"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein wirksamer Schutz"
+   ],
+   [
+    "f",
+    "eine wirksame Methode"
+   ],
+   [
+    "n",
+    "ein wirksames Mittel"
+   ]
+  ],
+  "de_comp": "wirksam, wirksamer, am wirksamsten"
+ },
+ {
+  "id": "disponibilita",
+  "lv": "B1",
+  "topic": "Describing things",
+  "w": "la disponibilità",
+  "say": "di·spo·ni·bi·li·tà",
+  "pos": "noun",
+  "en": "availability, willingness to help",
+  "de": "die Verfügbarkeit, die Hilfsbereitschaft",
+  "fa": "در دسترس بودن، آمادگی برای کمک",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Grazie mille per la Sua [disponibilità].",
+    "en": "Thank you very much for your help.",
+    "de": "Vielen Dank für Ihre Hilfsbereitschaft.",
+    "fa": "از لطف و همراهی شما بسیار ممنونم."
+   },
+   {
+    "lv": "A2",
+    "it": "Ho chiamato l'albergo per controllare la [disponibilità] delle camere.",
+    "en": "I called the hotel to check room availability.",
+    "de": "Ich habe das Hotel angerufen, um die Verfügbarkeit der Zimmer zu prüfen.",
+    "fa": "به هتل زنگ زدم تا ببینم اتاق خالی دارند یا نه."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Le chiederei di comunicarmi la Sua [disponibilità] per un colloquio.",
+    "en": "I would ask you to let me know when you are available for an interview.",
+    "de": "Ich möchte Sie bitten, mir mitzuteilen, wann Sie für ein Gespräch Zeit haben.",
+    "fa": "لطفاً به من اطلاع دهید چه زمانی برای مصاحبه وقت دارید."
+   }
+  ],
+  "fam": [
+   [
+    "disponibile",
+    "available, helpful",
+    "verfügbar, hilfsbereit",
+    "در دسترس، آماده‌ی کمک"
+   ],
+   [
+    "disporre di",
+    "to have at one's disposal",
+    "verfügen über",
+    "در اختیار داشتن"
+   ],
+   [
+    "salvo disponibilità",
+    "subject to availability",
+    "je nach Verfügbarkeit",
+    "در صورت موجود بودن"
+   ]
+  ],
+  "tip": {
+   "en": "Very useful in emails: “Grazie per la disponibilità” closes a request politely. Words in -tà never change in the plural.",
+   "de": "Sehr nützlich in E-Mails: „Grazie per la disponibilità“ ist ein höflicher Schluss. Wörter auf -tà bleiben im Plural gleich."
+  },
+  "it": [
+   [
+    "f",
+    "la disponibilità",
+    "le disponibilità",
+    "una disponibilità"
+   ]
+  ],
+  "de_f": [
+   [
+    "f",
+    "die Verfügbarkeit",
+    "",
+    ""
+   ],
+   [
+    "f",
+    "die Hilfsbereitschaft",
+    "",
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "vantaggioso",
+  "lv": "B1",
+  "topic": "Describing things",
+  "w": "vantaggioso",
+  "w2": "vantaggiosa",
+  "say": "van·tag·gió·so",
+  "pos": "adjective",
+  "en": "advantageous, good value",
+  "de": "vorteilhaft, günstig",
+  "fa": "به‌صرفه، سودمند",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Questa offerta è molto [vantaggiosa].",
+    "en": "This offer is very good value.",
+    "de": "Dieses Angebot ist sehr günstig.",
+    "fa": "این پیشنهاد خیلی به‌صرفه است."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Abbiamo trovato due biglietti a un prezzo [vantaggioso].",
+    "en": "We found two tickets at a good price.",
+    "de": "Wir haben zwei Tickets zu einem günstigen Preis gefunden.",
+    "fa": "دو بلیت با قیمت مناسب پیدا کردیم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Se il contratto non fosse [vantaggioso] per entrambi, non lo firmerei.",
+    "en": "If the contract weren't advantageous for both of us, I wouldn't sign it.",
+    "de": "Wenn der Vertrag nicht für beide vorteilhaft wäre, würde ich ihn nicht unterschreiben.",
+    "fa": "اگر قرارداد به نفع هر دو طرف نبود، امضایش نمی‌کردم."
+   }
+  ],
+  "fam": [
+   [
+    "il vantaggio",
+    "advantage",
+    "der Vorteil",
+    "مزیت"
+   ],
+   [
+    "conveniente",
+    "good value",
+    "preisgünstig",
+    "به‌صرفه"
+   ],
+   [
+    "svantaggioso",
+    "disadvantageous",
+    "nachteilig",
+    "زیان‌بار، به ضرر"
+   ]
+  ],
+  "tip": {
+   "en": "Common with “prezzo”, “offerta” and “condizioni”. In everyday shopping people prefer “conveniente”.",
+   "de": "Häufig mit „prezzo“, „offerta“ und „condizioni“. Beim normalen Einkaufen sagt man eher „conveniente“."
+  },
+  "adj": [
+   [
+    "m",
+    "vantaggioso",
+    "vantaggiosi"
+   ],
+   [
+    "f",
+    "vantaggiosa",
+    "vantaggiose"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein vorteilhafter Vertrag"
+   ],
+   [
+    "f",
+    "eine vorteilhafte Lage"
+   ],
+   [
+    "n",
+    "ein günstiges Angebot"
+   ]
+  ],
+  "de_comp": "vorteilhaft, vorteilhafter, am vorteilhaftesten"
+ },
+ {
+  "id": "svantaggio",
+  "lv": "B1",
+  "topic": "Describing things",
+  "w": "lo svantaggio",
+  "say": "svan·tàg·gio",
+  "pos": "noun",
+  "en": "disadvantage, drawback",
+  "de": "der Nachteil",
+  "fa": "عیب، نقطه‌ضعف",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "L'unico [svantaggio] è il prezzo.",
+    "en": "The only disadvantage is the price.",
+    "de": "Der einzige Nachteil ist der Preis.",
+    "fa": "تنها عیبش قیمت است."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Abbiamo parlato dei vantaggi e degli [svantaggi] di questo lavoro.",
+    "en": "We talked about the advantages and disadvantages of this job.",
+    "de": "Wir haben über die Vor- und Nachteile dieser Arbeit gesprochen.",
+    "fa": "درباره‌ی مزایا و معایب این کار صحبت کردیم."
+   },
+   {
+    "lv": "B1",
+    "it": "Chi non sa usare il computer oggi è in [svantaggio].",
+    "en": "Anyone who can't use a computer today is at a disadvantage.",
+    "de": "Wer heute nicht mit dem Computer umgehen kann, ist im Nachteil.",
+    "fa": "امروز کسی که کار با کامپیوتر را بلد نیست از بقیه عقب است."
+   }
+  ],
+  "fam": [
+   [
+    "il vantaggio",
+    "advantage",
+    "der Vorteil",
+    "مزیت"
+   ],
+   [
+    "essere in svantaggio",
+    "to be at a disadvantage; to be behind",
+    "im Nachteil sein; zurückliegen",
+    "عقب بودن"
+   ],
+   [
+    "svantaggioso",
+    "disadvantageous",
+    "nachteilig",
+    "زیان‌بار، به ضرر"
+   ]
+  ],
+  "tip": {
+   "en": "It starts with s + consonant, so the article is “lo, gli, uno”. In sport “essere in svantaggio” means to be losing.",
+   "de": "Es beginnt mit s + Konsonant, also Artikel „lo, gli, uno“. Im Sport heißt „essere in svantaggio“ zurückliegen."
+  },
+  "it": [
+   [
+    "m",
+    "lo svantaggio",
+    "gli svantaggi",
+    "uno svantaggio"
+   ]
+  ],
+  "de_f": [
+   [
+    "m",
+    "der Nachteil",
+    "die Nachteile",
+    "ein Nachteil"
+   ]
+  ]
+ },
+ {
+  "id": "vantaggio",
+  "lv": "B1",
+  "topic": "Describing things",
+  "w": "il vantaggio",
+  "say": "van·tàg·gio",
+  "pos": "noun",
+  "en": "advantage, lead",
+  "de": "der Vorteil, der Vorsprung",
+  "fa": "مزیت، برتری",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Abitare in centro ha molti [vantaggi].",
+    "en": "Living in the centre has many advantages.",
+    "de": "Im Zentrum zu wohnen hat viele Vorteile.",
+    "fa": "زندگی در مرکز شهر مزایای زیادی دارد."
+   },
+   {
+    "lv": "A2",
+    "it": "Alla fine del primo tempo avevamo due gol di [vantaggio].",
+    "en": "At the end of the first half we had a two-goal lead.",
+    "de": "Am Ende der ersten Halbzeit hatten wir zwei Tore Vorsprung.",
+    "fa": "در پایان نیمه‌ی اول دو گل جلو بودیم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Il [vantaggio] di lavorare da casa è che si risparmia tempo.",
+    "en": "The advantage of working from home is that you save time.",
+    "de": "Der Vorteil der Arbeit von zu Hause ist, dass man Zeit spart.",
+    "fa": "مزیت کار در خانه این است که در وقت صرفه‌جویی می‌شود."
+   }
+  ],
+  "fam": [
+   [
+    "vantaggioso",
+    "advantageous",
+    "vorteilhaft",
+    "سودمند"
+   ],
+   [
+    "trarre vantaggio da",
+    "to benefit from",
+    "Nutzen ziehen aus",
+    "سود بردن از"
+   ],
+   [
+    "lo svantaggio",
+    "disadvantage",
+    "der Nachteil",
+    "عیب"
+   ]
+  ],
+  "tip": {
+   "en": "In sport, “essere in vantaggio” means to be in the lead. The opposite is “lo svantaggio”, with the article “lo”.",
+   "de": "Im Sport heißt „essere in vantaggio“ in Führung liegen. Das Gegenteil ist „lo svantaggio“, mit Artikel „lo“."
+  },
+  "it": [
+   [
+    "m",
+    "il vantaggio",
+    "i vantaggi",
+    "un vantaggio"
+   ]
+  ],
+  "de_f": [
+   [
+    "m",
+    "der Vorteil",
+    "die Vorteile",
+    "ein Vorteil"
+   ],
+   [
+    "m",
+    "der Vorsprung",
+    "die Vorsprünge",
+    "ein Vorsprung"
+   ]
+  ]
+ },
+ {
+  "id": "essenziale",
+  "lv": "B1",
+  "topic": "Describing things",
+  "w": "essenziale",
+  "say": "es·sen·zià·le",
+  "pos": "adjective",
+  "en": "essential",
+  "de": "wesentlich, unentbehrlich",
+  "fa": "ضروری، اساسی",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Dormire bene è [essenziale].",
+    "en": "Sleeping well is essential.",
+    "de": "Gut zu schlafen ist wesentlich.",
+    "fa": "خواب خوب ضروری است."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Nello zaino abbiamo messo solo le cose [essenziali].",
+    "en": "We only put the essential things in the backpack.",
+    "de": "Wir haben nur das Nötigste in den Rucksack gepackt.",
+    "fa": "فقط چیزهای ضروری را در کوله‌پشتی گذاشتیم."
+   },
+   {
+    "lv": "B1",
+    "it": "È [essenziale] che tutti conoscano le regole prima di cominciare.",
+    "en": "It is essential that everyone knows the rules before starting.",
+    "de": "Es ist wesentlich, dass alle die Regeln kennen, bevor es losgeht.",
+    "fa": "ضروری است که همه پیش از شروع قوانین را بدانند."
+   }
+  ],
+  "fam": [
+   [
+    "l'essenza",
+    "essence",
+    "das Wesen, die Essenz",
+    "جوهر، عصاره"
+   ],
+   [
+    "essenzialmente",
+    "essentially",
+    "im Wesentlichen",
+    "اساساً"
+   ],
+   [
+    "l'olio essenziale",
+    "essential oil",
+    "das ätherische Öl",
+    "اسانس، روغن معطر"
+   ]
+  ],
+  "tip": {
+   "en": "“L'essenziale” as a noun means “the main thing”: “l'essenziale è stare bene”. After “è essenziale che” use the subjunctive.",
+   "de": "„L'essenziale“ als Nomen heißt „das Wesentliche“: „l'essenziale è stare bene“. Nach „è essenziale che“ steht der Congiuntivo."
+  },
+  "adj": [
+   [
+    "mf",
+    "essenziale",
+    "essenziali"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein wesentlicher Punkt"
+   ],
+   [
+    "f",
+    "eine wesentliche Frage"
+   ],
+   [
+    "n",
+    "ein wesentliches Element"
+   ]
+  ],
+  "de_comp": ""
+ },
+ {
+  "id": "indispensabile",
+  "lv": "B1",
+  "topic": "Describing things",
+  "w": "indispensabile",
+  "say": "in·di·spen·sà·bi·le",
+  "pos": "adjective",
+  "en": "indispensable, essential",
+  "de": "unentbehrlich, unbedingt nötig",
+  "fa": "ضروری، لازم",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "In montagna una giacca calda è [indispensabile].",
+    "en": "In the mountains a warm jacket is essential.",
+    "de": "In den Bergen ist eine warme Jacke unbedingt nötig.",
+    "fa": "در کوه، داشتن یک کاپشن گرم ضروری است."
+   },
+   {
+    "lv": "A2",
+    "it": "Per quel lavoro era [indispensabile] parlare bene il tedesco.",
+    "en": "For that job it was essential to speak German well.",
+    "de": "Für diese Arbeit war es unbedingt nötig, gut Deutsch zu sprechen.",
+    "fa": "برای آن کار باید حتماً آلمانی را خوب حرف می‌زدی."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Mi ha fatto capire che nessuno è [indispensabile].",
+    "en": "She made me understand that nobody is indispensable.",
+    "de": "Sie hat mir klargemacht, dass niemand unersetzlich ist.",
+    "fa": "به من فهماند که هیچ‌کس غیرقابل جایگزین نیست."
+   }
+  ],
+  "fam": [
+   [
+    "necessario",
+    "necessary",
+    "nötig, notwendig",
+    "لازم"
+   ],
+   [
+    "il minimo indispensabile",
+    "the bare minimum",
+    "das Allernötigste",
+    "حداقل لازم"
+   ],
+   [
+    "superfluo",
+    "superfluous",
+    "überflüssig",
+    "اضافی"
+   ]
+  ],
+  "tip": {
+   "en": "Stronger than “necessario”: without it, it does not work. “Il minimo indispensabile” is a very common phrase.",
+   "de": "Stärker als „necessario“: Ohne das geht es nicht. „Il minimo indispensabile“ ist eine sehr häufige Wendung."
+  },
+  "adj": [
+   [
+    "mf",
+    "indispensabile",
+    "indispensabili"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein unentbehrlicher Helfer"
+   ],
+   [
+    "f",
+    "eine unentbehrliche Hilfe"
+   ],
+   [
+    "n",
+    "ein unentbehrliches Werkzeug"
+   ]
+  ],
+  "de_comp": ""
+ },
+ {
+  "id": "superfluo",
+  "lv": "B1",
+  "topic": "Describing things",
+  "w": "superfluo",
+  "w2": "superflua",
+  "say": "su·pèr·fluo",
+  "pos": "adjective",
+  "en": "superfluous, unnecessary",
+  "de": "überflüssig",
+  "fa": "اضافی، غیرضروری",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Questa spesa è [superflua].",
+    "en": "This expense is unnecessary.",
+    "de": "Diese Ausgabe ist überflüssig.",
+    "fa": "این هزینه غیرضروری است."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Prima del trasloco ho buttato tutte le cose [superflue].",
+    "en": "Before the move I threw away everything I didn't need.",
+    "de": "Vor dem Umzug habe ich alle überflüssigen Sachen weggeworfen.",
+    "fa": "قبل از اسباب‌کشی همه‌ی چیزهای اضافی را دور ریختم."
+   },
+   {
+    "lv": "B1",
+    "it": "È [superfluo] dire che puoi contare su di me.",
+    "en": "Needless to say, you can count on me.",
+    "de": "Es ist überflüssig zu sagen, dass du auf mich zählen kannst.",
+    "fa": "ناگفته پیداست که می‌توانی روی من حساب کنی."
+   }
+  ],
+  "fam": [
+   [
+    "inutile",
+    "useless",
+    "nutzlos",
+    "بی‌فایده"
+   ],
+   [
+    "necessario",
+    "necessary",
+    "nötig",
+    "لازم"
+   ],
+   [
+    "fare a meno di",
+    "to do without",
+    "verzichten auf",
+    "بدون چیزی سر کردن"
+   ]
+  ],
+  "tip": {
+   "en": "Stress the second syllable: su-PER-fluo. “È superfluo dire che…” is a handy phrase for “needless to say”.",
+   "de": "Betont wird die zweite Silbe: su-PER-fluo. „È superfluo dire che …“ heißt „es erübrigt sich zu sagen, dass …“."
+  },
+  "adj": [
+   [
+    "m",
+    "superfluo",
+    "superflui"
+   ],
+   [
+    "f",
+    "superflua",
+    "superflue"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein überflüssiger Kauf"
+   ],
+   [
+    "f",
+    "eine überflüssige Frage"
+   ],
+   [
+    "n",
+    "ein überflüssiges Wort"
+   ]
+  ],
+  "de_comp": "überflüssig, überflüssiger, am überflüssigsten"
+ },
+ {
+  "id": "artificiale",
+  "lv": "B1",
+  "topic": "Describing things",
+  "w": "artificiale",
+  "say": "ar·ti·fi·cià·le",
+  "pos": "adjective",
+  "en": "artificial",
+  "de": "künstlich",
+  "fa": "مصنوعی",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Questi fiori sono [artificiali].",
+    "en": "These flowers are artificial.",
+    "de": "Diese Blumen sind künstlich.",
+    "fa": "این گل‌ها مصنوعی هستند."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Abbiamo fatto il bagno in un lago [artificiale].",
+    "en": "We went swimming in an artificial lake.",
+    "de": "Wir haben in einem künstlichen See gebadet.",
+    "fa": "در یک دریاچه‌ی مصنوعی شنا کردیم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "L'intelligenza [artificiale] cambierà molti mestieri che oggi conosciamo.",
+    "en": "Artificial intelligence will change many of the jobs we know today.",
+    "de": "Künstliche Intelligenz wird viele Berufe verändern, die wir heute kennen.",
+    "fa": "هوش مصنوعی خیلی از شغل‌هایی را که امروز می‌شناسیم تغییر خواهد داد."
+   }
+  ],
+  "fam": [
+   [
+    "l'intelligenza artificiale",
+    "artificial intelligence",
+    "die künstliche Intelligenz",
+    "هوش مصنوعی"
+   ],
+   [
+    "i fuochi d'artificio",
+    "fireworks",
+    "das Feuerwerk",
+    "آتش‌بازی"
+   ],
+   [
+    "naturale",
+    "natural",
+    "natürlich",
+    "طبیعی"
+   ]
+  ],
+  "tip": {
+   "en": "In Italian the abbreviation is IA (intelligenza artificiale), the other way round from English AI. For fake leather or fur say “finto” or “sintetico”.",
+   "de": "Die italienische Abkürzung ist IA (intelligenza artificiale), auf Deutsch KI. Für unechtes Leder oder Fell sagt man „finto“ oder „sintetico“."
+  },
+  "adj": [
+   [
+    "mf",
+    "artificiale",
+    "artificiali"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein künstlicher See"
+   ],
+   [
+    "f",
+    "eine künstliche Blume"
+   ],
+   [
+    "n",
+    "ein künstliches Licht"
+   ]
+  ],
+  "de_comp": ""
+ },
+ {
+  "id": "naturale",
+  "lv": "B1",
+  "topic": "Describing things",
+  "w": "naturale",
+  "say": "na·tu·rà·le",
+  "pos": "adjective",
+  "en": "natural",
+  "de": "natürlich",
+  "fa": "طبیعی",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Vorrei una bottiglia di acqua [naturale].",
+    "en": "I'd like a bottle of still water.",
+    "de": "Ich möchte eine Flasche stilles Wasser.",
+    "fa": "یک بطری آب بدون گاز می‌خواهم."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Nella foto avevi un sorriso molto [naturale].",
+    "en": "You had a very natural smile in the photo.",
+    "de": "Auf dem Foto hattest du ein ganz natürliches Lächeln.",
+    "fa": "در عکس لبخند خیلی طبیعی‌ای داشتی."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "È [naturale] che tu abbia paura prima di un'operazione.",
+    "en": "It's natural for you to be scared before an operation.",
+    "de": "Es ist ganz natürlich, dass du vor einer Operation Angst hast.",
+    "fa": "طبیعی است که قبل از عمل جراحی بترسی."
+   }
+  ],
+  "fam": [
+   [
+    "la natura",
+    "nature",
+    "die Natur",
+    "طبیعت"
+   ],
+   [
+    "naturalmente",
+    "naturally, of course",
+    "natürlich",
+    "البته، به‌طور طبیعی"
+   ],
+   [
+    "artificiale",
+    "artificial",
+    "künstlich",
+    "مصنوعی"
+   ]
+  ],
+  "tip": {
+   "en": "In a bar “acqua naturale” is still water. For “of course” use the adverb “naturalmente” or “certo”, not “naturale”.",
+   "de": "In der Bar ist „acqua naturale“ stilles Wasser. „Natürlich!“ als Antwort heißt „naturalmente“ oder „certo“, nicht „naturale“."
+  },
+  "adj": [
+   [
+    "mf",
+    "naturale",
+    "naturali"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein natürlicher Duft"
+   ],
+   [
+    "f",
+    "eine natürliche Farbe"
+   ],
+   [
+    "n",
+    "ein natürliches Produkt"
+   ]
+  ],
+  "de_comp": "natürlich, natürlicher, am natürlichsten"
+ },
+ {
+  "id": "originale",
+  "lv": "B1",
+  "topic": "Describing things",
+  "w": "originale",
+  "say": "o·ri·gi·nà·le",
+  "pos": "adjective",
+  "en": "original",
+  "de": "original, originell",
+  "fa": "اصلی، بدیع",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Il tuo cappello è molto [originale]!",
+    "en": "Your hat is very original!",
+    "de": "Dein Hut ist sehr originell!",
+    "fa": "کلاهت خیلی خاص و متفاوت است!"
+   },
+   {
+    "lv": "A2",
+    "it": "Abbiamo guardato il film in lingua [originale] con i sottotitoli.",
+    "en": "We watched the film in the original language with subtitles.",
+    "de": "Wir haben den Film in Originalsprache mit Untertiteln gesehen.",
+    "fa": "فیلم را به زبان اصلی با زیرنویس دیدیم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Vorrei farle un regalo [originale] che non abbia già.",
+    "en": "I'd like to give her an original present that she doesn't already have.",
+    "de": "Ich möchte ihr etwas Originelles schenken, das sie noch nicht hat.",
+    "fa": "دلم می‌خواهد هدیه‌ی متفاوتی به او بدهم که از قبل نداشته باشد."
+   }
+  ],
+  "fam": [
+   [
+    "l'originale",
+    "the original",
+    "das Original",
+    "نسخه‌ی اصلی"
+   ],
+   [
+    "l'origine",
+    "origin",
+    "der Ursprung, die Herkunft",
+    "منشأ، اصل"
+   ],
+   [
+    "la copia",
+    "copy",
+    "die Kopie",
+    "کپی"
+   ]
+  ],
+  "tip": {
+   "en": "One Italian word for two German ones: “originale” can mean the real, first version (original) or creative and unusual (originell).",
+   "de": "Ein Wort für zwei deutsche: „originale“ heißt „original“ (echt, zuerst da) oder „originell“ (kreativ, ungewöhnlich)."
+  },
+  "adj": [
+   [
+    "mf",
+    "originale",
+    "originali"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein origineller Einfall"
+   ],
+   [
+    "f",
+    "eine originelle Idee"
+   ],
+   [
+    "n",
+    "ein originelles Geschenk"
+   ]
+  ],
+  "de_comp": "originell, origineller, am originellsten"
+ },
+ {
+  "id": "simile",
+  "lv": "B1",
+  "topic": "Describing things",
+  "w": "simile",
+  "say": "sì·mi·le",
+  "pos": "adjective",
+  "en": "similar",
+  "de": "ähnlich",
+  "fa": "شبیه، مشابه",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Le nostre case sono molto [simili].",
+    "en": "Our houses are very similar.",
+    "de": "Unsere Häuser sind sehr ähnlich.",
+    "fa": "خانه‌های ما خیلی شبیه هم هستند."
+   },
+   {
+    "lv": "A2",
+    "it": "Ho visto una borsa [simile] alla tua al mercato.",
+    "en": "I saw a bag similar to yours at the market.",
+    "de": "Ich habe auf dem Markt eine ähnliche Tasche wie deine gesehen.",
+    "fa": "در بازار کیفی شبیه مال تو دیدم."
+   },
+   {
+    "lv": "B1",
+    "it": "Non mi era mai successa una cosa [simile] prima d'ora.",
+    "en": "Nothing like this had ever happened to me before.",
+    "de": "So etwas war mir bis dahin noch nie passiert.",
+    "fa": "تا به حال چنین چیزی برایم پیش نیامده بود."
+   }
+  ],
+  "fam": [
+   [
+    "la somiglianza",
+    "resemblance",
+    "die Ähnlichkeit",
+    "شباهت"
+   ],
+   [
+    "somigliare a",
+    "to resemble",
+    "ähneln",
+    "شبیه بودن به"
+   ],
+   [
+    "diverso",
+    "different",
+    "verschieden, anders",
+    "متفاوت"
+   ]
+  ],
+  "tip": {
+   "en": "“Similar to” is “simile a”. Together with a noun it can also mean “such a”: “una cosa simile”, something like that.",
+   "de": "„Ähnlich wie“ heißt „simile a“. Beim Nomen kann es auch „so ein“ bedeuten: „una cosa simile“, so etwas."
+  },
+  "adj": [
+   [
+    "mf",
+    "simile",
+    "simili"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein ähnlicher Fall"
+   ],
+   [
+    "f",
+    "eine ähnliche Farbe"
+   ],
+   [
+    "n",
+    "ein ähnliches Haus"
+   ]
+  ],
+  "de_comp": "ähnlich, ähnlicher, am ähnlichsten"
+ },
+ {
+  "id": "somiglianza",
+  "lv": "B1",
+  "topic": "Describing things",
+  "w": "la somiglianza",
+  "say": "so·mi·gliàn·za",
+  "pos": "noun",
+  "en": "resemblance, similarity",
+  "de": "die Ähnlichkeit",
+  "fa": "شباهت",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "La [somiglianza] tra le due sorelle è forte.",
+    "en": "The resemblance between the two sisters is strong.",
+    "de": "Die Ähnlichkeit zwischen den beiden Schwestern ist groß.",
+    "fa": "شباهت بین دو خواهر زیاد است."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Nelle vecchie foto ho notato una certa [somiglianza] con mio nonno.",
+    "en": "In the old photos I noticed a certain resemblance to my grandfather.",
+    "de": "Auf den alten Fotos habe ich eine gewisse Ähnlichkeit mit meinem Opa bemerkt.",
+    "fa": "در عکس‌های قدیمی شباهتی به پدربزرگم دیدم."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Tra l'italiano e lo spagnolo ci sono molte [somiglianze], ma anche differenze.",
+    "en": "There are many similarities between Italian and Spanish, but also differences.",
+    "de": "Zwischen Italienisch und Spanisch gibt es viele Ähnlichkeiten, aber auch Unterschiede.",
+    "fa": "بین ایتالیایی و اسپانیایی شباهت‌های زیادی هست، ولی تفاوت‌هایی هم وجود دارد."
+   }
+  ],
+  "fam": [
+   [
+    "somigliare a",
+    "to resemble",
+    "ähneln",
+    "شبیه بودن به"
+   ],
+   [
+    "simile",
+    "similar",
+    "ähnlich",
+    "شبیه"
+   ],
+   [
+    "la differenza",
+    "difference",
+    "der Unterschied",
+    "تفاوت"
+   ]
+  ],
+  "tip": {
+   "en": "The verb is “somigliare a” or, more often in speech, “assomigliare a”: “assomigli a tua madre”.",
+   "de": "Das Verb ist „somigliare a“ oder, in der Alltagssprache häufiger, „assomigliare a“: „assomigli a tua madre“."
+  },
+  "it": [
+   [
+    "f",
+    "la somiglianza",
+    "le somiglianze",
+    "una somiglianza"
+   ]
+  ],
+  "de_f": [
+   [
+    "f",
+    "die Ähnlichkeit",
+    "die Ähnlichkeiten",
+    "eine Ähnlichkeit"
+   ]
+  ]
+ },
+ {
+  "id": "opposto",
+  "lv": "B1",
+  "topic": "Describing things",
+  "w": "opposto",
+  "w2": "opposta",
+  "say": "op·pó·sto",
+  "pos": "adjective",
+  "en": "opposite",
+  "de": "entgegengesetzt, gegenüberliegend",
+  "fa": "مخالف، روبه‌رو",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "La fermata è sul lato [opposto] della strada.",
+    "en": "The stop is on the opposite side of the street.",
+    "de": "Die Haltestelle ist auf der gegenüberliegenden Straßenseite.",
+    "fa": "ایستگاه آن طرف خیابان است."
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Abbiamo sbagliato strada e siamo andati nella direzione [opposta].",
+    "en": "We took the wrong road and went in the opposite direction.",
+    "de": "Wir haben uns verfahren und sind in die entgegengesetzte Richtung gefahren.",
+    "fa": "راه را اشتباه رفتیم و به سمت مخالف رفتیم."
+   },
+   {
+    "lv": "B1",
+    "it": "Io e mio marito abbiamo caratteri [opposti], eppure stiamo benissimo insieme.",
+    "en": "My husband and I have opposite personalities, yet we get on wonderfully.",
+    "de": "Mein Mann und ich sind vom Charakter her gegensätzlich, trotzdem passen wir wunderbar zusammen.",
+    "fa": "من و شوهرم شخصیت‌های متضادی داریم، با این حال با هم خیلی خوبیم."
+   }
+  ],
+  "fam": [
+   [
+    "opporsi a",
+    "to oppose",
+    "sich widersetzen",
+    "مخالفت کردن با"
+   ],
+   [
+    "l'opposizione",
+    "opposition",
+    "die Opposition, der Widerstand",
+    "مخالفت، اپوزیسیون"
+   ],
+   [
+    "gli opposti si attraggono",
+    "opposites attract",
+    "Gegensätze ziehen sich an",
+    "تضادها همدیگر را جذب می‌کنند"
+   ]
+  ],
+  "tip": {
+   "en": "For the opposite of a word say “il contrario”. “Opposto” is for sides, directions and ideas facing each other.",
+   "de": "Das Gegenteil eines Wortes heißt „il contrario“. „Opposto“ sagt man bei Seiten, Richtungen und Ideen, die sich gegenüberstehen."
+  },
+  "adj": [
+   [
+    "m",
+    "opposto",
+    "opposti"
+   ],
+   [
+    "f",
+    "opposta",
+    "opposte"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein entgegengesetzter Standpunkt"
+   ],
+   [
+    "f",
+    "eine entgegengesetzte Richtung"
+   ],
+   [
+    "n",
+    "ein entgegengesetztes Ende"
+   ]
+  ],
+  "de_comp": ""
+ },
+ {
+  "id": "contrario",
+  "lv": "B1",
+  "topic": "Describing things",
+  "w": "contrario",
+  "w2": "contraria",
+  "say": "con·trà·rio",
+  "pos": "adjective",
+  "en": "opposite, against",
+  "de": "entgegengesetzt, dagegen",
+  "fa": "مخالف، برعکس",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "Io sono [contrario] a questa idea.",
+    "en": "I'm against this idea.",
+    "de": "Ich bin gegen diese Idee.",
+    "fa": "من با این فکر مخالفم."
+   },
+   {
+    "lv": "A2",
+    "it": "I miei genitori erano [contrari] al nostro viaggio.",
+    "en": "My parents were against our trip.",
+    "de": "Meine Eltern waren gegen unsere Reise.",
+    "fa": "پدر و مادرم با سفر ما مخالف بودند."
+   },
+   {
+    "lv": "B1",
+    "v": "m",
+    "it": "Se Lei non è [contraria], aprirei un attimo la finestra.",
+    "en": "If you don't mind, I'd open the window for a moment.",
+    "de": "Wenn Sie nichts dagegen haben, würde ich kurz das Fenster öffnen.",
+    "fa": "اگر مخالفتی ندارید، پنجره را یک لحظه باز کنم."
+   }
+  ],
+  "fam": [
+   [
+    "il contrario",
+    "the opposite",
+    "das Gegenteil",
+    "برعکس، متضاد"
+   ],
+   [
+    "al contrario",
+    "on the contrary; the wrong way round",
+    "im Gegenteil; verkehrt herum",
+    "برعکس"
+   ],
+   [
+    "favorevole",
+    "in favour",
+    "dafür",
+    "موافق"
+   ]
+  ],
+  "tip": {
+   "en": "“Essere contrario a” means to be against. As a noun it is very useful in class: “Qual è il contrario di alto?”",
+   "de": "„Essere contrario a“ heißt dagegen sein. Als Nomen ist es im Kurs sehr nützlich: „Qual è il contrario di alto?“"
+  },
+  "adj": [
+   [
+    "m",
+    "contrario",
+    "contrari"
+   ],
+   [
+    "f",
+    "contraria",
+    "contrarie"
+   ]
+  ],
+  "de_adj": [
+   [
+    "m",
+    "ein entgegengesetzter Wunsch"
+   ],
+   [
+    "f",
+    "eine entgegengesetzte Meinung"
+   ],
+   [
+    "n",
+    "ein entgegengesetztes Ergebnis"
+   ]
+  ],
+  "de_comp": ""
+ },
+ {
+  "id": "caratteristica",
+  "lv": "B1",
+  "topic": "Describing things",
+  "w": "la caratteristica",
+  "say": "ca·rat·te·rì·sti·ca",
+  "pos": "noun",
+  "en": "characteristic, feature",
+  "de": "die Eigenschaft, das Merkmal",
+  "fa": "ویژگی، مشخصه",
+  "ex": [
+   {
+    "lv": "A1",
+    "v": "m",
+    "it": "La pazienza è una sua [caratteristica].",
+    "en": "Patience is one of her characteristics.",
+    "de": "Geduld ist eine ihrer Eigenschaften.",
+    "fa": "صبوری یکی از ویژگی‌های اوست."
+   },
+   {
+    "lv": "A2",
+    "it": "Ho confrontato le [caratteristiche] dei due telefoni.",
+    "en": "I compared the features of the two phones.",
+    "de": "Ich habe die Merkmale der beiden Handys verglichen.",
+    "fa": "ویژگی‌های دو گوشی را با هم مقایسه کردم."
+   },
+   {
+    "lv": "B1",
+    "it": "La [caratteristica] che apprezzo di più in lui è la sincerità.",
+    "en": "The quality I appreciate most in him is his honesty.",
+    "de": "Die Eigenschaft, die ich an ihm am meisten schätze, ist seine Ehrlichkeit.",
+    "fa": "ویژگی‌ای که بیشتر از همه در او می‌پسندم صداقتش است."
+   }
+  ],
+  "fam": [
+   [
+    "il carattere",
+    "character, personality",
+    "der Charakter",
+    "شخصیت، منش"
+   ],
+   [
+    "caratteristico",
+    "characteristic, typical",
+    "charakteristisch",
+    "خاص، مشخص"
+   ],
+   [
+    "caratterizzare",
+    "to characterise",
+    "kennzeichnen",
+    "مشخص کردن، متمایز کردن"
+   ]
+  ],
+  "tip": {
+   "en": "Plural “caratteristiche” with an h. For a person's nature as a whole use “il carattere”: “ha un bel carattere”.",
+   "de": "Plural „caratteristiche“ mit h. Für das Wesen eines Menschen sagt man „il carattere“: „ha un bel carattere“."
+  },
+  "it": [
+   [
+    "f",
+    "la caratteristica",
+    "le caratteristiche",
+    "una caratteristica"
+   ]
+  ],
+  "de_f": [
+   [
+    "f",
+    "die Eigenschaft",
+    "die Eigenschaften",
+    "eine Eigenschaft"
+   ],
+   [
+    "n",
+    "das Merkmal",
+    "die Merkmale",
+    "ein Merkmal"
+   ]
+  ]
+ },
+ {
+  "id": "dimensione",
+  "lv": "B1",
+  "topic": "Describing things",
+  "w": "la dimensione",
+  "say": "di·men·sió·ne",
+  "pos": "noun",
+  "en": "size, dimension",
+  "de": "die Größe, die Dimension",
+  "fa": "اندازه، بعد",
+  "ex": [
+   {
+    "lv": "A1",
+    "it": "Quali sono le [dimensioni] del divano?",
+    "en": "What are the dimensions of the sofa?",
+    "de": "Welche Maße hat das Sofa?",
+    "fa": "ابعاد مبل چقدر است؟"
+   },
+   {
+    "lv": "A2",
+    "v": "m",
+    "it": "Il pacco era di grandi [dimensioni] e non entrava in macchina.",
+    "en": "The parcel was very large and didn't fit in the car.",
+    "de": "Das Paket war sehr groß und passte nicht ins Auto.",
+    "fa": "بسته خیلی بزرگ بود و در ماشین جا نمی‌شد."
+   },
+   {
+    "lv": "B1",
+    "it": "Quando ho visto il conto ho capito le vere [dimensioni] del problema.",
+    "en": "When I saw the bill I understood the true scale of the problem.",
+    "de": "Als ich die Rechnung sah, wurde mir das wahre Ausmaß des Problems klar.",
+    "fa": "وقتی صورت‌حساب را دیدم، ابعاد واقعی مشکل را فهمیدم."
+   }
+  ],
+  "fam": [
+   [
+    "dimensionale",
+    "dimensional",
+    "dimensional",
+    "ابعادی"
+   ],
+   [
+    "la misura",
+    "measurement, size",
+    "das Maß, die Größe",
+    "اندازه"
+   ],
+   [
+    "in tre dimensioni",
+    "in three dimensions",
+    "dreidimensional",
+    "سه‌بعدی"
+   ]
+  ],
+  "tip": {
+   "en": "For measurements it is normally plural: “le dimensioni della stanza”. Clothes sizes are “la taglia”, not “la dimensione”.",
+   "de": "Bei Maßen steht es meist im Plural: „le dimensioni della stanza“. Kleidergrößen heißen „la taglia“, nicht „la dimensione“."
+  },
+  "it": [
+   [
+    "f",
+    "la dimensione",
+    "le dimensioni",
+    "una dimensione"
+   ]
+  ],
+  "de_f": [
+   [
+    "f",
+    "die Größe",
+    "die Größen",
+    "eine Größe"
+   ],
+   [
+    "f",
+    "die Dimension",
+    "die Dimensionen",
+    "eine Dimension"
+   ]
+  ]
+ }
+]

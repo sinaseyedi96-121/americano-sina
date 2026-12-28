@@ -1,0 +1,242 @@
+[
+{
+"id": "radice",
+"word": "radice",
+"lv": "B1",
+"topic": "Nature and weather"
+},
+{
+"id": "ramo",
+"word": "ramo",
+"lv": "B1",
+"topic": "Nature and weather"
+},
+{
+"id": "seme",
+"word": "seme",
+"lv": "B1",
+"topic": "Nature and weather"
+},
+{
+"id": "piantare",
+"word": "piantare",
+"lv": "B1",
+"topic": "Nature and weather"
+},
+{
+"id": "raccogliere",
+"word": "raccogliere",
+"lv": "B1",
+"topic": "Nature and weather"
+},
+{
+"id": "allevamento",
+"word": "allevamento",
+"lv": "B1",
+"topic": "Nature and weather"
+},
+{
+"id": "agricoltura",
+"word": "agricoltura",
+"lv": "B1",
+"topic": "Nature and weather"
+},
+{
+"id": "sostenibile",
+"word": "sostenibile",
+"lv": "B1",
+"topic": "Nature and weather"
+},
+{
+"id": "schiarirsi",
+"word": "schiarirsi",
+"lv": "B1",
+"topic": "Nature and weather"
+},
+{
+"id": "gelare",
+"word": "gelare",
+"lv": "B1",
+"topic": "Nature and weather"
+},
+{
+"id": "scivoloso",
+"word": "scivoloso",
+"lv": "B1",
+"topic": "Nature and weather"
+},
+{
+"id": "addestrare",
+"word": "addestrare",
+"lv": "B1",
+"topic": "Nature and weather"
+},
+{
+"id": "ora",
+"word": "ora",
+"lv": "A1",
+"topic": "Time and numbers"
+},
+{
+"id": "minuto",
+"word": "minuto",
+"lv": "A1",
+"topic": "Time and numbers"
+},
+{
+"id": "giorno",
+"word": "giorno",
+"lv": "A1",
+"topic": "Time and numbers"
+},
+{
+"id": "settimana",
+"word": "settimana",
+"lv": "A1",
+"topic": "Time and numbers"
+},
+{
+"id": "mese",
+"word": "mese",
+"lv": "A1",
+"topic": "Time and numbers"
+},
+{
+"id": "oggi",
+"word": "oggi",
+"lv": "A1",
+"topic": "Time and numbers"
+},
+{
+"id": "domani",
+"word": "domani",
+"lv": "A1",
+"topic": "Time and numbers"
+},
+{
+"id": "ieri",
+"word": "ieri",
+"lv": "A1",
+"topic": "Time and numbers"
+},
+{
+"id": "adesso",
+"word": "adesso",
+"lv": "A1",
+"topic": "Time and numbers"
+},
+{
+"id": "dopo",
+"word": "dopo",
+"lv": "A1",
+"topic": "Time and numbers"
+},
+{
+"id": "prima",
+"word": "prima",
+"lv": "A1",
+"topic": "Time and numbers"
+},
+{
+"id": "sempre",
+"word": "sempre",
+"lv": "A1",
+"topic": "Time and numbers"
+},
+{
+"id": "mai",
+"word": "mai",
+"lv": "A1",
+"topic": "Time and numbers"
+},
+{
+"id": "spesso",
+"word": "spesso",
+"lv": "A1",
+"topic": "Time and numbers"
+},
+{
+"id": "mattina",
+"word": "mattina",
+"lv": "A1",
+"topic": "Time and numbers"
+},
+{
+"id": "pomeriggio",
+"word": "pomeriggio",
+"lv": "A1",
+"topic": "Time and numbers"
+},
+{
+"id": "sera",
+"word": "sera",
+"lv": "A1",
+"topic": "Time and numbers"
+},
+{
+"id": "notte",
+"word": "notte",
+"lv": "A1",
+"topic": "Time and numbers"
+},
+{
+"id": "lunedi",
+"word": "lunedì",
+"lv": "A1",
+"topic": "Time and numbers"
+},
+{
+"id": "domenica",
+"word": "domenica",
+"lv": "A1",
+"topic": "Time and numbers"
+},
+{
+"id": "gennaio",
+"word": "gennaio",
+"lv": "A1",
+"topic": "Time and numbers"
+},
+{
+"id": "agosto",
+"word": "agosto",
+"lv": "A1",
+"topic": "Time and numbers"
+},
+{
+"id": "ultimo",
+"word": "ultimo",
+"lv": "A1",
+"topic": "Time and numbers"
+},
+{
+"id": "numero",
+"word": "numero",
+"lv": "A1",
+"topic": "Time and numbers"
+},
+{
+"id": "meta-2",
+"word": "metà",
+"lv": "A1",
+"topic": "Time and numbers"
+},
+{
+"id": "presto",
+"word": "presto",
+"lv": "A1",
+"topic": "Time and numbers"
+},
+{
+"id": "tardi",
+"word": "tardi",
+"lv": "A1",
+"topic": "Time and numbers"
+},
+{
+"id": "mezzogiorno",
+"word": "mezzogiorno",
+"lv": "A1",
+"topic": "Time and numbers"
+}
+]

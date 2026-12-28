@@ -1,0 +1,242 @@
+[
+{
+"id": "elettricista",
+"word": "elettricista",
+"lv": "A2",
+"topic": "Home"
+},
+{
+"id": "inquilino",
+"word": "inquilino",
+"lv": "A2",
+"topic": "Home"
+},
+{
+"id": "proprietario",
+"word": "proprietario",
+"lv": "A2",
+"topic": "Home"
+},
+{
+"id": "vicino",
+"word": "vicino",
+"lv": "A2",
+"topic": "Home"
+},
+{
+"id": "palazzo",
+"word": "palazzo",
+"lv": "A2",
+"topic": "Home"
+},
+{
+"id": "caparra",
+"word": "caparra",
+"lv": "B1",
+"topic": "Home"
+},
+{
+"id": "trasloco",
+"word": "trasloco",
+"lv": "B1",
+"topic": "Home"
+},
+{
+"id": "traslocare",
+"word": "traslocare",
+"lv": "B1",
+"topic": "Home"
+},
+{
+"id": "ristrutturare",
+"word": "ristrutturare",
+"lv": "B1",
+"topic": "Home"
+},
+{
+"id": "arredare",
+"word": "arredare",
+"lv": "B1",
+"topic": "Home"
+},
+{
+"id": "arredamento",
+"word": "arredamento",
+"lv": "B1",
+"topic": "Home"
+},
+{
+"id": "condominio",
+"word": "condominio",
+"lv": "B1",
+"topic": "Home"
+},
+{
+"id": "amministratore",
+"word": "amministratore",
+"lv": "B1",
+"topic": "Home"
+},
+{
+"id": "portinaio",
+"word": "portinaio",
+"lv": "B1",
+"topic": "Home"
+},
+{
+"id": "rubinetto",
+"word": "rubinetto",
+"lv": "B1",
+"topic": "Home"
+},
+{
+"id": "presa",
+"word": "presa",
+"lv": "B1",
+"topic": "Home"
+},
+{
+"id": "spina",
+"word": "spina",
+"lv": "B1",
+"topic": "Home"
+},
+{
+"id": "interruttore",
+"word": "interruttore",
+"lv": "B1",
+"topic": "Home"
+},
+{
+"id": "lampadina",
+"word": "lampadina",
+"lv": "B1",
+"topic": "Home"
+},
+{
+"id": "tubo",
+"word": "tubo",
+"lv": "B1",
+"topic": "Home"
+},
+{
+"id": "perdita",
+"word": "perdita",
+"lv": "B1",
+"topic": "Home"
+},
+{
+"id": "serratura",
+"word": "serratura",
+"lv": "B1",
+"topic": "Home"
+},
+{
+"id": "cancello",
+"word": "cancello",
+"lv": "B1",
+"topic": "Home"
+},
+{
+"id": "recinto",
+"word": "recinto",
+"lv": "B1",
+"topic": "Home"
+},
+{
+"id": "mattone",
+"word": "mattone",
+"lv": "B1",
+"topic": "Home"
+},
+{
+"id": "soffitta",
+"word": "soffitta",
+"lv": "B1",
+"topic": "Home"
+},
+{
+"id": "mansarda",
+"word": "mansarda",
+"lv": "B1",
+"topic": "Home"
+},
+{
+"id": "monolocale",
+"word": "monolocale",
+"lv": "B1",
+"topic": "Home"
+},
+{
+"id": "bilocale",
+"word": "bilocale",
+"lv": "B1",
+"topic": "Home"
+},
+{
+"id": "periferia",
+"word": "periferia",
+"lv": "B1",
+"topic": "Home"
+},
+{
+"id": "agenzia-immobiliare",
+"word": "agenzia immobiliare",
+"lv": "B1",
+"topic": "Home"
+},
+{
+"id": "mutuo",
+"word": "mutuo",
+"lv": "B1",
+"topic": "Home"
+},
+{
+"id": "bolletta",
+"word": "bolletta",
+"lv": "B1",
+"topic": "Home"
+},
+{
+"id": "elettrodomestico",
+"word": "elettrodomestico",
+"lv": "B1",
+"topic": "Home"
+},
+{
+"id": "aspirapolvere",
+"word": "aspirapolvere",
+"lv": "B1",
+"topic": "Home"
+},
+{
+"id": "scopa",
+"word": "scopa",
+"lv": "B1",
+"topic": "Home"
+},
+{
+"id": "secchio",
+"word": "secchio",
+"lv": "B1",
+"topic": "Home"
+},
+{
+"id": "straccio",
+"word": "straccio",
+"lv": "B1",
+"topic": "Home"
+},
+{
+"id": "stendere",
+"word": "stendere",
+"lv": "B1",
+"topic": "Home"
+},
+{
+"id": "piegare",
+"word": "piegare",
+"lv": "B1",
+"topic": "Home"
+}
+]

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Americano Sina</title>
+<meta name="description" content="Learn Italian from A1 to B1: words with sentences, sound, verb tables and grammar, in English, German and Persian.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f7f1e8">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Americano">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="style.css">
+<script>(function(){var d=null;try{d=JSON.parse(localStorage.getItem('americano-sina-v1')||'{}').dark}catch(e){}
+if(typeof d!=='boolean')d=matchMedia('(prefers-color-scheme:dark)').matches;document.documentElement.dataset.theme=d?'dark':'light'})()</script>
+</head>
+<body>
+<main id="view"><p class="empty">Loading your words…</p></main>
+<div class="toast" id="toast" role="status" hidden></div>
+<div class="dock">
+  <div class="actions" id="actions" hidden></div>
+  <nav aria-label="Sections">
+    <button type="button" data-act="tab" data-v="learn">Learn</button>
+    <button type="button" data-act="tab" data-v="words">Words</button>
+    <button type="button" data-act="tab" data-v="listen">Listen</button>
+    <button type="button" data-act="tab" data-v="grammar">Grammar</button>
+    <button type="button" data-act="tab" data-v="settings">Settings</button>
+  </nav>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

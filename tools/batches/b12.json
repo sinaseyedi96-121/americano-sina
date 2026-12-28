@@ -1,0 +1,242 @@
+[
+{
+"id": "scaduto",
+"word": "scaduto",
+"lv": "B1",
+"topic": "Food and drink"
+},
+{
+"id": "nutriente",
+"word": "nutriente",
+"lv": "B1",
+"topic": "Food and drink"
+},
+{
+"id": "digerire",
+"word": "digerire",
+"lv": "B1",
+"topic": "Food and drink"
+},
+{
+"id": "digeribile",
+"word": "digeribile",
+"lv": "B1",
+"topic": "Food and drink"
+},
+{
+"id": "saziare",
+"word": "saziare",
+"lv": "B1",
+"topic": "Food and drink"
+},
+{
+"id": "intollerante",
+"word": "intollerante",
+"lv": "B1",
+"topic": "Food and drink"
+},
+{
+"id": "vegano",
+"word": "vegano",
+"lv": "B1",
+"topic": "Food and drink"
+},
+{
+"id": "spezia",
+"word": "spezia",
+"lv": "B1",
+"topic": "Food and drink"
+},
+{
+"id": "basilico",
+"word": "basilico",
+"lv": "B1",
+"topic": "Food and drink"
+},
+{
+"id": "prezzemolo",
+"word": "prezzemolo",
+"lv": "B1",
+"topic": "Food and drink"
+},
+{
+"id": "rosmarino",
+"word": "rosmarino",
+"lv": "B1",
+"topic": "Food and drink"
+},
+{
+"id": "lievito",
+"word": "lievito",
+"lv": "B1",
+"topic": "Food and drink"
+},
+{
+"id": "impasto",
+"word": "impasto",
+"lv": "B1",
+"topic": "Food and drink"
+},
+{
+"id": "mandorla",
+"word": "mandorla",
+"lv": "B1",
+"topic": "Food and drink"
+},
+{
+"id": "noce",
+"word": "noce",
+"lv": "B1",
+"topic": "Food and drink"
+},
+{
+"id": "legumi",
+"word": "legumi",
+"lv": "B1",
+"topic": "Food and drink"
+},
+{
+"id": "lenticchie",
+"word": "lenticchie",
+"lv": "B1",
+"topic": "Food and drink"
+},
+{
+"id": "ceci",
+"word": "ceci",
+"lv": "B1",
+"topic": "Food and drink"
+},
+{
+"id": "frutti-di-mare",
+"word": "frutti di mare",
+"lv": "B1",
+"topic": "Food and drink"
+},
+{
+"id": "cozza",
+"word": "cozza",
+"lv": "B1",
+"topic": "Food and drink"
+},
+{
+"id": "vongola",
+"word": "vongola",
+"lv": "B1",
+"topic": "Food and drink"
+},
+{
+"id": "sprecare",
+"word": "sprecare",
+"lv": "B1",
+"topic": "Food and drink"
+},
+{
+"id": "spreco",
+"word": "spreco",
+"lv": "B1",
+"topic": "Food and drink"
+},
+{
+"id": "appetito",
+"word": "appetito",
+"lv": "B1",
+"topic": "Food and drink"
+},
+{
+"id": "abbuffarsi",
+"word": "abbuffarsi",
+"lv": "B1",
+"topic": "Food and drink"
+},
+{
+"id": "brindare",
+"word": "brindare",
+"lv": "B1",
+"topic": "Food and drink"
+},
+{
+"id": "brindisi",
+"word": "brindisi",
+"lv": "B1",
+"topic": "Food and drink"
+},
+{
+"id": "ubriaco",
+"word": "ubriaco",
+"lv": "B1",
+"topic": "Food and drink"
+},
+{
+"id": "astemio",
+"word": "astemio",
+"lv": "B1",
+"topic": "Food and drink"
+},
+{
+"id": "ristorante",
+"word": "ristorante",
+"lv": "A1",
+"topic": "Cooking and restaurants"
+},
+{
+"id": "bar",
+"word": "bar",
+"lv": "A1",
+"topic": "Cooking and restaurants"
+},
+{
+"id": "cameriere",
+"word": "cameriere",
+"lv": "A1",
+"topic": "Cooking and restaurants"
+},
+{
+"id": "menu",
+"word": "menù",
+"lv": "A1",
+"topic": "Cooking and restaurants"
+},
+{
+"id": "conto",
+"word": "conto",
+"lv": "A1",
+"topic": "Cooking and restaurants"
+},
+{
+"id": "piatto",
+"word": "piatto",
+"lv": "A1",
+"topic": "Cooking and restaurants"
+},
+{
+"id": "bicchiere",
+"word": "bicchiere",
+"lv": "A1",
+"topic": "Cooking and restaurants"
+},
+{
+"id": "bottiglia",
+"word": "bottiglia",
+"lv": "A1",
+"topic": "Cooking and restaurants"
+},
+{
+"id": "tazza",
+"word": "tazza",
+"lv": "A1",
+"topic": "Cooking and restaurants"
+},
+{
+"id": "coltello",
+"word": "coltello",
+"lv": "A1",
+"topic": "Cooking and restaurants"
+},
+{
+"id": "forchetta",
+"word": "forchetta",
+"lv": "A1",
+"topic": "Cooking and restaurants"
+}
+]

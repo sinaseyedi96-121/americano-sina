@@ -1,0 +1,6 @@
+# Books and handouts stay on this Mac: copyrighted
+*.pdf
+.DS_Store
+__pycache__/
+*.tmp
+*.log

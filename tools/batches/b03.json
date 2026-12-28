@@ -1,0 +1,242 @@
+[
+{
+"id": "divorziare",
+"word": "divorziare",
+"lv": "B1",
+"topic": "People and family"
+},
+{
+"id": "separarsi",
+"word": "separarsi",
+"lv": "B1",
+"topic": "People and family"
+},
+{
+"id": "litigare",
+"word": "litigare",
+"lv": "B1",
+"topic": "People and family"
+},
+{
+"id": "fidarsi",
+"word": "fidarsi",
+"lv": "B1",
+"topic": "People and family"
+},
+{
+"id": "tradire",
+"word": "tradire",
+"lv": "B1",
+"topic": "People and family"
+},
+{
+"id": "educare",
+"word": "educare",
+"lv": "B1",
+"topic": "People and family"
+},
+{
+"id": "allevare",
+"word": "allevare",
+"lv": "B1",
+"topic": "People and family"
+},
+{
+"id": "adottare",
+"word": "adottare",
+"lv": "B1",
+"topic": "People and family"
+},
+{
+"id": "rapporto",
+"word": "rapporto",
+"lv": "B1",
+"topic": "People and family"
+},
+{
+"id": "legame",
+"word": "legame",
+"lv": "B1",
+"topic": "People and family"
+},
+{
+"id": "vedovo",
+"word": "vedovo",
+"lv": "B1",
+"topic": "People and family"
+},
+{
+"id": "orfano",
+"word": "orfano",
+"lv": "B1",
+"topic": "People and family"
+},
+{
+"id": "cittadino",
+"word": "cittadino",
+"lv": "B1",
+"topic": "People and family"
+},
+{
+"id": "straniero",
+"word": "straniero",
+"lv": "B1",
+"topic": "People and family"
+},
+{
+"id": "individuo",
+"word": "individuo",
+"lv": "B1",
+"topic": "People and family"
+},
+{
+"id": "folla",
+"word": "folla",
+"lv": "B1",
+"topic": "People and family"
+},
+{
+"id": "comportamento",
+"word": "comportamento",
+"lv": "B1",
+"topic": "People and family"
+},
+{
+"id": "comportarsi",
+"word": "comportarsi",
+"lv": "B1",
+"topic": "People and family"
+},
+{
+"id": "sostenere",
+"word": "sostenere",
+"lv": "B1",
+"topic": "People and family"
+},
+{
+"id": "affetto",
+"word": "affetto",
+"lv": "B1",
+"topic": "People and family"
+},
+{
+"id": "maggiorenne",
+"word": "maggiorenne",
+"lv": "B1",
+"topic": "People and family"
+},
+{
+"id": "corpo",
+"word": "corpo",
+"lv": "A1",
+"topic": "Body and health"
+},
+{
+"id": "testa",
+"word": "testa",
+"lv": "A1",
+"topic": "Body and health"
+},
+{
+"id": "occhio",
+"word": "occhio",
+"lv": "A1",
+"topic": "Body and health"
+},
+{
+"id": "orecchio",
+"word": "orecchio",
+"lv": "A1",
+"topic": "Body and health"
+},
+{
+"id": "naso",
+"word": "naso",
+"lv": "A1",
+"topic": "Body and health"
+},
+{
+"id": "bocca",
+"word": "bocca",
+"lv": "A1",
+"topic": "Body and health"
+},
+{
+"id": "mano",
+"word": "mano",
+"lv": "A1",
+"topic": "Body and health"
+},
+{
+"id": "braccio",
+"word": "braccio",
+"lv": "A1",
+"topic": "Body and health"
+},
+{
+"id": "gamba",
+"word": "gamba",
+"lv": "A1",
+"topic": "Body and health"
+},
+{
+"id": "piede",
+"word": "piede",
+"lv": "A1",
+"topic": "Body and health"
+},
+{
+"id": "capelli",
+"word": "capelli",
+"lv": "A1",
+"topic": "Body and health"
+},
+{
+"id": "dente",
+"word": "dente",
+"lv": "A1",
+"topic": "Body and health"
+},
+{
+"id": "pancia",
+"word": "pancia",
+"lv": "A1",
+"topic": "Body and health"
+},
+{
+"id": "schiena",
+"word": "schiena",
+"lv": "A1",
+"topic": "Body and health"
+},
+{
+"id": "medico",
+"word": "medico",
+"lv": "A1",
+"topic": "Body and health"
+},
+{
+"id": "dottoressa",
+"word": "dottoressa",
+"lv": "A1",
+"topic": "Body and health"
+},
+{
+"id": "ospedale",
+"word": "ospedale",
+"lv": "A1",
+"topic": "Body and health"
+},
+{
+"id": "farmacia",
+"word": "farmacia",
+"lv": "A1",
+"topic": "Body and health"
+},
+{
+"id": "malato",
+"word": "malato",
+"lv": "A1",
+"topic": "Body and health"
+}
+]

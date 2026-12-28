@@ -1,0 +1,242 @@
+[
+{
+"id": "macchia",
+"word": "macchia",
+"lv": "B1",
+"topic": "Clothes"
+},
+{
+"id": "sbiadito",
+"word": "sbiadito",
+"lv": "B1",
+"topic": "Clothes"
+},
+{
+"id": "a-righe",
+"word": "a righe",
+"lv": "B1",
+"topic": "Clothes"
+},
+{
+"id": "a-quadri",
+"word": "a quadri",
+"lv": "B1",
+"topic": "Clothes"
+},
+{
+"id": "a-tinta-unita",
+"word": "a tinta unita",
+"lv": "B1",
+"topic": "Clothes"
+},
+{
+"id": "fantasia",
+"word": "fantasia",
+"lv": "B1",
+"topic": "Clothes"
+},
+{
+"id": "abbinare",
+"word": "abbinare",
+"lv": "B1",
+"topic": "Clothes"
+},
+{
+"id": "stringere",
+"word": "stringere",
+"lv": "B1",
+"topic": "Clothes"
+},
+{
+"id": "allargare",
+"word": "allargare",
+"lv": "B1",
+"topic": "Clothes"
+},
+{
+"id": "accorciare",
+"word": "accorciare",
+"lv": "B1",
+"topic": "Clothes"
+},
+{
+"id": "trasandato",
+"word": "trasandato",
+"lv": "B1",
+"topic": "Clothes"
+},
+{
+"id": "alla-moda",
+"word": "alla moda",
+"lv": "B1",
+"topic": "Clothes"
+},
+{
+"id": "vestaglia",
+"word": "vestaglia",
+"lv": "B1",
+"topic": "Clothes"
+},
+{
+"id": "accappatoio",
+"word": "accappatoio",
+"lv": "B1",
+"topic": "Clothes"
+},
+{
+"id": "papillon",
+"word": "papillon",
+"lv": "B1",
+"topic": "Clothes"
+},
+{
+"id": "abito-da-sposa",
+"word": "abito da sposa",
+"lv": "B1",
+"topic": "Clothes"
+},
+{
+"id": "lavoro",
+"word": "lavoro",
+"lv": "A1",
+"topic": "Work"
+},
+{
+"id": "lavorare",
+"word": "lavorare",
+"lv": "A1",
+"topic": "Work"
+},
+{
+"id": "ufficio",
+"word": "ufficio",
+"lv": "A1",
+"topic": "Work"
+},
+{
+"id": "collega",
+"word": "collega",
+"lv": "A1",
+"topic": "Work"
+},
+{
+"id": "capo",
+"word": "capo",
+"lv": "A1",
+"topic": "Work"
+},
+{
+"id": "impiegato",
+"word": "impiegato",
+"lv": "A1",
+"topic": "Work"
+},
+{
+"id": "operaio",
+"word": "operaio",
+"lv": "A1",
+"topic": "Work"
+},
+{
+"id": "insegnante",
+"word": "insegnante",
+"lv": "A1",
+"topic": "Work"
+},
+{
+"id": "commesso",
+"word": "commesso",
+"lv": "A1",
+"topic": "Work"
+},
+{
+"id": "avvocato",
+"word": "avvocato",
+"lv": "A1",
+"topic": "Work"
+},
+{
+"id": "segretaria",
+"word": "segretaria",
+"lv": "A1",
+"topic": "Work"
+},
+{
+"id": "fabbrica",
+"word": "fabbrica",
+"lv": "A1",
+"topic": "Work"
+},
+{
+"id": "ditta",
+"word": "ditta",
+"lv": "A1",
+"topic": "Work"
+},
+{
+"id": "computer",
+"word": "computer",
+"lv": "A1",
+"topic": "Work"
+},
+{
+"id": "riunione",
+"word": "riunione",
+"lv": "A1",
+"topic": "Work"
+},
+{
+"id": "pausa",
+"word": "pausa",
+"lv": "A1",
+"topic": "Work"
+},
+{
+"id": "fare",
+"word": "fare",
+"lv": "A1",
+"topic": "Work"
+},
+{
+"id": "inizio",
+"word": "inizio",
+"lv": "A1",
+"topic": "Work"
+},
+{
+"id": "fine",
+"word": "fine",
+"lv": "A1",
+"topic": "Work"
+},
+{
+"id": "cominciare",
+"word": "cominciare",
+"lv": "A1",
+"topic": "Work"
+},
+{
+"id": "finire",
+"word": "finire",
+"lv": "A1",
+"topic": "Work"
+},
+{
+"id": "disoccupato",
+"word": "disoccupato",
+"lv": "A1",
+"topic": "Work"
+},
+{
+"id": "stipendio",
+"word": "stipendio",
+"lv": "A2",
+"topic": "Work"
+},
+{
+"id": "contratto",
+"word": "contratto",
+"lv": "A2",
+"topic": "Work"
+}
+]

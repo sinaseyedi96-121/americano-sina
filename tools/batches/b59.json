@@ -1,0 +1,218 @@
+[
+{
+"id": "grave",
+"word": "grave",
+"lv": "B1",
+"topic": "Problems and emergencies"
+},
+{
+"id": "peggioramento",
+"word": "peggioramento",
+"lv": "B1",
+"topic": "Problems and emergencies"
+},
+{
+"id": "inconveniente",
+"word": "inconveniente",
+"lv": "B1",
+"topic": "Problems and emergencies"
+},
+{
+"id": "ostacolo",
+"word": "ostacolo",
+"lv": "B1",
+"topic": "Problems and emergencies"
+},
+{
+"id": "superare",
+"word": "superare",
+"lv": "B1",
+"topic": "Problems and emergencies"
+},
+{
+"id": "contrattempo",
+"word": "contrattempo",
+"lv": "B1",
+"topic": "Problems and emergencies"
+},
+{
+"id": "rimedio",
+"word": "rimedio",
+"lv": "B1",
+"topic": "Problems and emergencies"
+},
+{
+"id": "camicetta",
+"word": "camicetta",
+"lv": "B1",
+"topic": "Clothes"
+},
+{
+"id": "cardigan",
+"word": "cardigan",
+"lv": "B1",
+"topic": "Clothes"
+},
+{
+"id": "foulard",
+"word": "foulard",
+"lv": "B1",
+"topic": "Clothes"
+},
+{
+"id": "scialle",
+"word": "scialle",
+"lv": "B1",
+"topic": "Clothes"
+},
+{
+"id": "spilla",
+"word": "spilla",
+"lv": "B1",
+"topic": "Clothes"
+},
+{
+"id": "velo",
+"word": "velo",
+"lv": "B1",
+"topic": "Clothes"
+},
+{
+"id": "completo",
+"word": "completo",
+"lv": "B1",
+"topic": "Clothes"
+},
+{
+"id": "mantello",
+"word": "mantello",
+"lv": "B1",
+"topic": "Clothes"
+},
+{
+"id": "martedi",
+"word": "martedì",
+"lv": "A1",
+"topic": "Time and numbers"
+},
+{
+"id": "mercoledi",
+"word": "mercoledì",
+"lv": "A1",
+"topic": "Time and numbers"
+},
+{
+"id": "giovedi",
+"word": "giovedì",
+"lv": "A1",
+"topic": "Time and numbers"
+},
+{
+"id": "venerdi",
+"word": "venerdì",
+"lv": "A1",
+"topic": "Time and numbers"
+},
+{
+"id": "sabato",
+"word": "sabato",
+"lv": "A1",
+"topic": "Time and numbers"
+},
+{
+"id": "marzo",
+"word": "marzo",
+"lv": "A1",
+"topic": "Time and numbers"
+},
+{
+"id": "aprile",
+"word": "aprile",
+"lv": "A1",
+"topic": "Time and numbers"
+},
+{
+"id": "maggio",
+"word": "maggio",
+"lv": "A1",
+"topic": "Time and numbers"
+},
+{
+"id": "giugno",
+"word": "giugno",
+"lv": "A1",
+"topic": "Time and numbers"
+},
+{
+"id": "luglio",
+"word": "luglio",
+"lv": "A1",
+"topic": "Time and numbers"
+},
+{
+"id": "settembre",
+"word": "settembre",
+"lv": "A1",
+"topic": "Time and numbers"
+},
+{
+"id": "ottobre",
+"word": "ottobre",
+"lv": "A1",
+"topic": "Time and numbers"
+},
+{
+"id": "novembre",
+"word": "novembre",
+"lv": "A1",
+"topic": "Time and numbers"
+},
+{
+"id": "dicembre",
+"word": "dicembre",
+"lv": "A1",
+"topic": "Time and numbers"
+},
+{
+"id": "febbraio",
+"word": "febbraio",
+"lv": "A1",
+"topic": "Time and numbers"
+},
+{
+"id": "uno",
+"word": "uno",
+"lv": "A1",
+"topic": "Time and numbers"
+},
+{
+"id": "due",
+"word": "due",
+"lv": "A1",
+"topic": "Time and numbers"
+},
+{
+"id": "tre",
+"word": "tre",
+"lv": "A1",
+"topic": "Time and numbers"
+},
+{
+"id": "dieci",
+"word": "dieci",
+"lv": "A1",
+"topic": "Time and numbers"
+},
+{
+"id": "cento",
+"word": "cento",
+"lv": "A1",
+"topic": "Time and numbers"
+},
+{
+"id": "mille",
+"word": "mille",
+"lv": "A1",
+"topic": "Time and numbers"
+}
+]

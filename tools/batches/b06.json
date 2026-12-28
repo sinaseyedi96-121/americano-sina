@@ -1,0 +1,242 @@
+[
+{
+"id": "dieta",
+"word": "dieta",
+"lv": "B1",
+"topic": "Body and health"
+},
+{
+"id": "benessere",
+"word": "benessere",
+"lv": "B1",
+"topic": "Body and health"
+},
+{
+"id": "salute-mentale",
+"word": "salute mentale",
+"lv": "B1",
+"topic": "Body and health"
+},
+{
+"id": "stress",
+"word": "stress",
+"lv": "B1",
+"topic": "Body and health"
+},
+{
+"id": "insonnia",
+"word": "insonnia",
+"lv": "B1",
+"topic": "Body and health"
+},
+{
+"id": "casa",
+"word": "casa",
+"lv": "A1",
+"topic": "Home"
+},
+{
+"id": "appartamento",
+"word": "appartamento",
+"lv": "A1",
+"topic": "Home"
+},
+{
+"id": "stanza",
+"word": "stanza",
+"lv": "A1",
+"topic": "Home"
+},
+{
+"id": "camera",
+"word": "camera",
+"lv": "A1",
+"topic": "Home"
+},
+{
+"id": "cucina",
+"word": "cucina",
+"lv": "A1",
+"topic": "Home"
+},
+{
+"id": "bagno",
+"word": "bagno",
+"lv": "A1",
+"topic": "Home"
+},
+{
+"id": "soggiorno",
+"word": "soggiorno",
+"lv": "A1",
+"topic": "Home"
+},
+{
+"id": "porta",
+"word": "porta",
+"lv": "A1",
+"topic": "Home"
+},
+{
+"id": "finestra",
+"word": "finestra",
+"lv": "A1",
+"topic": "Home"
+},
+{
+"id": "letto",
+"word": "letto",
+"lv": "A1",
+"topic": "Home"
+},
+{
+"id": "tavolo",
+"word": "tavolo",
+"lv": "A1",
+"topic": "Home"
+},
+{
+"id": "sedia",
+"word": "sedia",
+"lv": "A1",
+"topic": "Home"
+},
+{
+"id": "divano",
+"word": "divano",
+"lv": "A1",
+"topic": "Home"
+},
+{
+"id": "armadio",
+"word": "armadio",
+"lv": "A1",
+"topic": "Home"
+},
+{
+"id": "lampada",
+"word": "lampada",
+"lv": "A1",
+"topic": "Home"
+},
+{
+"id": "chiave",
+"word": "chiave",
+"lv": "A1",
+"topic": "Home"
+},
+{
+"id": "giardino",
+"word": "giardino",
+"lv": "A1",
+"topic": "Home"
+},
+{
+"id": "balcone",
+"word": "balcone",
+"lv": "A1",
+"topic": "Home"
+},
+{
+"id": "telefono",
+"word": "telefono",
+"lv": "A1",
+"topic": "Home"
+},
+{
+"id": "televisione",
+"word": "televisione",
+"lv": "A1",
+"topic": "Home"
+},
+{
+"id": "doccia",
+"word": "doccia",
+"lv": "A1",
+"topic": "Home"
+},
+{
+"id": "frigorifero",
+"word": "frigorifero",
+"lv": "A1",
+"topic": "Home"
+},
+{
+"id": "piano",
+"word": "piano",
+"lv": "A1",
+"topic": "Home"
+},
+{
+"id": "aprire",
+"word": "aprire",
+"lv": "A1",
+"topic": "Home"
+},
+{
+"id": "chiudere",
+"word": "chiudere",
+"lv": "A1",
+"topic": "Home"
+},
+{
+"id": "entrare",
+"word": "entrare",
+"lv": "A1",
+"topic": "Home"
+},
+{
+"id": "pulire",
+"word": "pulire",
+"lv": "A1",
+"topic": "Home"
+},
+{
+"id": "grande",
+"word": "grande",
+"lv": "A1",
+"topic": "Home"
+},
+{
+"id": "piccolo",
+"word": "piccolo",
+"lv": "A1",
+"topic": "Home"
+},
+{
+"id": "specchio",
+"word": "specchio",
+"lv": "A1",
+"topic": "Home"
+},
+{
+"id": "affitto",
+"word": "affitto",
+"lv": "A2",
+"topic": "Home"
+},
+{
+"id": "ascensore",
+"word": "ascensore",
+"lv": "A2",
+"topic": "Home"
+},
+{
+"id": "scala",
+"word": "scala",
+"lv": "A2",
+"topic": "Home"
+},
+{
+"id": "tetto",
+"word": "tetto",
+"lv": "A2",
+"topic": "Home"
+},
+{
+"id": "muro",
+"word": "muro",
+"lv": "A2",
+"topic": "Home"
+}
+]

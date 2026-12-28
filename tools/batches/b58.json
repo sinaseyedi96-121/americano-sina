@@ -1,0 +1,242 @@
+[
+{
+"id": "emergenza",
+"word": "emergenza",
+"lv": "A2",
+"topic": "Problems and emergencies"
+},
+{
+"id": "pericolo",
+"word": "pericolo",
+"lv": "A2",
+"topic": "Problems and emergencies"
+},
+{
+"id": "imprevisto",
+"word": "imprevisto",
+"lv": "A2",
+"topic": "Problems and emergencies"
+},
+{
+"id": "riparazione",
+"word": "riparazione",
+"lv": "A2",
+"topic": "Problems and emergencies"
+},
+{
+"id": "smarrire",
+"word": "smarrire",
+"lv": "A2",
+"topic": "Problems and emergencies"
+},
+{
+"id": "oggetti-smarriti",
+"word": "oggetti smarriti",
+"lv": "A2",
+"topic": "Problems and emergencies"
+},
+{
+"id": "incendio",
+"word": "incendio",
+"lv": "A2",
+"topic": "Problems and emergencies"
+},
+{
+"id": "soccorso",
+"word": "soccorso",
+"lv": "A2",
+"topic": "Problems and emergencies"
+},
+{
+"id": "uscita-di-sicurezza",
+"word": "uscita di sicurezza",
+"lv": "A2",
+"topic": "Problems and emergencies"
+},
+{
+"id": "farsi-male",
+"word": "farsi male",
+"lv": "A2",
+"topic": "Problems and emergencies"
+},
+{
+"id": "tagliarsi",
+"word": "tagliarsi",
+"lv": "A2",
+"topic": "Problems and emergencies"
+},
+{
+"id": "bruciarsi",
+"word": "bruciarsi",
+"lv": "A2",
+"topic": "Problems and emergencies"
+},
+{
+"id": "spaventarsi",
+"word": "spaventarsi",
+"lv": "A2",
+"topic": "Problems and emergencies"
+},
+{
+"id": "difficolta",
+"word": "difficoltà",
+"lv": "A2",
+"topic": "Problems and emergencies"
+},
+{
+"id": "lamentarsi",
+"word": "lamentarsi",
+"lv": "A2",
+"topic": "Problems and emergencies"
+},
+{
+"id": "disturbare",
+"word": "disturbare",
+"lv": "A2",
+"topic": "Problems and emergencies"
+},
+{
+"id": "confusione",
+"word": "confusione",
+"lv": "A2",
+"topic": "Problems and emergencies"
+},
+{
+"id": "disastro",
+"word": "disastro",
+"lv": "A2",
+"topic": "Problems and emergencies"
+},
+{
+"id": "danno",
+"word": "danno",
+"lv": "B1",
+"topic": "Problems and emergencies"
+},
+{
+"id": "danneggiare",
+"word": "danneggiare",
+"lv": "B1",
+"topic": "Problems and emergencies"
+},
+{
+"id": "risarcimento",
+"word": "risarcimento",
+"lv": "B1",
+"topic": "Problems and emergencies"
+},
+{
+"id": "rottura",
+"word": "rottura",
+"lv": "B1",
+"topic": "Problems and emergencies"
+},
+{
+"id": "blackout",
+"word": "blackout",
+"lv": "B1",
+"topic": "Problems and emergencies"
+},
+{
+"id": "allagamento",
+"word": "allagamento",
+"lv": "B1",
+"topic": "Problems and emergencies"
+},
+{
+"id": "crollare",
+"word": "crollare",
+"lv": "B1",
+"topic": "Problems and emergencies"
+},
+{
+"id": "crollo",
+"word": "crollo",
+"lv": "B1",
+"topic": "Problems and emergencies"
+},
+{
+"id": "esplosione",
+"word": "esplosione",
+"lv": "B1",
+"topic": "Problems and emergencies"
+},
+{
+"id": "soccorrere",
+"word": "soccorrere",
+"lv": "B1",
+"topic": "Problems and emergencies"
+},
+{
+"id": "precauzione",
+"word": "precauzione",
+"lv": "B1",
+"topic": "Problems and emergencies"
+},
+{
+"id": "avvertire",
+"word": "avvertire",
+"lv": "B1",
+"topic": "Problems and emergencies"
+},
+{
+"id": "avvertimento",
+"word": "avvertimento",
+"lv": "B1",
+"topic": "Problems and emergencies"
+},
+{
+"id": "allarme",
+"word": "allarme",
+"lv": "B1",
+"topic": "Problems and emergencies"
+},
+{
+"id": "estintore",
+"word": "estintore",
+"lv": "B1",
+"topic": "Problems and emergencies"
+},
+{
+"id": "bloccato",
+"word": "bloccato",
+"lv": "B1",
+"topic": "Problems and emergencies"
+},
+{
+"id": "intrappolato",
+"word": "intrappolato",
+"lv": "B1",
+"topic": "Problems and emergencies"
+},
+{
+"id": "scampare",
+"word": "scampare",
+"lv": "B1",
+"topic": "Problems and emergencies"
+},
+{
+"id": "sopravvivere",
+"word": "sopravvivere",
+"lv": "B1",
+"topic": "Problems and emergencies"
+},
+{
+"id": "sopravvissuto",
+"word": "sopravvissuto",
+"lv": "B1",
+"topic": "Problems and emergencies"
+},
+{
+"id": "emergere",
+"word": "emergere",
+"lv": "B1",
+"topic": "Problems and emergencies"
+},
+{
+"id": "gravita",
+"word": "gravità",
+"lv": "B1",
+"topic": "Problems and emergencies"
+}
+]

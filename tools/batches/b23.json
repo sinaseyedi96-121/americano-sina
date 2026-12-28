@@ -1,0 +1,242 @@
+[
+{
+"id": "accento",
+"word": "accento",
+"lv": "B1",
+"topic": "School and study"
+},
+{
+"id": "madrelingua",
+"word": "madrelingua",
+"lv": "B1",
+"topic": "School and study"
+},
+{
+"id": "bilingue",
+"word": "bilingue",
+"lv": "B1",
+"topic": "School and study"
+},
+{
+"id": "scambio-culturale",
+"word": "scambio culturale",
+"lv": "B1",
+"topic": "School and study"
+},
+{
+"id": "valutare",
+"word": "valutare",
+"lv": "B1",
+"topic": "School and study"
+},
+{
+"id": "citta",
+"word": "città",
+"lv": "A1",
+"topic": "City and transport"
+},
+{
+"id": "strada",
+"word": "strada",
+"lv": "A1",
+"topic": "City and transport"
+},
+{
+"id": "via",
+"word": "via",
+"lv": "A1",
+"topic": "City and transport"
+},
+{
+"id": "piazza",
+"word": "piazza",
+"lv": "A1",
+"topic": "City and transport"
+},
+{
+"id": "centro",
+"word": "centro",
+"lv": "A1",
+"topic": "City and transport"
+},
+{
+"id": "stazione",
+"word": "stazione",
+"lv": "A1",
+"topic": "City and transport"
+},
+{
+"id": "treno",
+"word": "treno",
+"lv": "A1",
+"topic": "City and transport"
+},
+{
+"id": "autobus",
+"word": "autobus",
+"lv": "A1",
+"topic": "City and transport"
+},
+{
+"id": "macchina",
+"word": "macchina",
+"lv": "A1",
+"topic": "City and transport"
+},
+{
+"id": "bicicletta",
+"word": "bicicletta",
+"lv": "A1",
+"topic": "City and transport"
+},
+{
+"id": "taxi",
+"word": "taxi",
+"lv": "A1",
+"topic": "City and transport"
+},
+{
+"id": "metro",
+"word": "metro",
+"lv": "A1",
+"topic": "City and transport"
+},
+{
+"id": "biglietto",
+"word": "biglietto",
+"lv": "A1",
+"topic": "City and transport"
+},
+{
+"id": "fermata",
+"word": "fermata",
+"lv": "A1",
+"topic": "City and transport"
+},
+{
+"id": "chiesa",
+"word": "chiesa",
+"lv": "A1",
+"topic": "City and transport"
+},
+{
+"id": "museo",
+"word": "museo",
+"lv": "A1",
+"topic": "City and transport"
+},
+{
+"id": "parco",
+"word": "parco",
+"lv": "A1",
+"topic": "City and transport"
+},
+{
+"id": "banca",
+"word": "banca",
+"lv": "A1",
+"topic": "City and transport"
+},
+{
+"id": "supermercato",
+"word": "supermercato",
+"lv": "A1",
+"topic": "City and transport"
+},
+{
+"id": "negozio",
+"word": "negozio",
+"lv": "A1",
+"topic": "City and transport"
+},
+{
+"id": "albergo",
+"word": "albergo",
+"lv": "A1",
+"topic": "City and transport"
+},
+{
+"id": "destra",
+"word": "destra",
+"lv": "A1",
+"topic": "City and transport"
+},
+{
+"id": "sinistra",
+"word": "sinistra",
+"lv": "A1",
+"topic": "City and transport"
+},
+{
+"id": "dritto",
+"word": "dritto",
+"lv": "A1",
+"topic": "City and transport"
+},
+{
+"id": "lontano",
+"word": "lontano",
+"lv": "A1",
+"topic": "City and transport"
+},
+{
+"id": "qui",
+"word": "qui",
+"lv": "A1",
+"topic": "City and transport"
+},
+{
+"id": "andare",
+"word": "andare",
+"lv": "A1",
+"topic": "City and transport"
+},
+{
+"id": "venire",
+"word": "venire",
+"lv": "A1",
+"topic": "City and transport"
+},
+{
+"id": "camminare",
+"word": "camminare",
+"lv": "A1",
+"topic": "City and transport"
+},
+{
+"id": "ponte",
+"word": "ponte",
+"lv": "A1",
+"topic": "City and transport"
+},
+{
+"id": "posto",
+"word": "posto",
+"lv": "A1",
+"topic": "City and transport"
+},
+{
+"id": "cinema",
+"word": "cinema",
+"lv": "A1",
+"topic": "City and transport"
+},
+{
+"id": "teatro",
+"word": "teatro",
+"lv": "A1",
+"topic": "City and transport"
+},
+{
+"id": "mercato",
+"word": "mercato",
+"lv": "A1",
+"topic": "City and transport"
+},
+{
+"id": "semaforo",
+"word": "semaforo",
+"lv": "A2",
+"topic": "City and transport"
+}
+]

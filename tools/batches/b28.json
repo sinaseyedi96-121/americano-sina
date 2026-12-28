@@ -1,0 +1,242 @@
+[
+{
+"id": "alloggiare",
+"word": "alloggiare",
+"lv": "B1",
+"topic": "Travel and holidays"
+},
+{
+"id": "pernottare",
+"word": "pernottare",
+"lv": "B1",
+"topic": "Travel and holidays"
+},
+{
+"id": "disdire",
+"word": "disdire",
+"lv": "B1",
+"topic": "Travel and holidays"
+},
+{
+"id": "rimborso",
+"word": "rimborso",
+"lv": "B1",
+"topic": "Travel and holidays"
+},
+{
+"id": "rimborsare",
+"word": "rimborsare",
+"lv": "B1",
+"topic": "Travel and holidays"
+},
+{
+"id": "annullare",
+"word": "annullare",
+"lv": "B1",
+"topic": "Travel and holidays"
+},
+{
+"id": "cancellazione",
+"word": "cancellazione",
+"lv": "B1",
+"topic": "Travel and holidays"
+},
+{
+"id": "alta-stagione",
+"word": "alta stagione",
+"lv": "B1",
+"topic": "Travel and holidays"
+},
+{
+"id": "bassa-stagione",
+"word": "bassa stagione",
+"lv": "B1",
+"topic": "Travel and holidays"
+},
+{
+"id": "meta",
+"word": "meta",
+"lv": "B1",
+"topic": "Travel and holidays"
+},
+{
+"id": "paesaggio",
+"word": "paesaggio",
+"lv": "B1",
+"topic": "Travel and holidays"
+},
+{
+"id": "panorama",
+"word": "panorama",
+"lv": "B1",
+"topic": "Travel and holidays"
+},
+{
+"id": "rovina",
+"word": "rovina",
+"lv": "B1",
+"topic": "Travel and holidays"
+},
+{
+"id": "patrimonio",
+"word": "patrimonio",
+"lv": "B1",
+"topic": "Travel and holidays"
+},
+{
+"id": "usanza",
+"word": "usanza",
+"lv": "B1",
+"topic": "Travel and holidays"
+},
+{
+"id": "tradizione",
+"word": "tradizione",
+"lv": "B1",
+"topic": "Travel and holidays"
+},
+{
+"id": "avventura",
+"word": "avventura",
+"lv": "B1",
+"topic": "Travel and holidays"
+},
+{
+"id": "nostalgia",
+"word": "nostalgia",
+"lv": "B1",
+"topic": "Travel and holidays"
+},
+{
+"id": "fuso-orario",
+"word": "fuso orario",
+"lv": "B1",
+"topic": "Travel and holidays"
+},
+{
+"id": "jet-lag",
+"word": "jet lag",
+"lv": "B1",
+"topic": "Travel and holidays"
+},
+{
+"id": "passeggiata",
+"word": "passeggiata",
+"lv": "B1",
+"topic": "Travel and holidays"
+},
+{
+"id": "sentiero",
+"word": "sentiero",
+"lv": "B1",
+"topic": "Travel and holidays"
+},
+{
+"id": "rifugio",
+"word": "rifugio",
+"lv": "B1",
+"topic": "Travel and holidays"
+},
+{
+"id": "sacco-a-pelo",
+"word": "sacco a pelo",
+"lv": "B1",
+"topic": "Travel and holidays"
+},
+{
+"id": "affascinante",
+"word": "affascinante",
+"lv": "B1",
+"topic": "Travel and holidays"
+},
+{
+"id": "indimenticabile",
+"word": "indimenticabile",
+"lv": "B1",
+"topic": "Travel and holidays"
+},
+{
+"id": "meraviglioso",
+"word": "meraviglioso",
+"lv": "B1",
+"topic": "Travel and holidays"
+},
+{
+"id": "pittoresco",
+"word": "pittoresco",
+"lv": "B1",
+"topic": "Travel and holidays"
+},
+{
+"id": "turistico",
+"word": "turistico",
+"lv": "B1",
+"topic": "Travel and holidays"
+},
+{
+"id": "giro-turistico",
+"word": "giro turistico",
+"lv": "B1",
+"topic": "Travel and holidays"
+},
+{
+"id": "borgo",
+"word": "borgo",
+"lv": "B1",
+"topic": "Travel and holidays"
+},
+{
+"id": "sole",
+"word": "sole",
+"lv": "A1",
+"topic": "Nature and weather"
+},
+{
+"id": "pioggia",
+"word": "pioggia",
+"lv": "A1",
+"topic": "Nature and weather"
+},
+{
+"id": "neve",
+"word": "neve",
+"lv": "A1",
+"topic": "Nature and weather"
+},
+{
+"id": "vento",
+"word": "vento",
+"lv": "A1",
+"topic": "Nature and weather"
+},
+{
+"id": "cielo",
+"word": "cielo",
+"lv": "A1",
+"topic": "Nature and weather"
+},
+{
+"id": "tempo",
+"word": "tempo",
+"lv": "A1",
+"topic": "Nature and weather"
+},
+{
+"id": "estate",
+"word": "estate",
+"lv": "A1",
+"topic": "Nature and weather"
+},
+{
+"id": "inverno",
+"word": "inverno",
+"lv": "A1",
+"topic": "Nature and weather"
+},
+{
+"id": "primavera",
+"word": "primavera",
+"lv": "A1",
+"topic": "Nature and weather"
+}
+]
